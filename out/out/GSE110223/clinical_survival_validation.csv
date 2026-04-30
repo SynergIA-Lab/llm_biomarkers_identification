@@ -1,0 +1,21 @@
+Gene,Hub_Degree_TA_GAT,Is_TF,Known_Cancer_Role
+NR1H4,148.0,Yes,No explicit cancer annotations in public DBs
+SOX9,113.0,Yes,Regulation Of Cell Cycle Process | Regulation Of Cell Population Proliferation | Positive Regulation Of Epithelial Cell Proliferation
+GTF3A,106.0,Yes,No explicit cancer annotations in public DBs
+XDH,100.0,No,No explicit cancer annotations in public DBs
+MYC,95.0,Yes,Metastatic brain tumor | tumor suppressor arf inhibits ribosomal biogenesis | ncRNAs involved in Wnt signaling in hepatocellular carcinoma
+KLF4,93.0,Yes,ncRNAs involved in Wnt signaling in hepatocellular carcinoma
+GTF2IRD1,86.0,Yes,No explicit cancer annotations in public DBs
+NME1,85.0,No,Positive Regulation Of Epithelial Cell Proliferation | Negative Regulation Of Cell Population Proliferation
+NR3C2,85.0,Yes,No explicit cancer annotations in public DBs
+RRM2,84.0,No,Hepatitis C and Hepatocellular Carcinoma | Retinoblastoma gene in cancer
+FOXM1,80.0,Yes,Signaling by ALK in cancer | Epithelial to mesenchymal transition in colorectal cancer | Nuclear events stimulated by ALK signaling in cancer
+CLDN8,77.0,No,Epithelial to mesenchymal transition in colorectal cancer
+HSD17B2,75.0,No,No explicit cancer annotations in public DBs
+AHCYL2,74.0,No,No explicit cancer annotations in public DBs
+GUCA2B,74.0,No,No explicit cancer annotations in public DBs
+AQP8,74.0,No,No explicit cancer annotations in public DBs
+ADTRP,72.0,No,No explicit cancer annotations in public DBs
+CA1,71.0,No,No explicit cancer annotations in public DBs
+SLCO2A1,71.0,No,No explicit cancer annotations in public DBs
+PAICS,69.0,No,Metabolic reprogramming in colon cancer

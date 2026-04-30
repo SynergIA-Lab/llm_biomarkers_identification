@@ -1,0 +1,21 @@
+Gene,Hub_Degree_TA_GAT,Is_TF,Known_Cancer_Role
+CENPA,290.0,Yes,No explicit cancer annotations in public DBs
+MYBL2,288.0,Yes,Gastric Cancer Network 1
+FOXM1,242.0,Yes,Epithelial to mesenchymal transition in colorectal cancer | Nuclear events stimulated by ALK signaling in cancer | Signaling by ALK in cancer
+NUF2,240.0,No,No explicit cancer annotations in public DBs
+GTSE1,236.0,No,"Dna Damage Response, Signal Transduction By P53 Class Mediator"
+ZNF169,235.0,Yes,No explicit cancer annotations in public DBs
+TAL1,235.0,Yes,Positive Regulation Of Mitotic Cell Cycle
+TFDP1,231.0,Yes,Retinoblastoma gene in cancer | Aberrant regulation of mitotic G1/S transition in cancer due to RB1 defects
+AURKB,229.0,No,Mitotic Cell Cycle | Positive Regulation Of Mitotic Cell Cycle Spindle Assembly Checkpoint | Positive Regulation Of Cell Cycle Process
+RRM2,229.0,No,Hepatitis C and Hepatocellular Carcinoma | Retinoblastoma gene in cancer
+BUB1,229.0,No,No explicit cancer annotations in public DBs
+ENSG00000168078,228.0,No,Unknown
+CCNB2,224.0,No,estrogen responsive protein efp controls cell cycle and breast tumors growth | Retinoblastoma gene in cancer
+ZWINT,224.0,No,No explicit cancer annotations in public DBs
+SP4,224.0,Yes,No explicit cancer annotations in public DBs
+SMC4,224.0,No,No explicit cancer annotations in public DBs
+CDCA3,223.0,No,No explicit cancer annotations in public DBs
+NCAPG,222.0,No,No explicit cancer annotations in public DBs
+NCAPH,222.0,No,No explicit cancer annotations in public DBs
+E2F8,220.0,Yes,Cell Cycle Comprising Mitosis Without Cytokinesis

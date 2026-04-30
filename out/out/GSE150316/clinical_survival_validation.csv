@@ -1,0 +1,21 @@
+Gene,Hub_Degree_TA_GAT,Is_TF,Known_Cancer_Role
+TPM1,89.0,No,MicroRNAs in cancer - Homo sapiens (human)
+DES,89.0,No,No explicit cancer annotations in public DBs
+ZBTB47,83.0,Yes,No explicit cancer annotations in public DBs
+SLC25A4,79.0,No,No explicit cancer annotations in public DBs
+ALPK3,79.0,No,No explicit cancer annotations in public DBs
+HSPB7,77.0,No,No explicit cancer annotations in public DBs
+PDLIM5,76.0,No,No explicit cancer annotations in public DBs
+LDB3,75.0,No,No explicit cancer annotations in public DBs
+SRL,75.0,No,No explicit cancer annotations in public DBs
+NDRG4,75.0,No,Negative Regulation Of Smooth Muscle Cell Proliferation | Cardiac Muscle Cell Proliferation
+MFN2,74.0,No,Negative Regulation Of Smooth Muscle Cell Proliferation | Positive Regulation Of Vascular Associated Smooth Muscle Cell Proliferation
+YBX3,74.0,Yes,Apoptosis-related network due to altered Notch3 in ovarian cancer
+ZNF106,74.0,No,No explicit cancer annotations in public DBs
+EEF1A2,74.0,No,No explicit cancer annotations in public DBs
+TNNT2,73.0,No,No explicit cancer annotations in public DBs
+SORBS2,73.0,No,No explicit cancer annotations in public DBs
+MYOM1,73.0,No,No explicit cancer annotations in public DBs
+HSPB8,73.0,No,No explicit cancer annotations in public DBs
+FABP3,73.0,No,Negative Regulation Of Cell Population Proliferation
+SLC8A1,72.0,No,No explicit cancer annotations in public DBs

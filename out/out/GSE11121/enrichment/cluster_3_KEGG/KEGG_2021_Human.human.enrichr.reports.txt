@@ -1,0 +1,15 @@
+Gene_set	Term	Overlap	P-value	Adjusted P-value	Old P-value	Old Adjusted P-value	Odds Ratio	Combined Score	Genes
+KEGG_2021_Human	Estrogen signaling pathway	2/137	5.248872e-03	7.348421e-02	0	0	2.100423e+01	1.102668e+02	GABBR2;KRT23
+KEGG_2021_Human	GnRH secretion	1/64	5.000743e-02	1.100119e-01	0	0	2.108042e+01	6.314817e+01	GABBR2
+KEGG_2021_Human	Arrhythmogenic right ventricular cardiomyopathy	1/77	5.987441e-02	1.100119e-01	0	0	1.746316e+01	4.916763e+01	DSC2
+KEGG_2021_Human	Taste transduction	1/86	6.664903e-02	1.100119e-01	0	0	1.560706e+01	4.226883e+01	GABBR2
+KEGG_2021_Human	ECM-receptor interaction	1/88	6.814828e-02	1.100119e-01	0	0	1.524674e+01	4.095381e+01	SV2B
+KEGG_2021_Human	GABAergic synapse	1/89	6.889705e-02	1.100119e-01	0	0	1.507273e+01	4.032168e+01	GABBR2
+KEGG_2021_Human	Morphine addiction	1/91	7.039291e-02	1.100119e-01	0	0	1.473630e+01	3.910516e+01	GABBR2
+KEGG_2021_Human	Staphylococcus aureus infection	1/95	7.337787e-02	1.100119e-01	0	0	1.410638e+01	3.684775e+01	KRT23
+KEGG_2021_Human	Hematopoietic cell lineage	1/99	7.635384e-02	1.100119e-01	0	0	1.352789e+01	3.479884e+01	CD1C
+KEGG_2021_Human	Amoebiasis	1/102	7.857993e-02	1.100119e-01	0	0	1.312409e+01	3.338295e+01	CD1C
+KEGG_2021_Human	Vascular smooth muscle contraction	1/133	1.012903e-01	1.289149e-01	0	0	1.002626e+01	2.295778e+01	ACTG2
+KEGG_2021_Human	Tight junction	1/169	1.270048e-01	1.481723e-01	0	0	7.863492e+00	1.622656e+01	CD1C
+KEGG_2021_Human	cAMP signaling pathway	1/216	1.595392e-01	1.718115e-01	0	0	6.129922e+00	1.125126e+01	GABBR2
+KEGG_2021_Human	Neuroactive ligand-receptor interaction	1/341	2.406222e-01	2.406222e-01	0	0	3.851765e+00	5.486943e+00	GABBR2

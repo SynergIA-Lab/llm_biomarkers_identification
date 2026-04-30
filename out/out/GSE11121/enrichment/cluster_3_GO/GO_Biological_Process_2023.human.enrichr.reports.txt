@@ -1,0 +1,71 @@
+Gene_set	Term	Overlap	P-value	Adjusted P-value	Old P-value	Old Adjusted P-value	Odds Ratio	Combined Score	Genes
+GO_Biological_Process_2023	Intermediate Filament Organization (GO:0045109)	3/68	2.039370e-05	1.427559e-03	0	0	7.071834e+01	7.637782e+02	KRT81;KRT23;KRT83
+GO_Biological_Process_2023	Supramolecular Fiber Organization (GO:0097435)	3/316	1.878095e-03	6.501507e-02	0	0	1.450307e+01	9.104299e+01	KRT81;KRT23;KRT83
+GO_Biological_Process_2023	Bundle Of His cell-Purkinje Myocyte Adhesion Involved In Cell Communication (GO:0086073)	1/5	3.993945e-03	6.501507e-02	0	0	3.330000e+02	1.839151e+03	DSC2
+GO_Biological_Process_2023	Cardiac Muscle Cell-Cardiac Muscle Cell Adhesion (GO:0086042)	1/6	4.790942e-03	6.501507e-02	0	0	2.663867e+02	1.422779e+03	DSC2
+GO_Biological_Process_2023	Bundle Of His Cell To Purkinje Myocyte Communication (GO:0086069)	1/8	6.383144e-03	6.501507e-02	0	0	1.902571e+02	9.615776e+02	DSC2
+GO_Biological_Process_2023	Negative Regulation Of Adenylate Cyclase Activity (GO:0007194)	1/10	7.972959e-03	6.501507e-02	0	0	1.479630e+02	7.149126e+02	GABBR2
+GO_Biological_Process_2023	CRD-mediated mRNA Stabilization (GO:0070934)	1/10	7.972959e-03	6.501507e-02	0	0	1.479630e+02	7.149126e+02	IGF2BP2
+GO_Biological_Process_2023	Negative Regulation Of Cyclase Activity (GO:0031280)	1/11	8.766972e-03	6.501507e-02	0	0	1.331600e+02	6.307475e+02	GABBR2
+GO_Biological_Process_2023	Regulation Of Ventricular Cardiac Muscle Cell Action Potential (GO:0098911)	1/11	8.766972e-03	6.501507e-02	0	0	1.331600e+02	6.307475e+02	DSC2
+GO_Biological_Process_2023	Negative Regulation Of Lyase Activity (GO:0051350)	1/13	1.035321e-02	6.501507e-02	0	0	1.109556e+02	5.071178e+02	GABBR2
+GO_Biological_Process_2023	Regulation Of Gene Expression (GO:0010468)	4/1127	1.058187e-02	6.501507e-02	0	0	5.598397e+00	2.546495e+01	ACTA1;IGF2BP2;VGLL1;ACTG2
+GO_Biological_Process_2023	Synaptic Transmission, GABAergic (GO:0051932)	1/14	1.114544e-02	6.501507e-02	0	0	1.024154e+02	4.605338e+02	GABBR2
+GO_Biological_Process_2023	Regulation Of Adenylate Cyclase Activity (GO:0045761)	1/17	1.351856e-02	7.279224e-02	0	0	8.320000e+01	3.580672e+02	GABBR2
+GO_Biological_Process_2023	Gamma-Aminobutyric Acid Signaling Pathway (GO:0007214)	1/20	1.588634e-02	7.652584e-02	0	0	7.005263e+01	2.901787e+02	GABBR2
+GO_Biological_Process_2023	Iron Ion Transport (GO:0006826)	1/24	1.903509e-02	7.652584e-02	0	0	5.785797e+01	2.292027e+02	TTYH1
+GO_Biological_Process_2023	Ear Morphogenesis (GO:0042471)	1/24	1.903509e-02	7.652584e-02	0	0	5.785797e+01	2.292027e+02	ZIC1
+GO_Biological_Process_2023	Inner Ear Morphogenesis (GO:0042472)	1/25	1.982080e-02	7.652584e-02	0	0	5.544444e+01	2.173990e+02	ZIC1
+GO_Biological_Process_2023	Regulation Of Cardiac Muscle Cell Contraction (GO:0086004)	1/26	2.060592e-02	7.652584e-02	0	0	5.322400e+01	2.066250e+02	DSC2
+GO_Biological_Process_2023	Positive Regulation Of Protein Import Into Nucleus (GO:0042307)	1/28	2.217440e-02	7.652584e-02	0	0	4.927654e+01	1.876853e+02	ZIC1
+GO_Biological_Process_2023	Regulation Of Cardiac Muscle Cell Action Potential (GO:0098901)	1/28	2.217440e-02	7.652584e-02	0	0	4.927654e+01	1.876853e+02	DSC2
+GO_Biological_Process_2023	Heterotypic Cell-Cell Adhesion (GO:0034113)	1/29	2.295775e-02	7.652584e-02	0	0	4.751429e+01	1.793236e+02	DSC2
+GO_Biological_Process_2023	Transition Metal Ion Transport (GO:0000041)	1/32	2.530429e-02	7.939001e-02	0	0	4.290968e+01	1.577695e+02	TTYH1
+GO_Biological_Process_2023	Positive Regulation Of T Cell Mediated Cytotoxicity (GO:0001916)	1/33	2.608529e-02	7.939001e-02	0	0	4.156667e+01	1.515680e+02	CD1C
+GO_Biological_Process_2023	Regulation Of T Cell Mediated Cytotoxicity (GO:0001914)	1/36	2.842478e-02	8.290561e-02	0	0	3.799810e+01	1.352920e+02	CD1C
+GO_Biological_Process_2023	Regulation Of Protein Import Into Nucleus (GO:0042306)	1/38	2.998152e-02	8.394824e-02	0	0	3.594054e+01	1.260497e+02	ZIC1
+GO_Biological_Process_2023	Regulation Of Heart Rate By Cardiac Conduction (GO:0086091)	1/41	3.231223e-02	8.443189e-02	0	0	3.324000e+01	1.140900e+02	DSC2
+GO_Biological_Process_2023	Positive Regulation Of T Cell Mediated Immunity (GO:0002711)	1/43	3.386312e-02	8.443189e-02	0	0	3.165397e+01	1.071623e+02	CD1C
+GO_Biological_Process_2023	Positive Regulation Of Nucleocytoplasmic Transport (GO:0046824)	1/44	3.463770e-02	8.443189e-02	0	0	3.091628e+01	1.039657e+02	ZIC1
+GO_Biological_Process_2023	Cardiac Conduction (GO:0061337)	1/46	3.618510e-02	8.443189e-02	0	0	2.953926e+01	9.804399e+01	DSC2
+GO_Biological_Process_2023	Homotypic Cell-Cell Adhesion (GO:0034109)	1/46	3.618510e-02	8.443189e-02	0	0	2.953926e+01	9.804399e+01	DSC2
+GO_Biological_Process_2023	Regulation Of Smoothened Signaling Pathway (GO:0008589)	1/51	4.004343e-02	8.561144e-02	0	0	2.657867e+01	8.552459e+01	ZIC1
+GO_Biological_Process_2023	Positive Regulation Of Leukocyte Mediated Cytotoxicity (GO:0001912)	1/51	4.004343e-02	8.561144e-02	0	0	2.657867e+01	8.552459e+01	CD1C
+GO_Biological_Process_2023	Adenylate Cyclase-Inhibiting G Protein-Coupled Receptor Signaling Pathway (GO:0007193)	1/52	4.081335e-02	8.561144e-02	0	0	2.605621e+01	8.334719e+01	GABBR2
+GO_Biological_Process_2023	mRNA Stabilization (GO:0048255)	1/53	4.158270e-02	8.561144e-02	0	0	2.555385e+01	8.126305e+01	IGF2BP2
+GO_Biological_Process_2023	Monoatomic Anion Transport (GO:0006820)	1/57	4.465431e-02	8.690718e-02	0	0	2.372381e+01	7.375268e+01	TTYH1
+GO_Biological_Process_2023	Inorganic Anion Transport (GO:0015698)	1/58	4.542077e-02	8.690718e-02	0	0	2.330643e+01	7.205850e+01	TTYH1
+GO_Biological_Process_2023	Nervous System Development (GO:0007399)	2/433	4.593665e-02	8.690718e-02	0	0	6.480941e+00	1.996449e+01	ZIC1;IGF2BP2
+GO_Biological_Process_2023	Positive Regulation Of Protein Localization To Nucleus (GO:1900182)	1/72	5.609085e-02	1.033252e-01	0	0	1.869765e+01	5.386387e+01	ZIC1
+GO_Biological_Process_2023	Chloride Transport (GO:0006821)	1/77	5.987441e-02	1.074669e-01	0	0	1.746316e+01	4.916763e+01	TTYH1
+GO_Biological_Process_2023	Epidermis Development (GO:0008544)	1/85	6.589857e-02	1.153225e-01	0	0	1.579365e+01	4.295302e+01	KRT83
+GO_Biological_Process_2023	Regulation Of Peptidyl-Tyrosine Phosphorylation (GO:0050730)	1/90	6.964526e-02	1.189065e-01	0	0	1.490262e+01	3.970566e+01	CSPG4
+GO_Biological_Process_2023	Negative Regulation Of Amide Metabolic Process (GO:0034249)	1/93	7.188651e-02	1.198109e-01	0	0	1.441449e+01	3.794855e+01	IGF2BP2
+GO_Biological_Process_2023	Negative Regulation Of Macromolecule Biosynthetic Process (GO:0010558)	1/98	7.561069e-02	1.230872e-01	0	0	1.366804e+01	3.529304e+01	IGF2BP2
+GO_Biological_Process_2023	Negative Regulation Of Translation (GO:0017148)	1/107	8.227892e-02	1.308983e-01	0	0	1.250189e+01	3.122522e+01	IGF2BP2
+GO_Biological_Process_2023	T Cell Activation (GO:0042110)	1/111	8.522808e-02	1.325770e-01	0	0	1.204485e+01	2.965953e+01	CD1C
+GO_Biological_Process_2023	Positive Regulation Of Intracellular Protein Transport (GO:0090316)	1/126	9.620848e-02	1.464042e-01	0	0	1.059147e+01	2.479714e+01	ZIC1
+GO_Biological_Process_2023	Positive Regulation Of Peptidyl-Tyrosine Phosphorylation (GO:0050731)	1/130	9.911565e-02	1.466587e-01	0	0	1.026098e+01	2.371793e+01	CSPG4
+GO_Biological_Process_2023	Epithelial Cell Differentiation (GO:0030855)	1/132	1.005660e-01	1.466587e-01	0	0	1.010331e+01	2.320671e+01	KRT23
+GO_Biological_Process_2023	Negative Regulation Of Cellular Biosynthetic Process (GO:0031327)	1/137	1.041821e-01	1.488316e-01	0	0	9.729412e+00	2.200418e+01	IGF2BP2
+GO_Biological_Process_2023	Actin Filament Organization (GO:0007015)	1/144	1.092219e-01	1.528657e-01	0	0	9.249883e+00	2.048270e+01	ACTA1
+GO_Biological_Process_2023	Negative Regulation Of Protein Metabolic Process (GO:0051248)	1/147	1.113736e-01	1.528657e-01	0	0	9.058447e+00	1.988207e+01	IGF2BP2
+GO_Biological_Process_2023	Epithelium Development (GO:0060429)	1/154	1.163754e-01	1.566592e-01	0	0	8.640959e+00	1.858613e+01	KRT23
+GO_Biological_Process_2023	Regulation Of Macromolecule Metabolic Process (GO:0060255)	1/162	1.220594e-01	1.587560e-01	0	0	8.208282e+00	1.726405e+01	IGF2BP2
+GO_Biological_Process_2023	Adenylate Cyclase-Modulating G Protein-Coupled Receptor Signaling Pathway (GO:0007188)	1/163	1.227675e-01	1.587560e-01	0	0	8.157202e+00	1.710943e+01	GABBR2
+GO_Biological_Process_2023	Regulation Of Cytokine Production (GO:0001817)	1/167	1.255945e-01	1.587560e-01	0	0	7.959036e+00	1.651259e+01	IGF2BP2
+GO_Biological_Process_2023	Brain Development (GO:0007420)	1/169	1.270048e-01	1.587560e-01	0	0	7.863492e+00	1.622656e+01	ZIC1
+GO_Biological_Process_2023	Regulation Of Signal Transduction (GO:0009966)	1/193	1.437628e-01	1.765508e-01	0	0	6.872222e+00	1.332930e+01	ZIC1
+GO_Biological_Process_2023	Anterograde Trans-Synaptic Signaling (GO:0098916)	1/199	1.479050e-01	1.779293e-01	0	0	6.661953e+00	1.273223e+01	GABBR2
+GO_Biological_Process_2023	Regulation Of Translation (GO:0006417)	1/202	1.499690e-01	1.779293e-01	0	0	6.561526e+00	1.244936e+01	IGF2BP2
+GO_Biological_Process_2023	Chemical Synaptic Transmission (GO:0007268)	1/273	1.974706e-01	2.303824e-01	0	0	4.831373e+00	7.837285e+00	GABBR2
+GO_Biological_Process_2023	Central Nervous System Development (GO:0007417)	1/283	2.039575e-01	2.340496e-01	0	0	4.657683e+00	7.404988e+00	ZIC1
+GO_Biological_Process_2023	Negative Regulation Of Gene Expression (GO:0010629)	1/336	2.375250e-01	2.681733e-01	0	0	3.910249e+00	5.620914e+00	IGF2BP2
+GO_Biological_Process_2023	Positive Regulation Of Macromolecule Metabolic Process (GO:0010604)	1/364	2.547184e-01	2.830205e-01	0	0	3.603489e+00	4.928120e+00	ACTG2
+GO_Biological_Process_2023	Positive Regulation Of Protein Phosphorylation (GO:0001934)	1/377	2.625769e-01	2.871935e-01	0	0	3.476596e+00	4.648943e+00	CSPG4
+GO_Biological_Process_2023	Regulation Of Nucleic Acid-Templated Transcription (GO:1903506)	1/452	3.064187e-01	3.299893e-01	0	0	2.887361e+00	3.415179e+00	VGLL1
+GO_Biological_Process_2023	Positive Regulation Of Gene Expression (GO:0010628)	1/480	3.221505e-01	3.416747e-01	0	0	2.714683e+00	3.075021e+00	ACTG2
+GO_Biological_Process_2023	Positive Regulation Of Nucleic Acid-Templated Transcription (GO:1903508)	1/557	3.637055e-01	3.799908e-01	0	0	2.329496e+00	2.356078e+00	ZIC1
+GO_Biological_Process_2023	Regulation Of DNA-templated Transcription (GO:0006355)	2/1922	4.636935e-01	4.773315e-01	0	0	1.344048e+00	1.032943e+00	ZIC1;VGLL1
+GO_Biological_Process_2023	Regulation Of Transcription By RNA Polymerase II (GO:0006357)	2/2028	4.929988e-01	5.001437e-01	0	0	1.266253e+00	8.955557e-01	ZIC1;VGLL1
+GO_Biological_Process_2023	Positive Regulation Of DNA-templated Transcription (GO:0045893)	1/1243	6.419346e-01	6.419346e-01	0	0	1.006012e+00	4.459337e-01	ZIC1

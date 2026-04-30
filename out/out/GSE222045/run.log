@@ -1,0 +1,418 @@
+  -> Semilla aleatoria fijada en: 123
+======================================================================
+  Advanced GNN Network Inference (TA-GAT Original implementation)
+  PyTorch       : 2.10.0
+  GPU Apple MPS
+======================================================================
+  -> TFs Cargados: 1639
+
+[GEO] Validando dataset GSE222045...
+
+[WARN] Las tablas GSM están vacías. Buscando matriz de expresión suplementaria en GEO...
+  -> Descargando ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222045/suppl/GSE222045_Processed_data_ULMS.csv.gz ...
+  -> Intercambiando la matriz (Muestras x Genes a Genes x Muestras)
+  -> Autodetectados Ensembl IDs. Traduciendo a Gene Symbols mediante MyGene API...
+  -> Matriz bruta extraída y mapeada: (23022, 35)
+
+[PyDESeq2] Ejecutando Differential Expression Analysis...
+  -> Autodetectados valores negativos (log-transform). Revirtiendo a cuentas raw approximate (2^x)...
+Fitting size factors...
+Using None as control genes, passed at DeseqDataSet initialization
+... done in 0.01 seconds.
+
+Fitting dispersions...
+... done in 1.05 seconds.
+
+Fitting dispersion trend curve...
+... done in 0.12 seconds.
+
+Fitting MAP dispersions...
+... done in 1.50 seconds.
+
+Fitting LFCs...
+... done in 0.83 seconds.
+
+Calculating cook's distance...
+... done in 0.02 seconds.
+
+Replacing 729 outlier genes.
+
+Fitting dispersions...
+... done in 0.06 seconds.
+
+Fitting MAP dispersions...
+... done in 0.07 seconds.
+
+Fitting LFCs...
+... done in 0.06 seconds.
+
+  -> Contrastando Tumor vs Normal...
+Running Wald tests...
+... done in 0.26 seconds.
+
+Log2 fold change & Wald test p-value: label Tumor vs Normal
+          baseMean  log2FoldChange     lfcSE      stat    pvalue      padj
+A1BG    105.865668       -0.509705  0.513526 -0.992560  0.320924  0.563004
+A2M     815.881748       -0.477871  0.388741 -1.229280  0.218967  0.454193
+A4GALT   17.937435       -0.062372  0.355083 -0.175656  0.860564  0.936066
+AAAS     56.009704        0.045777  0.163508  0.279968  0.779502  0.893367
+AACS      7.439098       -0.068136  0.208890 -0.326182  0.744287  0.875136
+...            ...             ...       ...       ...       ...       ...
+ZXDC      7.521579        0.247747  0.213684  1.159407  0.246290  0.486372
+ZYG11B    6.480468       -0.398957  0.247053 -1.614865  0.106340  0.299313
+ZYX     430.595514       -0.041781  0.247863 -0.168566  0.866138  0.938544
+ZZEF1     3.783141       -0.112602  0.279795 -0.402443  0.687358  0.843772
+ZZZ3     10.343504        0.074231  0.245786  0.302015  0.762641  0.885295
+
+[15667 rows x 6 columns]
+  -> DEGs finales unificados procesados: 1500
+  -> Matriz 'Normal': (1500, 17)
+  -> Matriz 'Tumor': (1500, 18)
+[BioGRID] Parseando interacciones validadas experimentales...
+  -> BioGRID Red Cargada: 823499 aristas únicas válidas.
+[STRING] Parseando alias de proteínas a genes...
+[STRING] Procesando interacciones experimentales (Score >= 400)...
+  -> STRING Red Cargada: 929472 aristas únicas válidas.
+[GeneMANIA] Parseando ID Mappings (Preferred_Name to Gene Name)...
+[GeneMANIA] Procesando redes de Co-expresión superiores...
+  -> GeneMANIA Co-expression Red Cargada: 1496582 aristas únicas válidas.
+
+============================================================
+ INICIANDO PIPELINE: NORMAL
+============================================================
+
+[1] Extrayendo Redes Base Individuales y Ensemble...
+
+[TA-GAT] Entrenando GNN (Epochs: 500)...
+  Epoch 000/500 | Loss: 36.0431 [Rec: 6.8604, KL: 0.0020, SF: 0.7964, Sparsity: 0.4946]
+  Epoch 050/500 | Loss: 7.9965 [Rec: 1.2543, KL: 0.0149, SF: 0.7882, Sparsity: 0.4948]
+  Epoch 100/500 | Loss: 6.6340 [Rec: 1.0327, KL: 0.0315, SF: 0.6611, Sparsity: 0.4934]
+  Epoch 150/500 | Loss: 6.3558 [Rec: 0.9836, KL: 0.0415, SF: 0.6450, Sparsity: 0.4919]
+  Epoch 200/500 | Loss: 6.2082 [Rec: 0.9587, KL: 0.0481, SF: 0.6333, Sparsity: 0.4938]
+  Epoch 250/500 | Loss: 6.1201 [Rec: 0.9450, KL: 0.0535, SF: 0.6234, Sparsity: 0.4948]
+  Epoch 300/500 | Loss: 6.0683 [Rec: 0.9326, KL: 0.0577, SF: 0.6287, Sparsity: 0.4937]
+  Epoch 350/500 | Loss: 6.0236 [Rec: 0.9256, KL: 0.0608, SF: 0.6236, Sparsity: 0.4950]
+  Epoch 400/500 | Loss: 5.9957 [Rec: 0.9247, KL: 0.0639, SF: 0.6117, Sparsity: 0.4955]
+  Epoch 450/500 | Loss: 5.9671 [Rec: 0.9134, KL: 0.0659, SF: 0.6258, Sparsity: 0.4955]
+  Epoch 499/500 | Loss: 5.9519 [Rec: 0.9094, KL: 0.0678, SF: 0.6281, Sparsity: 0.4955]
+  -> Curva de aprendizaje guardada en: /Users/ivansegura/Documents/GitHub/TA-GAT-GNN-gene-networks/new_implementation/out/GSE222045/figures/learning_curve_normal.png
+  [Esqueleto+GNN Inference] Target: 56212 edges. Actual: 56212 edges.
+  -> Generando baselines complementarios...
+
+==================================================
+ EVALUACIÓN DE INFERENCIA DE RED: NORMAL | GS: BioGRID
+==================================================
+
+[Ajuste Topológico Scale-Free R²]
+  - Gold Standard (BioGRID): 0.8826
+  - Pearson (Baseline): R²=0.5260, Nodes=1500, Edges=56250
+  - Spearman (Baseline): R²=0.5344, Nodes=1500, Edges=56587
+  - ARACNE (Baseline): R²=0.0373, Nodes=1500, Edges=56212
+  - WGCNA (Baseline): R²=0.4625, Nodes=1500, Edges=56212
+  - TA-GAT (GNN): R²=0.3981, Nodes=1500, Edges=56212
+
+[Rendimiento Fair Evaluation sobre 1371 genes comunes con BioGRID]
+  Pearson (Baseline):
+    Precision: 0.0108, Recall: 0.0621, Accuracy: 0.9402, F1: 0.0184, Valid Pred Edges: 48703
+  Spearman (Baseline):
+    Precision: 0.0112, Recall: 0.0647, Accuracy: 0.9398, F1: 0.0190, Valid Pred Edges: 49113
+  ARACNE (Baseline):
+    Precision: 0.0097, Recall: 0.0538, Accuracy: 0.9417, F1: 0.0164, Valid Pred Edges: 47177
+  WGCNA (Baseline):
+    Precision: 0.0136, Recall: 0.0760, Accuracy: 0.9418, F1: 0.0230, Valid Pred Edges: 47512
+  TA-GAT (GNN):
+    Precision: 0.0134, Recall: 0.0757, Accuracy: 0.9414, F1: 0.0228, Valid Pred Edges: 47843
+
+==================================================
+ EVALUACIÓN DE INFERENCIA DE RED: NORMAL | GS: STRING
+==================================================
+
+[Ajuste Topológico Scale-Free R²]
+  - Gold Standard (STRING): 0.8050
+  - Pearson (Baseline): R²=0.5260, Nodes=1500, Edges=56250
+  - Spearman (Baseline): R²=0.5344, Nodes=1500, Edges=56587
+  - ARACNE (Baseline): R²=0.0373, Nodes=1500, Edges=56212
+  - WGCNA (Baseline): R²=0.4625, Nodes=1500, Edges=56212
+  - TA-GAT (GNN): R²=0.3981, Nodes=1500, Edges=56212
+
+[Rendimiento Fair Evaluation sobre 1437 genes comunes con STRING]
+  Pearson (Baseline):
+    Precision: 0.0458, Recall: 0.1100, Accuracy: 0.9321, F1: 0.0647, Valid Pred Edges: 52926
+  Spearman (Baseline):
+    Precision: 0.0502, Recall: 0.1214, Accuracy: 0.9322, F1: 0.0711, Valid Pred Edges: 53241
+  ARACNE (Baseline):
+    Precision: 0.0326, Recall: 0.0766, Accuracy: 0.9318, F1: 0.0458, Valid Pred Edges: 51718
+  WGCNA (Baseline):
+    Precision: 0.0562, Recall: 0.1329, Accuracy: 0.9339, F1: 0.0790, Valid Pred Edges: 52054
+  TA-GAT (GNN):
+    Precision: 0.0611, Recall: 0.1449, Accuracy: 0.9342, F1: 0.0859, Valid Pred Edges: 52285
+
+==================================================
+ EVALUACIÓN DE INFERENCIA DE RED: NORMAL | GS: GeneMANIA
+==================================================
+
+[Ajuste Topológico Scale-Free R²]
+  - Gold Standard (GeneMANIA): 0.7381
+  - Pearson (Baseline): R²=0.5260, Nodes=1500, Edges=56250
+  - Spearman (Baseline): R²=0.5344, Nodes=1500, Edges=56587
+  - ARACNE (Baseline): R²=0.0373, Nodes=1500, Edges=56212
+  - WGCNA (Baseline): R²=0.4625, Nodes=1500, Edges=56212
+  - TA-GAT (GNN): R²=0.3981, Nodes=1500, Edges=56212
+
+[Rendimiento Fair Evaluation sobre 1433 genes comunes con GeneMANIA]
+  Pearson (Baseline):
+    Precision: 0.0505, Recall: 0.1151, Accuracy: 0.9314, F1: 0.0702, Valid Pred Edges: 52573
+  Spearman (Baseline):
+    Precision: 0.0540, Recall: 0.1240, Accuracy: 0.9315, F1: 0.0753, Valid Pred Edges: 52941
+  ARACNE (Baseline):
+    Precision: 0.0332, Recall: 0.0741, Accuracy: 0.9307, F1: 0.0459, Valid Pred Edges: 51455
+  WGCNA (Baseline):
+    Precision: 0.0576, Recall: 0.1292, Accuracy: 0.9328, F1: 0.0797, Valid Pred Edges: 51794
+  TA-GAT (GNN):
+    Precision: 0.0614, Recall: 0.1386, Accuracy: 0.9330, F1: 0.0851, Valid Pred Edges: 52057
+  -> Matrices de adyacencia exportadas a: /Users/ivansegura/Documents/GitHub/TA-GAT-GNN-gene-networks/new_implementation/out/GSE222045/normal
+
+============================================================
+ INICIANDO PIPELINE: TUMOR
+============================================================
+
+[1] Extrayendo Redes Base Individuales y Ensemble...
+
+[TA-GAT] Entrenando GNN (Epochs: 500)...
+  Epoch 000/500 | Loss: 34.9539 [Rec: 6.6363, KL: 0.0024, SF: 0.8121, Sparsity: 0.4945]
+  Epoch 050/500 | Loss: 7.0873 [Rec: 1.0943, KL: 0.0154, SF: 0.7347, Sparsity: 0.4885]
+  Epoch 100/500 | Loss: 6.2864 [Rec: 0.9381, KL: 0.0296, SF: 0.7252, Sparsity: 0.4855]
+  Epoch 150/500 | Loss: 6.0690 [Rec: 0.9062, KL: 0.0366, SF: 0.6958, Sparsity: 0.4887]
+  Epoch 200/500 | Loss: 5.9346 [Rec: 0.8907, KL: 0.0419, SF: 0.6671, Sparsity: 0.4904]
+  Epoch 250/500 | Loss: 5.8402 [Rec: 0.8799, KL: 0.0469, SF: 0.6464, Sparsity: 0.4923]
+  Epoch 300/500 | Loss: 5.7790 [Rec: 0.8684, KL: 0.0503, SF: 0.6447, Sparsity: 0.4927]
+  Epoch 350/500 | Loss: 5.7222 [Rec: 0.8576, KL: 0.0534, SF: 0.6430, Sparsity: 0.4935]
+  Epoch 400/500 | Loss: 5.6891 [Rec: 0.8510, KL: 0.0558, SF: 0.6429, Sparsity: 0.4944]
+  Epoch 450/500 | Loss: 5.6699 [Rec: 0.8465, KL: 0.0578, SF: 0.6447, Sparsity: 0.4933]
+  Epoch 499/500 | Loss: 5.6598 [Rec: 0.8511, KL: 0.0593, SF: 0.6282, Sparsity: 0.4933]
+  -> Curva de aprendizaje guardada en: /Users/ivansegura/Documents/GitHub/TA-GAT-GNN-gene-networks/new_implementation/out/GSE222045/figures/learning_curve_tumor.png
+  [Esqueleto+GNN Inference] Target: 56212 edges. Actual: 56212 edges.
+  -> Generando baselines complementarios...
+
+==================================================
+ EVALUACIÓN DE INFERENCIA DE RED: TUMOR | GS: BioGRID
+==================================================
+
+[Ajuste Topológico Scale-Free R²]
+  - Gold Standard (BioGRID): 0.8826
+  - Pearson (Baseline): R²=0.6961, Nodes=1500, Edges=56250
+  - Spearman (Baseline): R²=0.6986, Nodes=1500, Edges=56364
+  - ARACNE (Baseline): R²=0.1840, Nodes=1500, Edges=56212
+  - WGCNA (Baseline): R²=0.7085, Nodes=1500, Edges=56212
+  - TA-GAT (GNN): R²=0.7000, Nodes=1500, Edges=56212
+
+[Rendimiento Fair Evaluation sobre 1371 genes comunes con BioGRID]
+  Pearson (Baseline):
+    Precision: 0.0244, Recall: 0.1435, Accuracy: 0.9405, F1: 0.0417, Valid Pred Edges: 49829
+  Spearman (Baseline):
+    Precision: 0.0229, Recall: 0.1345, Accuracy: 0.9405, F1: 0.0392, Valid Pred Edges: 49678
+  ARACNE (Baseline):
+    Precision: 0.0105, Recall: 0.0583, Accuracy: 0.9422, F1: 0.0179, Valid Pred Edges: 46838
+  WGCNA (Baseline):
+    Precision: 0.0312, Recall: 0.1794, Accuracy: 0.9423, F1: 0.0532, Valid Pred Edges: 48754
+  TA-GAT (GNN):
+    Precision: 0.0302, Recall: 0.1741, Accuracy: 0.9421, F1: 0.0515, Valid Pred Edges: 48874
+
+==================================================
+ EVALUACIÓN DE INFERENCIA DE RED: TUMOR | GS: STRING
+==================================================
+
+[Ajuste Topológico Scale-Free R²]
+  - Gold Standard (STRING): 0.8050
+  - Pearson (Baseline): R²=0.6961, Nodes=1500, Edges=56250
+  - Spearman (Baseline): R²=0.6986, Nodes=1500, Edges=56364
+  - ARACNE (Baseline): R²=0.1840, Nodes=1500, Edges=56212
+  - WGCNA (Baseline): R²=0.7085, Nodes=1500, Edges=56212
+  - TA-GAT (GNN): R²=0.7000, Nodes=1500, Edges=56212
+
+[Rendimiento Fair Evaluation sobre 1437 genes comunes con STRING]
+  Pearson (Baseline):
+    Precision: 0.1835, Recall: 0.4505, Accuracy: 0.9455, F1: 0.2608, Valid Pred Edges: 54063
+  Spearman (Baseline):
+    Precision: 0.1623, Recall: 0.3971, Accuracy: 0.9434, F1: 0.2305, Valid Pred Edges: 53866
+  ARACNE (Baseline):
+    Precision: 0.0380, Recall: 0.0887, Accuracy: 0.9327, F1: 0.0532, Valid Pred Edges: 51365
+  WGCNA (Baseline):
+    Precision: 0.2188, Recall: 0.5302, Accuracy: 0.9496, F1: 0.3097, Valid Pred Edges: 53376
+  TA-GAT (GNN):
+    Precision: 0.2117, Recall: 0.5132, Accuracy: 0.9488, F1: 0.2998, Valid Pred Edges: 53392
+
+==================================================
+ EVALUACIÓN DE INFERENCIA DE RED: TUMOR | GS: GeneMANIA
+==================================================
+
+[Ajuste Topológico Scale-Free R²]
+  - Gold Standard (GeneMANIA): 0.7381
+  - Pearson (Baseline): R²=0.6961, Nodes=1500, Edges=56250
+  - Spearman (Baseline): R²=0.6986, Nodes=1500, Edges=56364
+  - ARACNE (Baseline): R²=0.1840, Nodes=1500, Edges=56212
+  - WGCNA (Baseline): R²=0.7085, Nodes=1500, Edges=56212
+  - TA-GAT (GNN): R²=0.7000, Nodes=1500, Edges=56212
+
+[Rendimiento Fair Evaluation sobre 1433 genes comunes con GeneMANIA]
+  Pearson (Baseline):
+    Precision: 0.1447, Recall: 0.3351, Accuracy: 0.9405, F1: 0.2021, Valid Pred Edges: 53425
+  Spearman (Baseline):
+    Precision: 0.1350, Recall: 0.3112, Accuracy: 0.9396, F1: 0.1883, Valid Pred Edges: 53217
+  ARACNE (Baseline):
+    Precision: 0.0369, Recall: 0.0818, Accuracy: 0.9314, F1: 0.0509, Valid Pred Edges: 51079
+  WGCNA (Baseline):
+    Precision: 0.1731, Recall: 0.3965, Accuracy: 0.9438, F1: 0.2410, Valid Pred Edges: 52841
+  TA-GAT (GNN):
+    Precision: 0.1683, Recall: 0.3851, Accuracy: 0.9434, F1: 0.2342, Valid Pred Edges: 52805
+  -> Matrices de adyacencia exportadas a: /Users/ivansegura/Documents/GitHub/TA-GAT-GNN-gene-networks/new_implementation/out/GSE222045/tumor
+
+######################################################################
+                     RESUMEN FINAL DE BENCHMARKS
+######################################################################
+
+[TABLA 1: RENDIMIENTO VS GOLD STANDARDS (SUB-RED COMÚN)]
+Condición Gold Standard   Modelo Precision Recall Accuracy     F1
+   Normal       BioGRID  Pearson    0.0108 0.0621   0.9402 0.0184
+   Normal       BioGRID Spearman    0.0112 0.0647   0.9398 0.0190
+   Normal       BioGRID   ARACNE    0.0097 0.0538   0.9417 0.0164
+   Normal       BioGRID    WGCNA    0.0136 0.0760   0.9418 0.0230
+   Normal       BioGRID   TA-GAT    0.0134 0.0757   0.9414 0.0228
+   Normal        STRING  Pearson    0.0458 0.1100   0.9321 0.0647
+   Normal        STRING Spearman    0.0502 0.1214   0.9322 0.0711
+   Normal        STRING   ARACNE    0.0326 0.0766   0.9318 0.0458
+   Normal        STRING    WGCNA    0.0562 0.1329   0.9339 0.0790
+   Normal        STRING   TA-GAT    0.0611 0.1449   0.9342 0.0859
+   Normal     GeneMANIA  Pearson    0.0505 0.1151   0.9314 0.0702
+   Normal     GeneMANIA Spearman    0.0540 0.1240   0.9315 0.0753
+   Normal     GeneMANIA   ARACNE    0.0332 0.0741   0.9307 0.0459
+   Normal     GeneMANIA    WGCNA    0.0576 0.1292   0.9328 0.0797
+   Normal     GeneMANIA   TA-GAT    0.0614 0.1386   0.9330 0.0851
+    Tumor       BioGRID  Pearson    0.0244 0.1435   0.9405 0.0417
+    Tumor       BioGRID Spearman    0.0229 0.1345   0.9405 0.0392
+    Tumor       BioGRID   ARACNE    0.0105 0.0583   0.9422 0.0179
+    Tumor       BioGRID    WGCNA    0.0312 0.1794   0.9423 0.0532
+    Tumor       BioGRID   TA-GAT    0.0302 0.1741   0.9421 0.0515
+    Tumor        STRING  Pearson    0.1835 0.4505   0.9455 0.2608
+    Tumor        STRING Spearman    0.1623 0.3971   0.9434 0.2305
+    Tumor        STRING   ARACNE    0.0380 0.0887   0.9327 0.0532
+    Tumor        STRING    WGCNA    0.2188 0.5302   0.9496 0.3097
+    Tumor        STRING   TA-GAT    0.2117 0.5132   0.9488 0.2998
+    Tumor     GeneMANIA  Pearson    0.1447 0.3351   0.9405 0.2021
+    Tumor     GeneMANIA Spearman    0.1350 0.3112   0.9396 0.1883
+    Tumor     GeneMANIA   ARACNE    0.0369 0.0818   0.9314 0.0509
+    Tumor     GeneMANIA    WGCNA    0.1731 0.3965   0.9438 0.2410
+    Tumor     GeneMANIA   TA-GAT    0.1683 0.3851   0.9434 0.2342
+
+[TABLA 2: MÉTRICAS DE TOPOLOGÍA (REDES COMPLETAS)]
+Condición   Modelo  Nodes  Edges Avg Degree Clustering  Diameter Scale-Free R²
+   Normal  Pearson   1500  56250      75.00     0.4502         5        0.5260
+   Normal Spearman   1500  56587      75.45     0.4325         4        0.5344
+   Normal   ARACNE   1500  56212      74.95     0.0513         3        0.0373
+   Normal    WGCNA   1500  56212      74.95     0.3715         6        0.4625
+   Normal   TA-GAT   1500  56212      74.95     0.3894         6        0.3981
+    Tumor  Pearson   1500  56250      75.00     0.5559         6        0.6961
+    Tumor Spearman   1500  56364      75.15     0.5344         5        0.6986
+    Tumor   ARACNE   1500  56212      74.95     0.0578         3        0.1840
+    Tumor    WGCNA   1500  56212      74.95     0.4534         9        0.7085
+    Tumor   TA-GAT   1500  56212      74.95     0.4639         8        0.7000
+
+######################################################################
+
+
+[Análisis de Hubs - Normal]
+  Top 20 Hubs identificados. TFs encontrados: 12 (60.00%)
+   Gene  Degree  is_TF
+  STAT1   279.0   True
+   E2F3   266.0   True
+  ZNF10   263.0   True
+   PAX6   262.0   True
+ARL6IP1   250.0  False
+ZSCAN26   247.0   True
+ CCDC47   243.0  False
+  OXSR1   243.0  False
+ ZBTB18   240.0   True
+    CAT   238.0  False
+   ETV4   238.0   True
+  JAZF1   236.0   True
+ TOPBP1   236.0  False
+  FOXH1   234.0   True
+ INSIG2   233.0  False
+  MYBL2   233.0   True
+  LCORL   233.0   True
+  TFDP1   230.0   True
+  EIF3L   230.0  False
+   CDK2   229.0  False
+
+[Análisis de Hubs - Tumor]
+  Top 20 Hubs identificados. TFs encontrados: 6 (30.00%)
+  Gene  Degree  is_TF
+ LCORL   367.0   True
+  LHX2   334.0   True
+  E2F7   326.0   True
+ CENPA   318.0   True
+ FOXM1   317.0   True
+ KIF11   316.0  False
+  SKA3   314.0  False
+ CDCA8   313.0  False
+  MELK   309.0  False
+ NCAPG   308.0  False
+ ZWINT   305.0  False
+ CDCA2   301.0  False
+  E2F1   299.0   True
+KIF20A   298.0  False
+ GTSE1   298.0  False
+ LMNB1   295.0  False
+NUSAP1   295.0  False
+  NUF2   294.0  False
+NCAPG2   294.0  False
+   TTK   293.0  False
+
+[ÉXITO] Archivo 'hubs_comparison.csv' generado en /Users/ivansegura/Documents/GitHub/TA-GAT-GNN-gene-networks/new_implementation/out/GSE222045
+
+[Análisis Clínico de Supervivencia] Iniciando validación cruzada con TCGA/OpenTargets...
+  -> Extrayendo estado clínico/pronóstico para los Top 20 Hubs Tumorales de la GNN...
+
+  [OK] Tabla de validación pronóstica clínica exportada a: /Users/ivansegura/Documents/GitHub/TA-GAT-GNN-gene-networks/new_implementation/out/GSE222045/clinical_survival_validation.csv
+  -> Encontrados 20 genes Hub de TA-GAT con roles clínicamente conocidos y documentados en cáncer (Driver/Supresor).
+  Gene                                                                                                                                                                   Known_Cancer_Role
+ LCORL                                                                                                                                        No explicit cancer annotations in public DBs
+  LHX2                                                                                                                          Positive Regulation Of Neural Precursor Cell Proliferation
+  E2F7                                                                                                                                                            Gastric Cancer Network 1
+ CENPA                                                                                                                                        No explicit cancer annotations in public DBs
+ FOXM1                                       Nuclear events stimulated by ALK signaling in cancer | Signaling by ALK in cancer | Epithelial to mesenchymal transition in colorectal cancer
+ KIF11                                                                                                                                                                  Mitotic Cell Cycle
+  SKA3                                                                                                                                                                  Mitotic Cell Cycle
+ CDCA8                                                                                          Mitotic Cell Cycle | Positive Regulation Of Mitotic Cell Cycle Spindle Assembly Checkpoint
+  MELK                                                                         Cell Population Proliferation | Neural Precursor Cell Proliferation | G2/M Transition Of Mitotic Cell Cycle
+ NCAPG                                                                                                                                        No explicit cancer annotations in public DBs
+ ZWINT                                                                                                                                        No explicit cancer annotations in public DBs
+ CDCA2                                                                                                                                                                  Meiotic Cell Cycle
+  E2F1 Integrated breast cancer pathway | rb tumor suppressor/checkpoint signaling in response to dna damage | Aberrant regulation of mitotic G1/S transition in cancer due to RB1 defects
+KIF20A                                                                                                                                        No explicit cancer annotations in public DBs
+ GTSE1                                                                                                                      Dna Damage Response, Signal Transduction By P53 Class Mediator
+ LMNB1                                                                                                                                        No explicit cancer annotations in public DBs
+NUSAP1                                                                                                                                        No explicit cancer annotations in public DBs
+  NUF2                                                                                                                                        No explicit cancer annotations in public DBs
+NCAPG2                                                                                                                                        No explicit cancer annotations in public DBs
+   TTK                                                                                                                                                       Retinoblastoma gene in cancer
+
+[Análisis Funcional] Procesando red de 1500 genes...
+  -> Calculando clusters (Louvain)...
+  -> Generando visualización de módulos...
+  -> 4 clusters principales identificados (>=15 genes).
+    - Análisis para Cluster 0 (336 genes)...
+      [OK] GO: 231 términos significativos encontrados.
+      [OK] KEGG: 21 términos significativos encontrados.
+    - Análisis para Cluster 1 (385 genes)...
+      [OK] GO: 1 términos significativos encontrados.
+      [INFO] KEGG: Sin enriquecimiento para este cluster.
+    - Análisis para Cluster 15 (281 genes)...
+      [OK] GO: 266 términos significativos encontrados.
+      [OK] KEGG: 57 términos significativos encontrados.
+    - Análisis para Cluster 4 (478 genes)...
+      [INFO] GO: Sin enriquecimiento para este cluster.
+      [INFO] KEGG: Sin enriquecimiento para este cluster.
+  -> Resultados de análisis funcional guardados en: /Users/ivansegura/Documents/GitHub/TA-GAT-GNN-gene-networks/new_implementation/out/GSE222045
+
+[COMPLETADO] Todas las ejecuciones de TA-GAT han terminado con éxito.

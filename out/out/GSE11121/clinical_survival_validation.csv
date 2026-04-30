@@ -1,0 +1,21 @@
+Gene,Hub_Degree_TA_GAT,Is_TF,Known_Cancer_Role
+MELK,36.0,No,G2/M Transition Of Mitotic Cell Cycle | Neural Precursor Cell Proliferation | Cell Population Proliferation
+CEP55,36.0,No,No explicit cancer annotations in public DBs
+FOXM1,36.0,Yes,Signaling by ALK in cancer | Epithelial to mesenchymal transition in colorectal cancer | Nuclear events stimulated by ALK signaling in cancer
+CCNB2,34.0,No,Retinoblastoma gene in cancer | estrogen responsive protein efp controls cell cycle and breast tumors growth
+TTK,34.0,No,Retinoblastoma gene in cancer
+KIF20A,33.0,No,No explicit cancer annotations in public DBs
+KIF23,33.0,No,MicroRNAs in cancer - Homo sapiens (human)
+CCNA2,33.0,No,Retinoblastoma gene in cancer | Pathways in cancer - Homo sapiens (human) | Transcriptional misregulation in cancer - Homo sapiens (human)
+CDCA8,32.0,No,Positive Regulation Of Mitotic Cell Cycle Spindle Assembly Checkpoint | Mitotic Cell Cycle
+BIRC5,32.0,No,Chromosomal and microsatellite instability in colorectal cancer | Colorectal cancer - Homo sapiens (human) | Hepatitis C and Hepatocellular Carcinoma
+PTTG1,32.0,No,Dna Damage Response
+DLGAP5,32.0,No,Regulation Of Mitotic Cell Cycle
+UBE2C,32.0,No,Gastric Cancer Network 1 | Gastric Cancer Network 2 | Aberrant regulation of mitotic exit in cancer due to RB1 defects
+E2F8,32.0,Yes,Cell Cycle Comprising Mitosis Without Cytokinesis
+PRC1,31.0,No,Positive Regulation Of Cell Population Proliferation
+NDC80,31.0,No,G2/Mi Transition Of Meiotic Cell Cycle | Positive Regulation Of Mitotic Cell Cycle Spindle Assembly Checkpoint | Mitotic Cell Cycle
+RAD51AP1,31.0,No,Meiotic Cell Cycle | Dna Damage Response
+MAD2L1,31.0,No,Negative Regulation Of Mitotic Cell Cycle | Positive Regulation Of Mitotic Cell Cycle Spindle Assembly Checkpoint | Negative Regulation Of Mitotic Cell Cycle Phase Transition
+CENPE,31.0,No,Mitotic Cell Cycle
+HJURP,31.0,No,No explicit cancer annotations in public DBs

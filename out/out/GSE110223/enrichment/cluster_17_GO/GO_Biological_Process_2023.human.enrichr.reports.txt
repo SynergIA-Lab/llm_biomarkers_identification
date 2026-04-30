@@ -1,0 +1,803 @@
+Gene_set	Term	Overlap	P-value	Adjusted P-value	Old P-value	Old Adjusted P-value	Odds Ratio	Combined Score	Genes
+GO_Biological_Process_2023	Spindle Assembly Checkpoint Signaling (GO:0071173)	6/26	1.833180e-09	4.900701e-07	0	0	6.857586e+01	1.379555e+03	CDC20;BUB1B;TTK;TRIP13;ZWINT;MAD2L1
+GO_Biological_Process_2023	Mitotic Spindle Assembly Checkpoint Signaling (GO:0007094)	6/26	1.833180e-09	4.900701e-07	0	0	6.857586e+01	1.379555e+03	CDC20;BUB1B;TTK;TRIP13;ZWINT;MAD2L1
+GO_Biological_Process_2023	Mitotic Spindle Checkpoint Signaling (GO:0071174)	6/26	1.833180e-09	4.900701e-07	0	0	6.857586e+01	1.379555e+03	CDC20;BUB1B;TTK;TRIP13;ZWINT;MAD2L1
+GO_Biological_Process_2023	Negative Regulation Of Mitotic Metaphase/Anaphase Transition (GO:0045841)	6/28	2.977457e-09	5.969802e-07	0	0	6.233542e+01	1.223781e+03	CDC20;BUB1B;TTK;TRIP13;ZWINT;MAD2L1
+GO_Biological_Process_2023	Chemokine-Mediated Signaling Pathway (GO:0070098)	6/57	2.573952e-07	3.634455e-05	0	0	2.685057e+01	4.073945e+02	CXCL10;CXCL11;CXCL12;CXCL1;CXCL3;CXCL2
+GO_Biological_Process_2023	Cellular Response To Chemokine (GO:1990869)	6/59	3.172217e-07	3.634455e-05	0	0	2.583474e+01	3.865824e+02	CXCL10;CXCL11;CXCL12;CXCL1;CXCL3;CXCL2
+GO_Biological_Process_2023	Microtubule Cytoskeleton Organization Involved In Mitosis (GO:1902850)	6/59	3.172217e-07	3.634455e-05	0	0	2.583474e+01	3.865824e+02	CCNB1;KIF4A;CDK1;TTK;DLGAP5;RAN
+GO_Biological_Process_2023	Antimicrobial Humoral Response (GO:0019730)	7/100	4.210043e-07	4.220568e-05	0	0	1.734159e+01	2.545853e+02	CXCL10;CXCL11;CXCL1;DEFB1;LYZ;CXCL3;CXCL2
+GO_Biological_Process_2023	Antimicrobial Humoral Immune Response Mediated By Antimicrobial Peptide (GO:0061844)	6/65	5.686649e-07	5.067436e-05	0	0	2.320047e+01	3.336221e+02	CXCL10;CXCL11;CXCL1;DEFB1;CXCL3;CXCL2
+GO_Biological_Process_2023	Neutrophil Chemotaxis (GO:0030593)	6/70	8.860219e-07	7.105896e-05	0	0	2.138254e+01	2.979983e+02	CXCL10;CXCL11;EDN3;CXCL1;CXCL3;CXCL2
+GO_Biological_Process_2023	Granulocyte Chemotaxis (GO:0071621)	6/73	1.137550e-06	8.293776e-05	0	0	2.042203e+01	2.795088e+02	CXCL10;CXCL11;EDN3;CXCL1;CXCL3;CXCL2
+GO_Biological_Process_2023	Neutrophil Migration (GO:1990266)	6/77	1.560919e-06	1.043214e-04	0	0	1.926761e+01	2.576124e+02	CXCL10;CXCL11;EDN3;CXCL1;CXCL3;CXCL2
+GO_Biological_Process_2023	Regulation Of Attachment Of Spindle Microtubules To Kinetochore (GO:0051988)	3/9	8.011822e-06	4.942678e-04	0	0	1.105611e+02	1.297390e+03	CCNB1;RACGAP1;ECT2
+GO_Biological_Process_2023	Positive Regulation Of Mitotic Cell Cycle Phase Transition (GO:1901992)	5/63	1.107860e-05	6.346453e-04	0	0	1.944455e+01	2.218720e+02	CDC20;CCNB1;RRM2;CDK1;DLGAP5
+GO_Biological_Process_2023	Mitotic Cell Cycle Phase Transition (GO:0044772)	6/111	1.313406e-05	6.583446e-04	0	0	1.300624e+01	1.461941e+02	CCNA2;CCNB2;CCNB1;CDK1;FOXM1;CDKN3
+GO_Biological_Process_2023	Mitotic Sister Chromatid Segregation (GO:0000070)	6/111	1.313406e-05	6.583446e-04	0	0	1.300624e+01	1.461941e+02	CCNB1;NCAPG2;ZWINT;RAN;CEP55;DLGAP5
+GO_Biological_Process_2023	Cellular Response To Molecule Of Bacterial Origin (GO:0071219)	6/117	1.774151e-05	8.134548e-04	0	0	1.229947e+01	1.345513e+02	CXCL10;CXCL11;HMGB2;CXCL1;CXCL3;CXCL2
+GO_Biological_Process_2023	Sister Chromatid Segregation (GO:0000819)	4/34	1.825709e-05	8.134548e-04	0	0	2.977828e+01	3.249095e+02	TOP2A;NCAPG2;ZWINT;RAN
+GO_Biological_Process_2023	Cellular Response To Lipopolysaccharide (GO:0071222)	6/124	2.467966e-05	1.035694e-03	0	0	1.156575e+01	1.227072e+02	CXCL10;CXCL11;HMGB2;CXCL1;CXCL3;CXCL2
+GO_Biological_Process_2023	Regulation Of Mitotic Cell Cycle (GO:0007346)	6/125	2.582778e-05	1.035694e-03	0	0	1.146798e+01	1.211484e+02	CDC20;CCNB1;CKS2;ASNS;DLGAP5;MAD2L1
+GO_Biological_Process_2023	G2/M Transition Of Mitotic Cell Cycle (GO:0000086)	4/38	2.864901e-05	1.094119e-03	0	0	2.626966e+01	2.747910e+02	CCNA2;CCNB1;CDK1;FOXM1
+GO_Biological_Process_2023	Cell Cycle G2/M Phase Transition (GO:0044839)	4/40	3.521908e-05	1.283895e-03	0	0	2.480774e+01	2.543767e+02	CCNA2;CCNB1;CDK1;FOXM1
+GO_Biological_Process_2023	Mitotic Spindle Organization (GO:0007052)	5/85	4.770380e-05	1.663411e-03	0	0	1.408168e+01	1.401197e+02	CCNB1;KIF4A;TTK;DLGAP5;RAN
+GO_Biological_Process_2023	Negative Regulation Of Ubiquitin-Protein Transferase Activity (GO:0051444)	3/17	6.313109e-05	2.109630e-03	0	0	4.736429e+01	4.580267e+02	CDC20;BUB1B;MAD2L1
+GO_Biological_Process_2023	Positive Regulation Of Chromosome Segregation (GO:0051984)	3/18	7.550238e-05	2.422116e-03	0	0	4.420444e+01	4.195597e+02	CCNB1;NCAPG2;CDK1
+GO_Biological_Process_2023	Response To Lipopolysaccharide (GO:0032496)	6/159	9.898677e-05	3.053361e-03	0	0	8.904215e+00	8.210153e+01	CXCL10;CXCL11;HMGB2;CXCL1;CXCL3;CXCL2
+GO_Biological_Process_2023	Hydrogen Peroxide Catabolic Process (GO:0042744)	3/20	1.047727e-04	3.086473e-03	0	0	3.900000e+01	3.573850e+02	PRDX4;GPX3;HBB
+GO_Biological_Process_2023	Regulation Of Cyclin-Dependent Protein Kinase Activity (GO:1904029)	4/53	1.077572e-04	3.086473e-03	0	0	1.821417e+01	1.663979e+02	CCNA2;CCNB2;CCNB1;CDKN3
+GO_Biological_Process_2023	Cellular Response To Oxygen-Containing Compound (GO:1901701)	9/406	1.145183e-04	3.118738e-03	0	0	5.265383e+00	4.778217e+01	CXCL10;CXCL11;ITPKA;HMGB2;CXCL1;FOS;CXCL3;ECT2;CXCL2
+GO_Biological_Process_2023	Inflammatory Response (GO:0006954)	7/236	1.166610e-04	3.118738e-03	0	0	6.994313e+00	6.334216e+01	CXCL10;CXCL11;CXCL1;FOS;LYZ;CXCL3;CXCL2
+GO_Biological_Process_2023	Mitotic Cytokinesis (GO:0000281)	4/59	1.639568e-04	4.241721e-03	0	0	1.622227e+01	1.413918e+02	RACGAP1;KIF4A;ECT2;CEP55
+GO_Biological_Process_2023	Positive Regulation Of Cell Cycle Process (GO:0090068)	5/118	2.255759e-04	5.653496e-03	0	0	9.952735e+00	8.357166e+01	EDN3;RACGAP1;NCAPG2;ECT2;MAD2L1
+GO_Biological_Process_2023	GMP Biosynthetic Process (GO:0006177)	2/6	3.169822e-04	7.703629e-03	0	0	1.093571e+02	8.810539e+02	HPRT1;PAICS
+GO_Biological_Process_2023	Positive Regulation Of Protein Localization To Nucleus (GO:1900182)	4/72	3.539365e-04	8.348738e-03	0	0	1.311236e+01	1.041960e+02	CCT6A;CDK1;ECT2;RAN
+GO_Biological_Process_2023	DNA Metabolic Process (GO:0006259)	7/288	3.932914e-04	9.011991e-03	0	0	5.684929e+00	4.457530e+01	TOP2A;RFC4;CDK1;HMGB2;KPNA2;RAN;MCM2
+GO_Biological_Process_2023	Defense Response To Gram-negative Bacterium (GO:0050829)	4/75	4.137374e-04	9.217151e-03	0	0	1.255642e+01	9.781799e+01	CHGA;HMGB2;DEFB1;LYZ
+GO_Biological_Process_2023	Regulation Of Ubiquitin-Protein Transferase Activity (GO:0051438)	3/32	4.378076e-04	9.337639e-03	0	0	2.284828e+01	1.767024e+02	CDC20;BUB1B;MAD2L1
+GO_Biological_Process_2023	IMP Biosynthetic Process (GO:0006188)	2/7	4.424318e-04	9.337639e-03	0	0	8.748132e+01	6.756378e+02	HPRT1;PAICS
+GO_Biological_Process_2023	Regulation Of Cyclin-Dependent Protein Serine/Threonine Kinase Activity (GO:0000079)	4/79	5.042630e-04	1.036972e-02	0	0	1.188434e+01	9.023085e+01	CCNA2;CCNB2;CCNB1;CDKN3
+GO_Biological_Process_2023	Cytoskeleton-Dependent Cytokinesis (GO:0061640)	4/81	5.544420e-04	1.071989e-02	0	0	1.157449e+01	8.678032e+01	RACGAP1;KIF4A;ECT2;CEP55
+GO_Biological_Process_2023	Positive Regulation Of Mitotic Nuclear Division (GO:0045840)	3/35	5.719154e-04	1.071989e-02	0	0	2.070312e+01	1.545803e+02	CDC20;EDN3;DLGAP5
+GO_Biological_Process_2023	DNA Topological Change (GO:0006265)	2/8	5.881237e-04	1.071989e-02	0	0	7.289744e+01	5.422529e+02	TOP2A;HMGB2
+GO_Biological_Process_2023	GMP Metabolic Process (GO:0046037)	2/8	5.881237e-04	1.071989e-02	0	0	7.289744e+01	5.422529e+02	HPRT1;PAICS
+GO_Biological_Process_2023	Regulation Of Mitotic Sister Chromatid Segregation (GO:0033047)	2/8	5.881237e-04	1.071989e-02	0	0	7.289744e+01	5.422529e+02	CCNB1;CDK1
+GO_Biological_Process_2023	Defense Response To Gram-positive Bacterium (GO:0050830)	4/85	6.652862e-04	1.170635e-02	0	0	1.100069e+01	8.047330e+01	CHGA;HMGB2;DEFB1;LYZ
+GO_Biological_Process_2023	Negative Regulation Of Transferase Activity (GO:0051348)	3/37	6.744113e-04	1.170635e-02	0	0	1.948333e+01	1.422609e+02	CDC20;BUB1B;MAD2L1
+GO_Biological_Process_2023	Cellular Response To Lipid (GO:0071396)	6/228	6.860327e-04	1.170635e-02	0	0	6.115253e+00	4.454708e+01	CXCL10;CXCL11;HMGB2;CXCL1;CXCL3;CXCL2
+GO_Biological_Process_2023	Purine Nucleobase Metabolic Process (GO:0006144)	2/9	7.538712e-04	1.259593e-02	0	0	6.248038e+01	4.492520e+02	HPRT1;PAICS
+GO_Biological_Process_2023	Regulation Of Cell Population Proliferation (GO:0042127)	11/766	8.467283e-04	1.385870e-02	0	0	3.402875e+00	2.407238e+01	CXCL10;CXCL11;IFITM1;EDN3;SST;HMGB2;CTSH;CXCL1;TTK;FOXM1;CDKN3
+GO_Biological_Process_2023	T Cell Chemotaxis (GO:0010818)	2/10	9.394885e-04	1.421641e-02	0	0	5.466758e+01	3.810426e+02	CXCL10;CXCL11
+GO_Biological_Process_2023	Protein Localization To Condensed Chromosome (GO:1903083)	2/10	9.394885e-04	1.421641e-02	0	0	5.466758e+01	3.810426e+02	CDK1;TTK
+GO_Biological_Process_2023	Mitotic Spindle Elongation (GO:0000022)	2/10	9.394885e-04	1.421641e-02	0	0	5.466758e+01	3.810426e+02	RACGAP1;KIF4A
+GO_Biological_Process_2023	Mitotic Spindle Midzone Assembly (GO:0051256)	2/10	9.394885e-04	1.421641e-02	0	0	5.466758e+01	3.810426e+02	RACGAP1;KIF4A
+GO_Biological_Process_2023	Nitrogen Compound Transport (GO:0071705)	5/163	9.864564e-04	1.465070e-02	0	0	7.101913e+00	4.915512e+01	SLC36A1;SLC7A5;RACGAP1;HBB;ZG16
+GO_Biological_Process_2023	Positive Regulation Of Metaphase/Anaphase Transition Of Cell Cycle (GO:1902101)	2/11	1.144791e-03	1.610741e-02	0	0	4.859096e+01	3.290839e+02	CDC20;DLGAP5
+GO_Biological_Process_2023	Positive Regulation Of Mitotic Metaphase/Anaphase Transition (GO:0045842)	2/11	1.144791e-03	1.610741e-02	0	0	4.859096e+01	3.290839e+02	CDC20;DLGAP5
+GO_Biological_Process_2023	Protein Localization To Kinetochore (GO:0034501)	2/11	1.144791e-03	1.610741e-02	0	0	4.859096e+01	3.290839e+02	CDK1;TTK
+GO_Biological_Process_2023	Mitotic Nuclear Division (GO:0140014)	3/45	1.199013e-03	1.657946e-02	0	0	1.576587e+01	1.060453e+02	NCAPG2;ZWINT;RAN
+GO_Biological_Process_2023	Cytokine-Mediated Signaling Pathway (GO:0019221)	6/257	1.273579e-03	1.731204e-02	0	0	5.400742e+00	3.600094e+01	CXCL10;CXCL11;CXCL12;CXCL1;CXCL3;CXCL2
+GO_Biological_Process_2023	DNA Conformation Change (GO:0071103)	2/12	1.369597e-03	1.771639e-02	0	0	4.372967e+01	2.883202e+02	TOP2A;HMGB2
+GO_Biological_Process_2023	Alanine Transport (GO:0032328)	2/12	1.369597e-03	1.771639e-02	0	0	4.372967e+01	2.883202e+02	SLC36A1;SLC7A5
+GO_Biological_Process_2023	Folic Acid Metabolic Process (GO:0046655)	2/12	1.369597e-03	1.771639e-02	0	0	4.372967e+01	2.883202e+02	MTHFD2;SLC25A32
+GO_Biological_Process_2023	Regulation Of Mitotic Metaphase/Anaphase Transition (GO:0030071)	3/49	1.536035e-03	1.955397e-02	0	0	1.439203e+01	9.323949e+01	CDC20;CCNB1;DLGAP5
+GO_Biological_Process_2023	Regulation Of Epithelial Cell Migration (GO:0010632)	3/50	1.628613e-03	2.009458e-02	0	0	1.408511e+01	9.042676e+01	ENPP2;CTSH;PFN2
+GO_Biological_Process_2023	Blood Circulation (GO:0008015)	3/50	1.628613e-03	2.009458e-02	0	0	1.408511e+01	9.042676e+01	CXCL10;CXCL12;EDN3
+GO_Biological_Process_2023	Regulation Of Protein Serine/Threonine Kinase Activity (GO:0071900)	4/112	1.855254e-03	2.254415e-02	0	0	8.239284e+00	5.182290e+01	CCNA2;CCNB2;CCNB1;CDKN3
+GO_Biological_Process_2023	Negative Regulation Of Protein Ubiquitination (GO:0031397)	3/54	2.033597e-03	2.398448e-02	0	0	1.297778e+01	8.043561e+01	CDC20;BUB1B;MAD2L1
+GO_Biological_Process_2023	Positive Regulation Of Leukocyte Chemotaxis (GO:0002690)	3/54	2.033597e-03	2.398448e-02	0	0	1.297778e+01	8.043561e+01	CXCL10;CXCL12;EDN3
+GO_Biological_Process_2023	Folic Acid-Containing Compound Metabolic Process (GO:0006760)	2/15	2.159214e-03	2.473842e-02	0	0	3.363314e+01	2.064406e+02	MTHFD2;SLC25A32
+GO_Biological_Process_2023	Positive Regulation Of Mitotic Sister Chromatid Separation (GO:1901970)	2/15	2.159214e-03	2.473842e-02	0	0	3.363314e+01	2.064406e+02	CDC20;DLGAP5
+GO_Biological_Process_2023	Positive Regulation Of Lymphocyte Migration (GO:2000403)	2/16	2.460223e-03	2.779012e-02	0	0	3.122920e+01	1.876095e+02	CXCL10;CXCL12
+GO_Biological_Process_2023	Defense Response To Bacterium (GO:0042742)	5/204	2.643300e-03	2.895362e-02	0	0	5.626999e+00	3.340033e+01	CHGA;ANXA3;HMGB2;DEFB1;LYZ
+GO_Biological_Process_2023	Regulation Of Cell Cycle (GO:0051726)	6/298	2.682415e-03	2.895362e-02	0	0	4.632735e+00	2.743060e+01	CDC20;CKS2;FOXM1;DLGAP5;MCM2;CDKN3
+GO_Biological_Process_2023	T Cell Migration (GO:0072678)	2/17	2.779836e-03	2.895362e-02	0	0	2.914579e+01	1.715335e+02	CXCL10;CXCL11
+GO_Biological_Process_2023	Regulation Of Mitotic Cell Cycle Spindle Assembly Checkpoint (GO:0090266)	2/17	2.779836e-03	2.895362e-02	0	0	2.914579e+01	1.715335e+02	CCNB1;MAD2L1
+GO_Biological_Process_2023	Regulation Of Ubiquitin Protein Ligase Activity (GO:1904666)	2/17	2.779836e-03	2.895362e-02	0	0	2.914579e+01	1.715335e+02	CDC20;MAD2L1
+GO_Biological_Process_2023	Purine-Containing Compound Biosynthetic Process (GO:0072522)	2/17	2.779836e-03	2.895362e-02	0	0	2.914579e+01	1.715335e+02	HPRT1;PAICS
+GO_Biological_Process_2023	Positive Regulation Of Monocyte Chemotaxis (GO:0090026)	2/18	3.117880e-03	3.165240e-02	0	0	2.732280e+01	1.576690e+02	CXCL10;CXCL12
+GO_Biological_Process_2023	Protein Localization To Chromosome, Centromeric Region (GO:0071459)	2/18	3.117880e-03	3.165240e-02	0	0	2.732280e+01	1.576690e+02	CDK1;TTK
+GO_Biological_Process_2023	Nucleotide Biosynthetic Process (GO:0009165)	2/19	3.474178e-03	3.482864e-02	0	0	2.571429e+01	1.456045e+02	RRM2;HPRT1
+GO_Biological_Process_2023	Xenobiotic Transport (GO:0042908)	2/20	3.848558e-03	3.810548e-02	0	0	2.428449e+01	1.350232e+02	SLC7A5;ABCA8
+GO_Biological_Process_2023	Peptide Catabolic Process (GO:0043171)	2/21	4.240848e-03	4.049000e-02	0	0	2.300521e+01	1.256773e+02	ERAP2;CTSH
+GO_Biological_Process_2023	Positive Regulation Of G2/M Transition Of Mitotic Cell Cycle (GO:0010971)	2/21	4.240848e-03	4.049000e-02	0	0	2.300521e+01	1.256773e+02	CCNB1;CDK1
+GO_Biological_Process_2023	Positive Regulation Of Heart Contraction (GO:0045823)	2/21	4.240848e-03	4.049000e-02	0	0	2.300521e+01	1.256773e+02	CHGA;EDN3
+GO_Biological_Process_2023	DNA Replication (GO:0006260)	3/73	4.785522e-03	4.515281e-02	0	0	9.446190e+00	5.046306e+01	RFC4;CDK1;MCM2
+GO_Biological_Process_2023	Import Into Nucleus (GO:0051170)	3/74	4.971119e-03	4.635858e-02	0	0	9.312676e+00	4.939546e+01	MMP12;KPNA2;RAN
+GO_Biological_Process_2023	Regulation Of T Cell Migration (GO:2000404)	2/23	5.078473e-03	4.681535e-02	0	0	2.081214e+01	1.099452e+02	CXCL10;CXCL12
+GO_Biological_Process_2023	Regulation Of Apoptotic Process (GO:0042981)	9/705	5.506845e-03	4.922025e-02	0	0	2.957358e+00	1.538348e+01	TOP2A;CXCL10;LGALS2;CDK1;ASNS;CTSH;ECT2;MCM2;MAD2L1
+GO_Biological_Process_2023	ERK1 And ERK2 Cascade (GO:0070371)	2/24	5.523470e-03	4.922025e-02	0	0	1.986513e+01	1.032739e+02	CDK1;CTSH
+GO_Biological_Process_2023	Positive Regulation Of Cell Cycle G2/M Phase Transition (GO:1902751)	2/24	5.523470e-03	4.922025e-02	0	0	1.986513e+01	1.032739e+02	CCNB1;CDK1
+GO_Biological_Process_2023	Organonitrogen Compound Catabolic Process (GO:1901565)	3/78	5.756720e-03	5.053190e-02	0	0	8.814222e+00	4.545836e+01	BCHE;ERAP2;ENPP2
+GO_Biological_Process_2023	Protein Import Into Nucleus (GO:0006606)	3/79	5.964054e-03	5.053190e-02	0	0	8.697807e+00	4.455021e+01	MMP12;KPNA2;RAN
+GO_Biological_Process_2023	Regulation Of Monocyte Chemotaxis (GO:0090025)	2/25	5.985699e-03	5.053190e-02	0	0	1.900048e+01	9.725171e+01	CXCL10;CXCL12
+GO_Biological_Process_2023	Positive Regulation Of T Cell Migration (GO:2000406)	2/25	5.985699e-03	5.053190e-02	0	0	1.900048e+01	9.725171e+01	CXCL10;CXCL12
+GO_Biological_Process_2023	Wound Healing, Spreading Of Cells (GO:0044319)	2/25	5.985699e-03	5.053190e-02	0	0	1.900048e+01	9.725171e+01	CCNA2;MMP12
+GO_Biological_Process_2023	L-amino Acid Transport (GO:0015807)	2/26	6.464995e-03	5.345284e-02	0	0	1.820788e+01	9.179233e+01	SLC36A1;SLC7A5
+GO_Biological_Process_2023	Negative Regulation Of Protein Polymerization (GO:0032272)	2/26	6.464995e-03	5.345284e-02	0	0	1.820788e+01	9.179233e+01	STMN2;PFN2
+GO_Biological_Process_2023	Amino Acid Import Across Plasma Membrane (GO:0089718)	2/27	6.961191e-03	5.582875e-02	0	0	1.747868e+01	8.682368e+01	SLC36A1;SLC7A5
+GO_Biological_Process_2023	Positive Regulation Of Mitotic Cell Cycle (GO:0045931)	2/27	6.961191e-03	5.582875e-02	0	0	1.747868e+01	8.682368e+01	CCNB1;ASNS
+GO_Biological_Process_2023	Regulation Of Actin Polymerization Or Depolymerization (GO:0008064)	2/27	6.961191e-03	5.582875e-02	0	0	1.747868e+01	8.682368e+01	CXCL12;PFN2
+GO_Biological_Process_2023	Establishment Of Protein Localization To Organelle (GO:0072594)	3/85	7.301796e-03	5.798060e-02	0	0	8.058943e+00	3.964706e+01	MMP12;KPNA2;RAN
+GO_Biological_Process_2023	Positive Regulation Of Protein Import Into Nucleus (GO:0042307)	2/28	7.474125e-03	5.876714e-02	0	0	1.680558e+01	8.228530e+01	ECT2;RAN
+GO_Biological_Process_2023	Nucleic Acid Metabolic Process (GO:0090304)	2/30	8.549552e-03	6.657029e-02	0	0	1.560361e+01	7.430247e+01	KPNA2;RAN
+GO_Biological_Process_2023	Positive Regulation Of Mononuclear Cell Migration (GO:0071677)	2/31	9.111723e-03	7.026540e-02	0	0	1.506480e+01	7.077733e+01	CXCL10;CXCL12
+GO_Biological_Process_2023	Positive Regulation Of Epithelial Cell Migration (GO:0010634)	3/95	9.898103e-03	7.560266e-02	0	0	7.179348e+00	3.313565e+01	ANXA3;ENPP2;CTSH
+GO_Biological_Process_2023	Positive Regulation Of Chromosome Organization (GO:2001252)	2/33	1.028418e-02	7.708331e-02	0	0	1.409146e+01	6.449869e+01	NCAPG2;CDK1
+GO_Biological_Process_2023	Positive Regulation Of Release Of Sequestered Calcium Ion Into Cytosol (GO:0051281)	2/33	1.028418e-02	7.708331e-02	0	0	1.409146e+01	6.449869e+01	CXCL10;CXCL11
+GO_Biological_Process_2023	Negative Regulation Of Mitotic Cell Cycle (GO:0045930)	2/34	1.089415e-02	8.089918e-02	0	0	1.365041e+01	6.169343e+01	ZWINT;MAD2L1
+GO_Biological_Process_2023	Neutral Amino Acid Transport (GO:0015804)	2/35	1.151975e-02	8.398943e-02	0	0	1.323610e+01	5.908187e+01	SLC36A1;SLC7A5
+GO_Biological_Process_2023	Regulation Of G2/M Transition Of Mitotic Cell Cycle (GO:0010389)	2/35	1.151975e-02	8.398943e-02	0	0	1.323610e+01	5.908187e+01	CCNB1;CDK1
+GO_Biological_Process_2023	Positive Regulation Of Vasculature Development (GO:1904018)	3/104	1.263927e-02	9.132154e-02	0	0	6.536634e+00	2.857128e+01	HSPB6;ANXA3;CTSH
+GO_Biological_Process_2023	Regulation Of Protein Import Into Nucleus (GO:0042306)	2/38	1.348870e-02	9.573393e-02	0	0	1.213126e+01	5.223602e+01	ECT2;RAN
+GO_Biological_Process_2023	Import Into Cell (GO:0098657)	2/38	1.348870e-02	9.573393e-02	0	0	1.213126e+01	5.223602e+01	SLC36A1;SLC7A5
+GO_Biological_Process_2023	Positive Regulation Of Cytokinesis (GO:0032467)	2/39	1.417523e-02	9.972396e-02	0	0	1.180279e+01	5.023574e+01	RACGAP1;ECT2
+GO_Biological_Process_2023	Response To Lipid (GO:0033993)	3/110	1.468464e-02	1.024094e-01	0	0	6.168224e+00	2.603579e+01	GPX3;HMGB2;CTSH
+GO_Biological_Process_2023	Water-Soluble Vitamin Metabolic Process (GO:0006767)	2/40	1.487661e-02	1.028538e-01	0	0	1.149161e+01	4.835631e+01	MTHFD2;SLC25A32
+GO_Biological_Process_2023	Regulation Of Angiogenesis (GO:0045765)	4/205	1.541167e-02	1.056424e-01	0	0	4.406283e+00	1.838579e+01	CXCL10;HSPB6;ANXA3;CTSH
+GO_Biological_Process_2023	Regulation Of Cell Migration (GO:0030334)	6/434	1.578391e-02	1.072771e-01	0	0	3.138737e+00	1.302188e+01	CCNA2;IFITM1;CXCL12;SST;ENPP2;CTSH
+GO_Biological_Process_2023	Amino Acid Transmembrane Transport (GO:0003333)	2/42	1.632334e-02	1.090944e-01	0	0	1.091593e+01	4.492080e+01	SLC36A1;SLC7A5
+GO_Biological_Process_2023	Positive Regulation Of Calcium Ion Transmembrane Transport (GO:1904427)	2/42	1.632334e-02	1.090944e-01	0	0	1.091593e+01	4.492080e+01	CXCL10;CXCL11
+GO_Biological_Process_2023	Positive Regulation Of Cell Division (GO:0051781)	2/43	1.706840e-02	1.131310e-01	0	0	1.064916e+01	4.334767e+01	RACGAP1;ECT2
+GO_Biological_Process_2023	Regulation Of Small GTPase Mediated Signal Transduction (GO:0051056)	3/118	1.768707e-02	1.134748e-01	0	0	5.736812e+00	2.314758e+01	RACGAP1;ECT2;FOXM1
+GO_Biological_Process_2023	Positive Regulation Of Nucleocytoplasmic Transport (GO:0046824)	2/44	1.782771e-02	1.134748e-01	0	0	1.039508e+01	4.186100e+01	ECT2;RAN
+GO_Biological_Process_2023	Positive Regulation Of Osteoblast Differentiation (GO:0045669)	2/44	1.782771e-02	1.134748e-01	0	0	1.039508e+01	4.186100e+01	CCNA2;IFITM1
+GO_Biological_Process_2023	Lymphocyte Chemotaxis (GO:0048247)	2/44	1.782771e-02	1.134748e-01	0	0	1.039508e+01	4.186100e+01	CXCL10;CXCL11
+GO_Biological_Process_2023	Mitotic Spindle Assembly (GO:0090307)	2/44	1.782771e-02	1.134748e-01	0	0	1.039508e+01	4.186100e+01	RACGAP1;KIF4A
+GO_Biological_Process_2023	Positive Regulation Of Angiogenesis (GO:0045766)	3/119	1.808464e-02	1.142038e-01	0	0	5.687069e+00	2.282046e+01	HSPB6;ANXA3;CTSH
+GO_Biological_Process_2023	Protein Localization To Nucleus (GO:0034504)	3/122	1.930717e-02	1.196124e-01	0	0	5.542857e+00	2.187920e+01	MMP12;KPNA2;RAN
+GO_Biological_Process_2023	Amino Acid Transport (GO:0006865)	2/46	1.938854e-02	1.196124e-01	0	0	9.921578e+00	3.912151e+01	SLC36A1;SLC7A5
+GO_Biological_Process_2023	Response To Hydrogen Peroxide (GO:0042542)	2/46	1.938854e-02	1.196124e-01	0	0	9.921578e+00	3.912151e+01	HBB;ECT2
+GO_Biological_Process_2023	Protein Homooligomerization (GO:0051260)	3/129	2.233400e-02	1.248351e-01	0	0	5.233069e+00	1.989427e+01	HPRT1;ECT2;FOXM1
+GO_Biological_Process_2023	Cell Chemotaxis (GO:0060326)	2/50	2.267500e-02	1.248351e-01	0	0	9.092949e+00	3.443038e+01	CXCL12;HMGB2
+GO_Biological_Process_2023	Dicarboxylic Acid Metabolic Process (GO:0043648)	2/50	2.267500e-02	1.248351e-01	0	0	9.092949e+00	3.443038e+01	MTHFD2;SLC25A32
+GO_Biological_Process_2023	Mitotic Metaphase Plate Congression (GO:0007080)	2/50	2.267500e-02	1.248351e-01	0	0	9.092949e+00	3.443038e+01	CCNB1;CEP55
+GO_Biological_Process_2023	Regulation Of Cell Cycle Process (GO:0010564)	3/130	2.278634e-02	1.248351e-01	0	0	5.191601e+00	1.963253e+01	RACGAP1;ECT2;MCM2
+GO_Biological_Process_2023	Regulation Of Endothelial Cell-Matrix Adhesion Via Fibronectin (GO:1904904)	1/5	2.303690e-02	1.248351e-01	0	0	5.408424e+01	2.039332e+02	MMP12
+GO_Biological_Process_2023	Regulation Of Mitotic Spindle Checkpoint (GO:1903504)	1/5	2.303690e-02	1.248351e-01	0	0	5.408424e+01	2.039332e+02	CCNB1
+GO_Biological_Process_2023	Neuroblast Proliferation (GO:0007405)	1/5	2.303690e-02	1.248351e-01	0	0	5.408424e+01	2.039332e+02	RACGAP1
+GO_Biological_Process_2023	Bradykinin Catabolic Process (GO:0010815)	1/5	2.303690e-02	1.248351e-01	0	0	5.408424e+01	2.039332e+02	CTSH
+GO_Biological_Process_2023	Regulation Of Relaxation Of Cardiac Muscle (GO:1901897)	1/5	2.303690e-02	1.248351e-01	0	0	5.408424e+01	2.039332e+02	CHGA
+GO_Biological_Process_2023	Centromeric Sister Chromatid Cohesion (GO:0070601)	1/5	2.303690e-02	1.248351e-01	0	0	5.408424e+01	2.039332e+02	BUB1B
+GO_Biological_Process_2023	Choline Metabolic Process (GO:0019695)	1/5	2.303690e-02	1.248351e-01	0	0	5.408424e+01	2.039332e+02	BCHE
+GO_Biological_Process_2023	Epithelial Tube Branching Involved In Lung Morphogenesis (GO:0060441)	1/5	2.303690e-02	1.248351e-01	0	0	5.408424e+01	2.039332e+02	CTSH
+GO_Biological_Process_2023	tRNA Pseudouridine Synthesis (GO:0031119)	1/5	2.303690e-02	1.248351e-01	0	0	5.408424e+01	2.039332e+02	PUS7
+GO_Biological_Process_2023	tRNA Transport (GO:0051031)	1/5	2.303690e-02	1.248351e-01	0	0	5.408424e+01	2.039332e+02	XPOT
+GO_Biological_Process_2023	Positive Regulation Of Osteoblast Proliferation (GO:0033690)	1/5	2.303690e-02	1.248351e-01	0	0	5.408424e+01	2.039332e+02	CCNA2
+GO_Biological_Process_2023	Purine Nucleobase Biosynthetic Process (GO:0009113)	1/5	2.303690e-02	1.248351e-01	0	0	5.408424e+01	2.039332e+02	PAICS
+GO_Biological_Process_2023	Negative Regulation Of Cellular Extravasation (GO:0002692)	1/5	2.303690e-02	1.248351e-01	0	0	5.408424e+01	2.039332e+02	CXCL12
+GO_Biological_Process_2023	Regulation Of Release Of Sequestered Calcium Ion Into Cytosol (GO:0051279)	2/51	2.353012e-02	1.258077e-01	0	0	8.906930e+00	3.339630e+01	CXCL10;CXCL11
+GO_Biological_Process_2023	Metaphase Plate Congression (GO:0051310)	2/51	2.353012e-02	1.258077e-01	0	0	8.906930e+00	3.339630e+01	CCNB1;CEP55
+GO_Biological_Process_2023	Cell Cycle G1/S Phase Transition (GO:0044843)	2/52	2.439836e-02	1.295860e-01	0	0	8.728352e+00	3.241046e+01	CCNA2;CDKN3
+GO_Biological_Process_2023	Cellular Response To Metal Ion (GO:0071248)	3/135	2.512286e-02	1.324544e-01	0	0	4.993687e+00	1.839663e+01	ITPKA;FOS;ECT2
+GO_Biological_Process_2023	Carboxylic Acid Transport (GO:0046942)	2/53	2.527959e-02	1.324544e-01	0	0	8.556777e+00	3.146975e+01	SLC36A1;SLC7A5
+GO_Biological_Process_2023	'De Novo' AMP Biosynthetic Process (GO:0044208)	1/6	2.758090e-02	1.324544e-01	0	0	4.326522e+01	1.553495e+02	PAICS
+GO_Biological_Process_2023	Negative Regulation Of Meiotic Nuclear Division (GO:0045835)	1/6	2.758090e-02	1.324544e-01	0	0	4.326522e+01	1.553495e+02	TRIP13
+GO_Biological_Process_2023	Negative Regulation Of Ruffle Assembly (GO:1900028)	1/6	2.758090e-02	1.324544e-01	0	0	4.326522e+01	1.553495e+02	PFN2
+GO_Biological_Process_2023	Antigen Processing And Presentation Of Endogenous Peptide Antigen Via MHC Class I (GO:0019885)	1/6	2.758090e-02	1.324544e-01	0	0	4.326522e+01	1.553495e+02	ERAP2
+GO_Biological_Process_2023	Bleb Assembly (GO:0032060)	1/6	2.758090e-02	1.324544e-01	0	0	4.326522e+01	1.553495e+02	EMP1
+GO_Biological_Process_2023	Nucleobase Biosynthetic Process (GO:0046112)	1/6	2.758090e-02	1.324544e-01	0	0	4.326522e+01	1.553495e+02	PAICS
+GO_Biological_Process_2023	Ribosomal Large Subunit Export From Nucleus (GO:0000055)	1/6	2.758090e-02	1.324544e-01	0	0	4.326522e+01	1.553495e+02	RAN
+GO_Biological_Process_2023	Ribosomal Small Subunit Export From Nucleus (GO:0000056)	1/6	2.758090e-02	1.324544e-01	0	0	4.326522e+01	1.553495e+02	RAN
+GO_Biological_Process_2023	Positive Regulation Of Lamellipodium Morphogenesis (GO:2000394)	1/6	2.758090e-02	1.324544e-01	0	0	4.326522e+01	1.553495e+02	ENPP2
+GO_Biological_Process_2023	Vascular Associated Smooth Muscle Contraction (GO:0014829)	1/6	2.758090e-02	1.324544e-01	0	0	4.326522e+01	1.553495e+02	EDN3
+GO_Biological_Process_2023	Positive Regulation Of Striated Muscle Contraction (GO:0045989)	1/6	2.758090e-02	1.324544e-01	0	0	4.326522e+01	1.553495e+02	CHGA
+GO_Biological_Process_2023	Positive Regulation Of Synaptic Plasticity (GO:0031915)	1/6	2.758090e-02	1.324544e-01	0	0	4.326522e+01	1.553495e+02	CDC20
+GO_Biological_Process_2023	Negative Regulation Of Catecholamine Secretion (GO:0033604)	1/6	2.758090e-02	1.324544e-01	0	0	4.326522e+01	1.553495e+02	CHGA
+GO_Biological_Process_2023	Negative Regulation Of Dendritic Cell Apoptotic Process (GO:2000669)	1/6	2.758090e-02	1.324544e-01	0	0	4.326522e+01	1.553495e+02	CXCL12
+GO_Biological_Process_2023	Regulation Of Mitotic Nuclear Division (GO:0007088)	2/56	2.799983e-02	1.328749e-01	0	0	8.080179e+00	2.889114e+01	CCNB1;EDN3
+GO_Biological_Process_2023	Positive Regulation Of Cellular Metabolic Process (GO:0031325)	2/56	2.799983e-02	1.328749e-01	0	0	8.080179e+00	2.889114e+01	CCNB1;CDK1
+GO_Biological_Process_2023	Regulation Of Multicellular Organismal Development (GO:2000026)	2/59	3.083208e-02	1.376866e-01	0	0	7.653750e+00	2.662892e+01	RACGAP1;CDK1
+GO_Biological_Process_2023	Regulation Of Chromosome Condensation (GO:0060623)	1/7	3.210399e-02	1.376866e-01	0	0	3.605254e+01	1.239766e+02	NCAPG2
+GO_Biological_Process_2023	DNA Ligation (GO:0006266)	1/7	3.210399e-02	1.376866e-01	0	0	3.605254e+01	1.239766e+02	TOP2A
+GO_Biological_Process_2023	Regulation Of Dopamine Metabolic Process (GO:0042053)	1/7	3.210399e-02	1.376866e-01	0	0	3.605254e+01	1.239766e+02	HPRT1
+GO_Biological_Process_2023	L-alanine Transport (GO:0015808)	1/7	3.210399e-02	1.376866e-01	0	0	3.605254e+01	1.239766e+02	SLC36A1
+GO_Biological_Process_2023	Aromatic Amino Acid Transport (GO:0015801)	1/7	3.210399e-02	1.376866e-01	0	0	3.605254e+01	1.239766e+02	SLC7A5
+GO_Biological_Process_2023	Response To Hydroperoxide (GO:0033194)	1/7	3.210399e-02	1.376866e-01	0	0	3.605254e+01	1.239766e+02	GPX3
+GO_Biological_Process_2023	Positive Regulation Of Calcium Ion Import (GO:0090280)	1/7	3.210399e-02	1.376866e-01	0	0	3.605254e+01	1.239766e+02	CXCL12
+GO_Biological_Process_2023	Positive Regulation Of Chromosome Condensation (GO:1905821)	1/7	3.210399e-02	1.376866e-01	0	0	3.605254e+01	1.239766e+02	NCAPG2
+GO_Biological_Process_2023	Endonucleolytic Cleavage In ITS1 To Separate SSU-rRNA From 5.8S rRNA And LSU-rRNA From Tricistronic rRNA Transcript (SSU-rRNA, 5.8S rRNA, LSU-rRNA) (GO:0000447)	1/7	3.210399e-02	1.376866e-01	0	0	3.605254e+01	1.239766e+02	RPP40
+GO_Biological_Process_2023	Sodium-Dependent Phosphate Transport (GO:0044341)	1/7	3.210399e-02	1.376866e-01	0	0	3.605254e+01	1.239766e+02	SLC17A4
+GO_Biological_Process_2023	Establishment Of Centrosome Localization (GO:0051660)	1/7	3.210399e-02	1.376866e-01	0	0	3.605254e+01	1.239766e+02	MAD2L1
+GO_Biological_Process_2023	Ethanol Oxidation (GO:0006069)	1/7	3.210399e-02	1.376866e-01	0	0	3.605254e+01	1.239766e+02	ADH1B
+GO_Biological_Process_2023	Sulfur Amino Acid Transport (GO:0000101)	1/7	3.210399e-02	1.376866e-01	0	0	3.605254e+01	1.239766e+02	SLC7A5
+GO_Biological_Process_2023	Folic Acid Transport (GO:0015884)	1/7	3.210399e-02	1.376866e-01	0	0	3.605254e+01	1.239766e+02	SLC25A32
+GO_Biological_Process_2023	Thyroid Hormone Transport (GO:0070327)	1/7	3.210399e-02	1.376866e-01	0	0	3.605254e+01	1.239766e+02	SLC7A5
+GO_Biological_Process_2023	Protein Localization To Nucleolus (GO:1902570)	1/7	3.210399e-02	1.376866e-01	0	0	3.605254e+01	1.239766e+02	RAN
+GO_Biological_Process_2023	Purine Ribonucleoside Monophosphate Catabolic Process (GO:0009169)	1/7	3.210399e-02	1.376866e-01	0	0	3.605254e+01	1.239766e+02	HPRT1
+GO_Biological_Process_2023	Regulation Of Embryonic Development (GO:0045995)	2/62	3.377277e-02	1.419633e-01	0	0	7.269963e+00	2.463137e+01	RACGAP1;CDK1
+GO_Biological_Process_2023	AMP Biosynthetic Process (GO:0006167)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	PAICS
+GO_Biological_Process_2023	T Cell Mediated Cytotoxicity (GO:0001913)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	CTSH
+GO_Biological_Process_2023	Actin Filament Network Formation (GO:0051639)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	PLS3
+GO_Biological_Process_2023	Negative Regulation Of Ubiquitin Protein Ligase Activity (GO:1904667)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	MAD2L1
+GO_Biological_Process_2023	Regulation Of Morphogenesis Of An Epithelium (GO:1905330)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	CXCL10
+GO_Biological_Process_2023	Nucleoside Diphosphate Metabolic Process (GO:0009132)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	RRM2
+GO_Biological_Process_2023	Positive Regulation Of Epithelial Cell Proliferation Involved In Wound Healing (GO:0060054)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	MMP12
+GO_Biological_Process_2023	Tetrahydrofolate Interconversion (GO:0035999)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	MTHFD2
+GO_Biological_Process_2023	Positive Regulation Of Megakaryocyte Differentiation (GO:0045654)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	HMGB2
+GO_Biological_Process_2023	Integrin Activation (GO:0033622)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	CXCL12
+GO_Biological_Process_2023	Intestinal Epithelial Cell Differentiation (GO:0060575)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	PYY
+GO_Biological_Process_2023	Positive Regulation Of Synapse Maturation (GO:0090129)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	CDC20
+GO_Biological_Process_2023	Positive Regulation Of Ubiquitin Protein Ligase Activity (GO:1904668)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	CDC20
+GO_Biological_Process_2023	Proline Transport (GO:0015824)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	SLC7A5
+GO_Biological_Process_2023	mRNA Pseudouridine Synthesis (GO:1990481)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	PUS7
+GO_Biological_Process_2023	Membrane Lipid Catabolic Process (GO:0046466)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	ENPP2
+GO_Biological_Process_2023	ncRNA Export From Nucleus (GO:0097064)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	XPOT
+GO_Biological_Process_2023	Negative Regulation Of Chromosome Organization (GO:2001251)	1/8	3.660626e-02	1.419633e-01	0	0	3.090062e+01	1.022049e+02	TOP2A
+GO_Biological_Process_2023	Positive Regulation Of DNA Biosynthetic Process (GO:2000573)	2/65	3.681842e-02	1.419633e-01	0	0	6.922728e+00	2.285717e+01	CCT6A;RFC4
+GO_Biological_Process_2023	Positive Regulation Of Cell Cycle (GO:0045787)	2/65	3.681842e-02	1.419633e-01	0	0	6.922728e+00	2.285717e+01	CCNB1;ASNS
+GO_Biological_Process_2023	Positive Regulation Of Apoptotic Process (GO:0043065)	4/270	3.729222e-02	1.430917e-01	0	0	3.318577e+00	1.091470e+01	TOP2A;LGALS2;CTSH;ECT2
+GO_Biological_Process_2023	Peptidyl-Serine Phosphorylation (GO:0018105)	3/158	3.746790e-02	1.430917e-01	0	0	4.247742e+00	1.395073e+01	CDK1;PBK;TTK
+GO_Biological_Process_2023	Response To Reactive Oxygen Species (GO:0000302)	2/66	3.785637e-02	1.438901e-01	0	0	6.814217e+00	2.230945e+01	HBB;FOS
+GO_Biological_Process_2023	Positive Regulation Of Cell Migration (GO:0030335)	4/272	3.815200e-02	1.443297e-01	0	0	3.293476e+00	1.075708e+01	CCNA2;CXCL12;ENPP2;CTSH
+GO_Biological_Process_2023	DNA-templated DNA Replication (GO:0006261)	2/69	4.103667e-02	1.458072e-01	0	0	6.508119e+00	2.078231e+01	RFC4;MCM2
+GO_Biological_Process_2023	Cellular Response To Calcium Ion (GO:0071277)	2/69	4.103667e-02	1.458072e-01	0	0	6.508119e+00	2.078231e+01	ITPKA;ECT2
+GO_Biological_Process_2023	Response To Molecule Of Bacterial Origin (GO:0002237)	2/69	4.103667e-02	1.458072e-01	0	0	6.508119e+00	2.078231e+01	HMGB2;CXCL2
+GO_Biological_Process_2023	Regulation Of Dendritic Cell Apoptotic Process (GO:2000668)	1/9	4.108783e-02	1.458072e-01	0	0	2.703668e+01	8.630227e+01	CXCL12
+GO_Biological_Process_2023	I-kappaB Phosphorylation (GO:0007252)	1/9	4.108783e-02	1.458072e-01	0	0	2.703668e+01	8.630227e+01	PRDX4
+GO_Biological_Process_2023	IMP Metabolic Process (GO:0046040)	1/9	4.108783e-02	1.458072e-01	0	0	2.703668e+01	8.630227e+01	HPRT1
+GO_Biological_Process_2023	Positive Regulation Of RNA Biosynthetic Process (GO:1902680)	1/9	4.108783e-02	1.458072e-01	0	0	2.703668e+01	8.630227e+01	TOP2A
+GO_Biological_Process_2023	Positive Regulation Of Establishment Of Protein Localization To Telomere (GO:1904851)	1/9	4.108783e-02	1.458072e-01	0	0	2.703668e+01	8.630227e+01	CCT6A
+GO_Biological_Process_2023	Vasoconstriction (GO:0042310)	1/9	4.108783e-02	1.458072e-01	0	0	2.703668e+01	8.630227e+01	EDN3
+GO_Biological_Process_2023	Wound Healing, Spreading Of Epidermal Cells (GO:0035313)	1/9	4.108783e-02	1.458072e-01	0	0	2.703668e+01	8.630227e+01	MMP12
+GO_Biological_Process_2023	Hormone Transport (GO:0009914)	1/9	4.108783e-02	1.458072e-01	0	0	2.703668e+01	8.630227e+01	SLC7A5
+GO_Biological_Process_2023	Kinetochore Assembly (GO:0051382)	1/9	4.108783e-02	1.458072e-01	0	0	2.703668e+01	8.630227e+01	DLGAP5
+GO_Biological_Process_2023	Leucine Transport (GO:0015820)	1/9	4.108783e-02	1.458072e-01	0	0	2.703668e+01	8.630227e+01	SLC7A5
+GO_Biological_Process_2023	Regulation Of Actin Filament Length (GO:0030832)	1/9	4.108783e-02	1.458072e-01	0	0	2.703668e+01	8.630227e+01	CXCL12
+GO_Biological_Process_2023	Peptidyl-Serine Modification (GO:0018209)	3/166	4.236865e-02	1.467073e-01	0	0	4.037628e+00	1.276434e+01	CDK1;PBK;TTK
+GO_Biological_Process_2023	Positive Regulation Of Cell Differentiation (GO:0045597)	4/283	4.308418e-02	1.467073e-01	0	0	3.161854e+00	9.942765e+00	CCNA2;IFITM1;EDN3;ECT2
+GO_Biological_Process_2023	Negative Regulation Of Supramolecular Fiber Organization (GO:1902904)	2/71	4.321101e-02	1.467073e-01	0	0	6.318841e+00	1.985165e+01	STMN2;PFN2
+GO_Biological_Process_2023	Second-Messenger-Mediated Signaling (GO:0019932)	2/72	4.431407e-02	1.467073e-01	0	0	6.228257e+00	1.941007e+01	EDN3;RCAN2
+GO_Biological_Process_2023	Cellular Response To Reactive Oxygen Species (GO:0034614)	2/73	4.542755e-02	1.467073e-01	0	0	6.140226e+00	1.898335e+01	FOS;ECT2
+GO_Biological_Process_2023	Regulation Of Establishment Of Protein Localization To Telomere (GO:0070203)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	CCT6A
+GO_Biological_Process_2023	Regulation Of Lamellipodium Morphogenesis (GO:2000392)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	ENPP2
+GO_Biological_Process_2023	Regulation Of Mitotic Sister Chromatid Separation (GO:0010965)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	CCNB1
+GO_Biological_Process_2023	Branched-Chain Amino Acid Transport (GO:0015803)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	SLC7A5
+GO_Biological_Process_2023	Regulation Of Protein Localization To Cajal Body (GO:1904869)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	CCT6A
+GO_Biological_Process_2023	Oxygen Transport (GO:0015671)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	HBB
+GO_Biological_Process_2023	Regulation Of Synapse Maturation (GO:0090128)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	CDC20
+GO_Biological_Process_2023	Columnar/Cuboidal Epithelial Cell Differentiation (GO:0002065)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	PYY
+GO_Biological_Process_2023	Positive Regulation Of Attachment Of Spindle Microtubules To Kinetochore (GO:0051987)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	CCNB1
+GO_Biological_Process_2023	Surfactant Homeostasis (GO:0043129)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	CTSH
+GO_Biological_Process_2023	Glycine Transport (GO:0015816)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	SLC36A1
+GO_Biological_Process_2023	Positive Regulation Of Protein Depolymerization (GO:1901881)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	STMN2
+GO_Biological_Process_2023	Positive Regulation Of Protein Localization To Cajal Body (GO:1904871)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	CCT6A
+GO_Biological_Process_2023	Induction Of Positive Chemotaxis (GO:0050930)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	CXCL12
+GO_Biological_Process_2023	Inositol Phosphate Biosynthetic Process (GO:0032958)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	ITPKA
+GO_Biological_Process_2023	Kinetochore Organization (GO:0051383)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	DLGAP5
+GO_Biological_Process_2023	Meiotic Sister Chromatid Cohesion (GO:0051177)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	BUB1B
+GO_Biological_Process_2023	Mitotic DNA Replication (GO:1902969)	1/10	4.554876e-02	1.467073e-01	0	0	2.403140e+01	7.423232e+01	MCM2
+GO_Biological_Process_2023	Positive Regulation Of Hydrolase Activity (GO:0051345)	3/176	4.892449e-02	1.518610e-01	0	0	3.802312e+00	1.147339e+01	HMGB2;CTSH;ECT2
+GO_Biological_Process_2023	Extracellular Matrix Organization (GO:0030198)	3/176	4.892449e-02	1.518610e-01	0	0	3.802312e+00	1.147339e+01	MMP12;COL17A1;DPT
+GO_Biological_Process_2023	Negative Regulation Of Leukocyte Apoptotic Process (GO:2000107)	1/11	4.998917e-02	1.518610e-01	0	0	2.162717e+01	6.479391e+01	CXCL12
+GO_Biological_Process_2023	Negative Regulation Of Microtubule Polymerization (GO:0031115)	1/11	4.998917e-02	1.518610e-01	0	0	2.162717e+01	6.479391e+01	STMN2
+GO_Biological_Process_2023	Regulation Of Leukocyte Tethering Or Rolling (GO:1903236)	1/11	4.998917e-02	1.518610e-01	0	0	2.162717e+01	6.479391e+01	CXCL12
+GO_Biological_Process_2023	Carbon Dioxide Transport (GO:0015670)	1/11	4.998917e-02	1.518610e-01	0	0	2.162717e+01	6.479391e+01	HBB
+GO_Biological_Process_2023	Phasic Smooth Muscle Contraction (GO:0014821)	1/11	4.998917e-02	1.518610e-01	0	0	2.162717e+01	6.479391e+01	EDN3
+GO_Biological_Process_2023	Cellular Response To Thyroid Hormone Stimulus (GO:0097067)	1/11	4.998917e-02	1.518610e-01	0	0	2.162717e+01	6.479391e+01	CTSH
+GO_Biological_Process_2023	Double-Strand Break Repair Via Break-Induced Replication (GO:0000727)	1/11	4.998917e-02	1.518610e-01	0	0	2.162717e+01	6.479391e+01	MCM2
+GO_Biological_Process_2023	Tetrahydrofolate Metabolic Process (GO:0046653)	1/11	4.998917e-02	1.518610e-01	0	0	2.162717e+01	6.479391e+01	MTHFD2
+GO_Biological_Process_2023	Positive Regulation Of Mitotic Cell Cycle Spindle Assembly Checkpoint (GO:0090267)	1/11	4.998917e-02	1.518610e-01	0	0	2.162717e+01	6.479391e+01	MAD2L1
+GO_Biological_Process_2023	Positive Regulation Of Protein Localization To Chromosome, Telomeric Region (GO:1904816)	1/11	4.998917e-02	1.518610e-01	0	0	2.162717e+01	6.479391e+01	CCT6A
+GO_Biological_Process_2023	Positive Regulation Of Spindle Checkpoint (GO:0090232)	1/11	4.998917e-02	1.518610e-01	0	0	2.162717e+01	6.479391e+01	MAD2L1
+GO_Biological_Process_2023	Purine Ribonucleoside Monophosphate Biosynthetic Process (GO:0009168)	1/11	4.998917e-02	1.518610e-01	0	0	2.162717e+01	6.479391e+01	PAICS
+GO_Biological_Process_2023	Purine Ribonucleoside Monophosphate Metabolic Process (GO:0009167)	1/11	4.998917e-02	1.518610e-01	0	0	2.162717e+01	6.479391e+01	HPRT1
+GO_Biological_Process_2023	Regulation Of Cytokinesis (GO:0032465)	2/80	5.350406e-02	1.552887e-01	0	0	5.587208e+00	1.635933e+01	RACGAP1;ECT2
+GO_Biological_Process_2023	Regulation Of Chromosome Separation (GO:1905818)	1/12	5.440914e-02	1.552887e-01	0	0	1.966008e+01	5.723488e+01	NCAPG2
+GO_Biological_Process_2023	DNA Strand Elongation (GO:0022616)	1/12	5.440914e-02	1.552887e-01	0	0	1.966008e+01	5.723488e+01	RFC4
+GO_Biological_Process_2023	DNA Strand Elongation Involved In DNA Replication (GO:0006271)	1/12	5.440914e-02	1.552887e-01	0	0	1.966008e+01	5.723488e+01	RFC4
+GO_Biological_Process_2023	Regulation Of Hematopoietic Stem Cell Differentiation (GO:1902036)	1/12	5.440914e-02	1.552887e-01	0	0	1.966008e+01	5.723488e+01	PUS7
+GO_Biological_Process_2023	V(D)J Recombination (GO:0033151)	1/12	5.440914e-02	1.552887e-01	0	0	1.966008e+01	5.723488e+01	HMGB2
+GO_Biological_Process_2023	Neutrophil Mediated Immunity (GO:0002446)	1/12	5.440914e-02	1.552887e-01	0	0	1.966008e+01	5.723488e+01	ANXA3
+GO_Biological_Process_2023	Organophosphate Catabolic Process (GO:0046434)	1/12	5.440914e-02	1.552887e-01	0	0	1.966008e+01	5.723488e+01	ENPP2
+GO_Biological_Process_2023	Positive Regulation Of DNA-directed DNA Polymerase Activity (GO:1900264)	1/12	5.440914e-02	1.552887e-01	0	0	1.966008e+01	5.723488e+01	RFC4
+GO_Biological_Process_2023	Relaxation Of Cardiac Muscle (GO:0055119)	1/12	5.440914e-02	1.552887e-01	0	0	1.966008e+01	5.723488e+01	CHGA
+GO_Biological_Process_2023	Response To Thyroid Hormone (GO:0097066)	1/12	5.440914e-02	1.552887e-01	0	0	1.966008e+01	5.723488e+01	CTSH
+GO_Biological_Process_2023	Sphingomyelin Metabolic Process (GO:0006684)	1/12	5.440914e-02	1.552887e-01	0	0	1.966008e+01	5.723488e+01	ABCA8
+GO_Biological_Process_2023	tRNA 5'-Leader Removal (GO:0001682)	1/12	5.440914e-02	1.552887e-01	0	0	1.966008e+01	5.723488e+01	RPP40
+GO_Biological_Process_2023	Pseudouridine Synthesis (GO:0001522)	1/12	5.440914e-02	1.552887e-01	0	0	1.966008e+01	5.723488e+01	PUS7
+GO_Biological_Process_2023	Regulation Of DNA-directed DNA Polymerase Activity (GO:1900262)	1/12	5.440914e-02	1.552887e-01	0	0	1.966008e+01	5.723488e+01	RFC4
+GO_Biological_Process_2023	Regulation Of DNA-templated DNA Replication Initiation (GO:0030174)	1/12	5.440914e-02	1.552887e-01	0	0	1.966008e+01	5.723488e+01	MCM2
+GO_Biological_Process_2023	Regulation Of Actin Filament Organization (GO:0110053)	1/12	5.440914e-02	1.552887e-01	0	0	1.966008e+01	5.723488e+01	CXCL12
+GO_Biological_Process_2023	Purine Ribonucleotide Metabolic Process (GO:0009150)	2/84	5.833082e-02	1.631994e-01	0	0	5.313589e+00	1.509923e+01	HPRT1;RAN
+GO_Biological_Process_2023	Positive Regulation Of Cellular Process (GO:0048522)	6/594	5.856396e-02	1.631994e-01	0	0	2.265893e+00	6.429778e+00	CXCL12;EDN3;HBB;CTSH;TTK;FOXM1
+GO_Biological_Process_2023	GTP Metabolic Process (GO:0046039)	1/13	5.880877e-02	1.631994e-01	0	0	1.802083e+01	5.106139e+01	RAN
+GO_Biological_Process_2023	Response To Chemokine (GO:1990868)	1/13	5.880877e-02	1.631994e-01	0	0	1.802083e+01	5.106139e+01	CXCL12
+GO_Biological_Process_2023	Response To Nerve Growth Factor (GO:1990089)	1/13	5.880877e-02	1.631994e-01	0	0	1.802083e+01	5.106139e+01	STMN2
+GO_Biological_Process_2023	Positive Regulation Of Chromosome Separation (GO:1905820)	1/13	5.880877e-02	1.631994e-01	0	0	1.802083e+01	5.106139e+01	NCAPG2
+GO_Biological_Process_2023	Endonucleolytic Cleavage Of Tricistronic rRNA Transcript (SSU-rRNA, 5.8S rRNA, LSU-rRNA) (GO:0000479)	1/13	5.880877e-02	1.631994e-01	0	0	1.802083e+01	5.106139e+01	RPP40
+GO_Biological_Process_2023	Regulation Of T Cell Chemotaxis (GO:0010819)	1/13	5.880877e-02	1.631994e-01	0	0	1.802083e+01	5.106139e+01	CXCL10
+GO_Biological_Process_2023	Regulation Of Osteoblast Differentiation (GO:0045667)	2/85	5.956044e-02	1.635872e-01	0	0	5.249305e+00	1.480705e+01	CCNA2;IFITM1
+GO_Biological_Process_2023	Calcium-Mediated Signaling (GO:0019722)	2/85	5.956044e-02	1.635872e-01	0	0	5.249305e+00	1.480705e+01	RCAN2;DEFB1
+GO_Biological_Process_2023	Epidermis Development (GO:0008544)	2/85	5.956044e-02	1.635872e-01	0	0	5.249305e+00	1.480705e+01	COL17A1;EMP1
+GO_Biological_Process_2023	RNA Phosphodiester Bond Hydrolysis, Endonucleolytic (GO:0090502)	1/14	6.318815e-02	1.689230e-01	0	0	1.663378e+01	4.593649e+01	RPP40
+GO_Biological_Process_2023	Centromere Complex Assembly (GO:0034508)	1/14	6.318815e-02	1.689230e-01	0	0	1.663378e+01	4.593649e+01	DLGAP5
+GO_Biological_Process_2023	Resolution Of Meiotic Recombination Intermediates (GO:0000712)	1/14	6.318815e-02	1.689230e-01	0	0	1.663378e+01	4.593649e+01	TOP2A
+GO_Biological_Process_2023	Ethanol Metabolic Process (GO:0006067)	1/14	6.318815e-02	1.689230e-01	0	0	1.663378e+01	4.593649e+01	ADH1B
+GO_Biological_Process_2023	Synaptonemal Complex Assembly (GO:0007130)	1/14	6.318815e-02	1.689230e-01	0	0	1.663378e+01	4.593649e+01	TRIP13
+GO_Biological_Process_2023	Synaptonemal Complex Organization (GO:0070193)	1/14	6.318815e-02	1.689230e-01	0	0	1.663378e+01	4.593649e+01	TRIP13
+GO_Biological_Process_2023	tRNA 5'-End Processing (GO:0099116)	1/14	6.318815e-02	1.689230e-01	0	0	1.663378e+01	4.593649e+01	RPP40
+GO_Biological_Process_2023	Positive Regulation Of Telomerase RNA Localization To Cajal Body (GO:1904874)	1/14	6.318815e-02	1.689230e-01	0	0	1.663378e+01	4.593649e+01	CCT6A
+GO_Biological_Process_2023	Positive Regulation Of Binding (GO:0051099)	2/91	6.712240e-02	1.741897e-01	0	0	4.893938e+00	1.321969e+01	HMGB2;RAN
+GO_Biological_Process_2023	DNA Alkylation (GO:0006305)	1/15	6.754736e-02	1.741897e-01	0	0	1.544488e+01	4.162280e+01	FOS
+GO_Biological_Process_2023	Regulation Of Hormone Secretion (GO:0046883)	1/15	6.754736e-02	1.741897e-01	0	0	1.544488e+01	4.162280e+01	EDN3
+GO_Biological_Process_2023	T Cell Homeostasis (GO:0043029)	1/15	6.754736e-02	1.741897e-01	0	0	1.544488e+01	4.162280e+01	LGALS2
+GO_Biological_Process_2023	Regulation Of Intrinsic Apoptotic Signaling Pathway In Response To DNA Damage (GO:1902229)	1/15	6.754736e-02	1.741897e-01	0	0	1.544488e+01	4.162280e+01	CXCL12
+GO_Biological_Process_2023	Oogenesis (GO:0048477)	1/15	6.754736e-02	1.741897e-01	0	0	1.544488e+01	4.162280e+01	TRIP13
+GO_Biological_Process_2023	Regulation Of Systemic Arterial Blood Pressure By Hormone (GO:0001990)	1/15	6.754736e-02	1.741897e-01	0	0	1.544488e+01	4.162280e+01	EDN3
+GO_Biological_Process_2023	Polyol Biosynthetic Process (GO:0046173)	1/15	6.754736e-02	1.741897e-01	0	0	1.544488e+01	4.162280e+01	ITPKA
+GO_Biological_Process_2023	Epiboly Involved In Wound Healing (GO:0090505)	1/15	6.754736e-02	1.741897e-01	0	0	1.544488e+01	4.162280e+01	CCNA2
+GO_Biological_Process_2023	Sphingolipid Catabolic Process (GO:0030149)	1/15	6.754736e-02	1.741897e-01	0	0	1.544488e+01	4.162280e+01	ENPP2
+GO_Biological_Process_2023	Gas Transport (GO:0015669)	1/15	6.754736e-02	1.741897e-01	0	0	1.544488e+01	4.162280e+01	HBB
+GO_Biological_Process_2023	Positive Regulation Of Cellular Component Biogenesis (GO:0044089)	2/93	6.971072e-02	1.791923e-01	0	0	4.785895e+00	1.274676e+01	CHGA;PFN2
+GO_Biological_Process_2023	Apoptotic Nuclear Changes (GO:0030262)	1/16	7.188651e-02	1.812987e-01	0	0	1.441449e+01	3.794855e+01	TOP2A
+GO_Biological_Process_2023	Nuclear Chromosome Segregation (GO:0098813)	1/16	7.188651e-02	1.812987e-01	0	0	1.441449e+01	3.794855e+01	TOP2A
+GO_Biological_Process_2023	Regulation Of Osteoblast Proliferation (GO:0033688)	1/16	7.188651e-02	1.812987e-01	0	0	1.441449e+01	3.794855e+01	CCNA2
+GO_Biological_Process_2023	Regulation Of Stem Cell Proliferation (GO:0072091)	1/16	7.188651e-02	1.812987e-01	0	0	1.441449e+01	3.794855e+01	HMGB2
+GO_Biological_Process_2023	Glycoprotein Catabolic Process (GO:0006516)	1/16	7.188651e-02	1.812987e-01	0	0	1.441449e+01	3.794855e+01	MMP12
+GO_Biological_Process_2023	Positive Regulation Of Positive Chemotaxis (GO:0050927)	1/16	7.188651e-02	1.812987e-01	0	0	1.441449e+01	3.794855e+01	CXCL12
+GO_Biological_Process_2023	Positive Regulation Of Transmembrane Receptor Protein Serine/Threonine Kinase Signaling Pathway (GO:0090100)	2/95	7.233148e-02	1.818491e-01	0	0	4.682500e+00	1.229857e+01	CCNA2;TTK
+GO_Biological_Process_2023	Positive Regulation Of Supramolecular Fiber Organization (GO:1902905)	2/96	7.365378e-02	1.843675e-01	0	0	4.632453e+00	1.208320e+01	STMN2;PFN2
+GO_Biological_Process_2023	Positive Regulation Of Cell Population Proliferation (GO:0008284)	5/483	7.468645e-02	1.843675e-01	0	0	2.309457e+00	5.991786e+00	CCNA2;EDN3;CTSH;TTK;FOXM1
+GO_Biological_Process_2023	Negative Regulation Of Insulin Secretion (GO:0046676)	1/17	7.620569e-02	1.843675e-01	0	0	1.351291e+01	3.478654e+01	CHGA
+GO_Biological_Process_2023	NLS-bearing Protein Import Into Nucleus (GO:0006607)	1/17	7.620569e-02	1.843675e-01	0	0	1.351291e+01	3.478654e+01	KPNA2
+GO_Biological_Process_2023	Regulation Of Hematopoietic Progenitor Cell Differentiation (GO:1901532)	1/17	7.620569e-02	1.843675e-01	0	0	1.351291e+01	3.478654e+01	PUS7
+GO_Biological_Process_2023	Regulation Of Leukocyte Chemotaxis (GO:0002688)	1/17	7.620569e-02	1.843675e-01	0	0	1.351291e+01	3.478654e+01	EDN3
+GO_Biological_Process_2023	Regulation Of Single Stranded Viral RNA Replication Via Double Stranded DNA Intermediate (GO:0045091)	1/17	7.620569e-02	1.843675e-01	0	0	1.351291e+01	3.478654e+01	TOP2A
+GO_Biological_Process_2023	Regulation Of Telomerase RNA Localization To Cajal Body (GO:1904872)	1/17	7.620569e-02	1.843675e-01	0	0	1.351291e+01	3.478654e+01	CCT6A
+GO_Biological_Process_2023	Response To Interferon-Alpha (GO:0035455)	1/17	7.620569e-02	1.843675e-01	0	0	1.351291e+01	3.478654e+01	IFITM1
+GO_Biological_Process_2023	Positive Regulation Of Heart Rate (GO:0010460)	1/17	7.620569e-02	1.843675e-01	0	0	1.351291e+01	3.478654e+01	EDN3
+GO_Biological_Process_2023	Microtubule Depolymerization (GO:0007019)	1/17	7.620569e-02	1.843675e-01	0	0	1.351291e+01	3.478654e+01	STMN2
+GO_Biological_Process_2023	Regulation Of DNA-templated DNA Replication (GO:0090329)	1/17	7.620569e-02	1.843675e-01	0	0	1.351291e+01	3.478654e+01	MCM2
+GO_Biological_Process_2023	MAPK Cascade (GO:0000165)	2/98	7.632171e-02	1.843675e-01	0	0	4.535485e+00	1.166889e+01	CDK1;CTSH
+GO_Biological_Process_2023	Protein Complex Oligomerization (GO:0051259)	2/100	7.902008e-02	1.893402e-01	0	0	4.442476e+00	1.127524e+01	ECT2;FOXM1
+GO_Biological_Process_2023	Negative Regulation Of Peptide Hormone Secretion (GO:0090278)	1/18	8.050498e-02	1.893402e-01	0	0	1.271739e+01	3.204066e+01	CHGA
+GO_Biological_Process_2023	Negative Regulation Of Viral Entry Into Host Cell (GO:0046597)	1/18	8.050498e-02	1.893402e-01	0	0	1.271739e+01	3.204066e+01	IFITM1
+GO_Biological_Process_2023	Antigen Processing And Presentation Of Peptide Antigen Via MHC Class I (GO:0002474)	1/18	8.050498e-02	1.893402e-01	0	0	1.271739e+01	3.204066e+01	ERAP2
+GO_Biological_Process_2023	Positive Regulation Of G Protein-Coupled Receptor Signaling Pathway (GO:0045745)	1/18	8.050498e-02	1.893402e-01	0	0	1.271739e+01	3.204066e+01	CHGA
+GO_Biological_Process_2023	Renal Absorption (GO:0070293)	1/18	8.050498e-02	1.893402e-01	0	0	1.271739e+01	3.204066e+01	HBB
+GO_Biological_Process_2023	Positive Regulation Of Establishment Of Protein Localization (GO:1904951)	1/18	8.050498e-02	1.893402e-01	0	0	1.271739e+01	3.204066e+01	CCT6A
+GO_Biological_Process_2023	Positive Regulation Of Interleukin-4 Production (GO:0032753)	1/18	8.050498e-02	1.893402e-01	0	0	1.271739e+01	3.204066e+01	SLC7A5
+GO_Biological_Process_2023	Excitatory Postsynaptic Potential (GO:0060079)	1/18	8.050498e-02	1.893402e-01	0	0	1.271739e+01	3.204066e+01	FOXM1
+GO_Biological_Process_2023	Calcium Ion Homeostasis (GO:0055074)	2/102	8.174813e-02	1.917017e-01	0	0	4.353187e+00	1.090087e+01	CXCL12;EDN3
+GO_Biological_Process_2023	Positive Regulation Of Cell Motility (GO:2000147)	3/221	8.399918e-02	1.953941e-01	0	0	3.010550e+00	7.456978e+00	CCNA2;CXCL12;CTSH
+GO_Biological_Process_2023	Regulation Of Megakaryocyte Differentiation (GO:0045652)	1/19	8.478447e-02	1.953941e-01	0	0	1.201027e+01	2.963705e+01	HMGB2
+GO_Biological_Process_2023	Phosphate Ion Transport (GO:0006817)	1/19	8.478447e-02	1.953941e-01	0	0	1.201027e+01	2.963705e+01	SLC17A4
+GO_Biological_Process_2023	Release Of Cytochrome C From Mitochondria (GO:0001836)	1/19	8.478447e-02	1.953941e-01	0	0	1.201027e+01	2.963705e+01	GGCT
+GO_Biological_Process_2023	Positive Regulation Of Hormone Secretion (GO:0046887)	1/19	8.478447e-02	1.953941e-01	0	0	1.201027e+01	2.963705e+01	EDN3
+GO_Biological_Process_2023	Inositol Phosphate-Mediated Signaling (GO:0048016)	1/19	8.478447e-02	1.953941e-01	0	0	1.201027e+01	2.963705e+01	EDN3
+GO_Biological_Process_2023	Response To Calcium Ion (GO:0051592)	2/106	8.729015e-02	1.989234e-01	0	0	4.184911e+00	1.020498e+01	ITPKA;ECT2
+GO_Biological_Process_2023	Monoatomic Ion Transport (GO:0006811)	2/107	8.869301e-02	1.989234e-01	0	0	4.144846e+00	1.004120e+01	SLC36A1;SLC17A4
+GO_Biological_Process_2023	DNA Methylation (GO:0006306)	1/20	8.904426e-02	1.989234e-01	0	0	1.137757e+01	2.751805e+01	FOS
+GO_Biological_Process_2023	DNA Unwinding Involved In DNA Replication (GO:0006268)	1/20	8.904426e-02	1.989234e-01	0	0	1.137757e+01	2.751805e+01	MCM2
+GO_Biological_Process_2023	Negative Regulation Of Microtubule Depolymerization (GO:0007026)	1/20	8.904426e-02	1.989234e-01	0	0	1.137757e+01	2.751805e+01	STMN2
+GO_Biological_Process_2023	T Cell Mediated Immunity (GO:0002456)	1/20	8.904426e-02	1.989234e-01	0	0	1.137757e+01	2.751805e+01	CTSH
+GO_Biological_Process_2023	Regulation Of Meiotic Cell Cycle (GO:0051445)	1/20	8.904426e-02	1.989234e-01	0	0	1.137757e+01	2.751805e+01	CDC20
+GO_Biological_Process_2023	Negative Regulation Of Viral Life Cycle (GO:1903901)	1/20	8.904426e-02	1.989234e-01	0	0	1.137757e+01	2.751805e+01	IFITM1
+GO_Biological_Process_2023	Calcium-Mediated Signaling Using Intracellular Calcium Source (GO:0035584)	1/20	8.904426e-02	1.989234e-01	0	0	1.137757e+01	2.751805e+01	DEFB1
+GO_Biological_Process_2023	Long-Term Synaptic Potentiation (GO:0060291)	1/20	8.904426e-02	1.989234e-01	0	0	1.137757e+01	2.751805e+01	FOXM1
+GO_Biological_Process_2023	Regulation Of Calcium Ion Import (GO:0090279)	1/20	8.904426e-02	1.989234e-01	0	0	1.137757e+01	2.751805e+01	CXCL12
+GO_Biological_Process_2023	Lipid Transport (GO:0006869)	2/108	9.010263e-02	2.005741e-01	0	0	4.105536e+00	9.881228e+00	FABP4;ABCA8
+GO_Biological_Process_2023	Cellular Response To Salt (GO:1902075)	2/109	9.151892e-02	2.005741e-01	0	0	4.066961e+00	9.724956e+00	ITPKA;ECT2
+GO_Biological_Process_2023	Extracellular Structure Organization (GO:0043062)	2/109	9.151892e-02	2.005741e-01	0	0	4.066961e+00	9.724956e+00	MMP12;COL17A1
+GO_Biological_Process_2023	Adenylate Cyclase-Activating G Protein-Coupled Receptor Signaling Pathway (GO:0007189)	2/110	9.294178e-02	2.005741e-01	0	0	4.029101e+00	9.572265e+00	CXCL10;CXCL11
+GO_Biological_Process_2023	External Encapsulating Structure Organization (GO:0045229)	2/110	9.294178e-02	2.005741e-01	0	0	4.029101e+00	9.572265e+00	MMP12;COL17A1
+GO_Biological_Process_2023	DNA Replication Initiation (GO:0006270)	1/21	9.328444e-02	2.005741e-01	0	0	1.080815e+01	2.563804e+01	MCM2
+GO_Biological_Process_2023	Anaphase-Promoting Complex-Dependent Catabolic Process (GO:0031145)	1/21	9.328444e-02	2.005741e-01	0	0	1.080815e+01	2.563804e+01	CDC20
+GO_Biological_Process_2023	Antigen Processing And Presentation Of Endogenous Peptide Antigen (GO:0002483)	1/21	9.328444e-02	2.005741e-01	0	0	1.080815e+01	2.563804e+01	ERAP2
+GO_Biological_Process_2023	Cellular Response To Nerve Growth Factor Stimulus (GO:1990090)	1/21	9.328444e-02	2.005741e-01	0	0	1.080815e+01	2.563804e+01	STMN2
+GO_Biological_Process_2023	Response To Cadmium Ion (GO:0046686)	1/21	9.328444e-02	2.005741e-01	0	0	1.080815e+01	2.563804e+01	FOS
+GO_Biological_Process_2023	Sulfur Compound Transport (GO:0072348)	1/21	9.328444e-02	2.005741e-01	0	0	1.080815e+01	2.563804e+01	RACGAP1
+GO_Biological_Process_2023	Innate Immune Response In Mucosa (GO:0002227)	1/21	9.328444e-02	2.005741e-01	0	0	1.080815e+01	2.563804e+01	DEFB1
+GO_Biological_Process_2023	Maturation Of 5.8S rRNA From Tricistronic rRNA Transcript (SSU-rRNA, 5.8S rRNA, LSU-rRNA) (GO:0000466)	1/21	9.328444e-02	2.005741e-01	0	0	1.080815e+01	2.563804e+01	RPP40
+GO_Biological_Process_2023	Purine Nucleotide Biosynthetic Process (GO:0006164)	1/21	9.328444e-02	2.005741e-01	0	0	1.080815e+01	2.563804e+01	HPRT1
+GO_Biological_Process_2023	Positive Regulation Of Developmental Process (GO:0051094)	3/233	9.477161e-02	2.032268e-01	0	0	2.851739e+00	6.719511e+00	CDC20;EDN3;ENPP2
+GO_Biological_Process_2023	Cellular Response To Cadmium Ion (GO:0071276)	1/22	9.750509e-02	2.063300e-01	0	0	1.029296e+01	2.396048e+01	FOS
+GO_Biological_Process_2023	Positive Regulation Of Cholesterol Efflux (GO:0010875)	1/22	9.750509e-02	2.063300e-01	0	0	1.029296e+01	2.396048e+01	ABCA8
+GO_Biological_Process_2023	Homologous Chromosome Segregation (GO:0045143)	1/22	9.750509e-02	2.063300e-01	0	0	1.029296e+01	2.396048e+01	PTTG1
+GO_Biological_Process_2023	Inositol Phosphate Metabolic Process (GO:0043647)	1/22	9.750509e-02	2.063300e-01	0	0	1.029296e+01	2.396048e+01	ITPKA
+GO_Biological_Process_2023	Positive Regulation Of Viral Life Cycle (GO:1903902)	1/22	9.750509e-02	2.063300e-01	0	0	1.029296e+01	2.396048e+01	KPNA2
+GO_Biological_Process_2023	Positive Regulation Of Protein Phosphorylation (GO:0001934)	4/377	9.897031e-02	2.088794e-01	0	0	2.353707e+00	5.443971e+00	CCNA2;ENPP2;TTK;PFN2
+GO_Biological_Process_2023	Negative Regulation Of Cell Population Proliferation (GO:0008285)	4/379	1.004135e-01	2.089438e-01	0	0	2.340914e+00	5.380493e+00	IFITM1;SST;CXCL1;CDKN3
+GO_Biological_Process_2023	Regulation Of Centrosome Cycle (GO:0046605)	1/23	1.017063e-01	2.089438e-01	0	0	9.824605e+00	2.245576e+01	MCM2
+GO_Biological_Process_2023	Regulation Of Cholesterol Transport (GO:0032374)	1/23	1.017063e-01	2.089438e-01	0	0	9.824605e+00	2.245576e+01	ABCA8
+GO_Biological_Process_2023	Negative Regulation Of Protein Depolymerization (GO:1901880)	1/23	1.017063e-01	2.089438e-01	0	0	9.824605e+00	2.245576e+01	STMN2
+GO_Biological_Process_2023	Regulation Of Interleukin-4 Production (GO:0032673)	1/23	1.017063e-01	2.089438e-01	0	0	9.824605e+00	2.245576e+01	SLC7A5
+GO_Biological_Process_2023	Cellular Lipid Catabolic Process (GO:0044242)	1/23	1.017063e-01	2.089438e-01	0	0	9.824605e+00	2.245576e+01	ENPP2
+GO_Biological_Process_2023	Cholesterol Efflux (GO:0033344)	1/23	1.017063e-01	2.089438e-01	0	0	9.824605e+00	2.245576e+01	ABCA8
+GO_Biological_Process_2023	Positive Regulation Of Oxidoreductase Activity (GO:0051353)	1/23	1.017063e-01	2.089438e-01	0	0	9.824605e+00	2.245576e+01	EDN3
+GO_Biological_Process_2023	Long-Chain Fatty Acid Transport (GO:0015909)	1/23	1.017063e-01	2.089438e-01	0	0	9.824605e+00	2.245576e+01	FABP4
+GO_Biological_Process_2023	Negative Regulation Of Actin Filament Polymerization (GO:0030837)	1/23	1.017063e-01	2.089438e-01	0	0	9.824605e+00	2.245576e+01	PFN2
+GO_Biological_Process_2023	Negative Regulation Of Programmed Cell Death (GO:0043069)	4/381	1.018666e-01	2.089438e-01	0	0	2.328257e+00	5.317951e+00	CDK1;ASNS;CTSH;MAD2L1
+GO_Biological_Process_2023	Regulation Of Cysteine-Type Endopeptidase Activity (GO:2000116)	1/24	1.058882e-01	2.121635e-01	0	0	9.396975e+00	2.109970e+01	PSMB9
+GO_Biological_Process_2023	Regulation Of Cytokine Production Involved In Immune Response (GO:0002718)	1/24	1.058882e-01	2.121635e-01	0	0	9.396975e+00	2.109970e+01	SLC7A5
+GO_Biological_Process_2023	Regulation Of Microtubule Depolymerization (GO:0031114)	1/24	1.058882e-01	2.121635e-01	0	0	9.396975e+00	2.109970e+01	STMN2
+GO_Biological_Process_2023	Regulation Of Ruffle Assembly (GO:1900027)	1/24	1.058882e-01	2.121635e-01	0	0	9.396975e+00	2.109970e+01	PFN2
+GO_Biological_Process_2023	Positive Regulation Of BMP Signaling Pathway (GO:0030513)	1/24	1.058882e-01	2.121635e-01	0	0	9.396975e+00	2.109970e+01	CCNA2
+GO_Biological_Process_2023	Regulation Of Viral Life Cycle (GO:1903900)	1/24	1.058882e-01	2.121635e-01	0	0	9.396975e+00	2.109970e+01	KPNA2
+GO_Biological_Process_2023	Dicarboxylic Acid Transport (GO:0006835)	1/24	1.058882e-01	2.121635e-01	0	0	9.396975e+00	2.109970e+01	SLC25A32
+GO_Biological_Process_2023	Positive Regulation Of Interleukin-17 Production (GO:0032740)	1/24	1.058882e-01	2.121635e-01	0	0	9.396975e+00	2.109970e+01	SLC7A5
+GO_Biological_Process_2023	Regulation Of Protein Kinase Activity (GO:0045859)	2/119	1.060287e-01	2.121635e-01	0	0	3.717479e+00	8.342192e+00	CCNA2;ECT2
+GO_Biological_Process_2023	Positive Regulation Of Programmed Cell Death (GO:0043068)	3/245	1.060818e-01	2.121635e-01	0	0	2.708678e+00	6.077040e+00	TOP2A;LGALS2;ECT2
+GO_Biological_Process_2023	Negative Regulation Of Intrinsic Apoptotic Signaling Pathway In Response To DNA Damage (GO:1902230)	1/25	1.100508e-01	2.163253e-01	0	0	9.004982e+00	1.987231e+01	CXCL12
+GO_Biological_Process_2023	Peptide Hormone Secretion (GO:0030072)	1/25	1.100508e-01	2.163253e-01	0	0	9.004982e+00	1.987231e+01	EDN3
+GO_Biological_Process_2023	Chemical Synaptic Transmission, Postsynaptic (GO:0099565)	1/25	1.100508e-01	2.163253e-01	0	0	9.004982e+00	1.987231e+01	FOXM1
+GO_Biological_Process_2023	Positive Regulation Of Peptidase Activity (GO:0010952)	1/25	1.100508e-01	2.163253e-01	0	0	9.004982e+00	1.987231e+01	CTSH
+GO_Biological_Process_2023	Metanephros Development (GO:0001656)	1/25	1.100508e-01	2.163253e-01	0	0	9.004982e+00	1.987231e+01	CTSH
+GO_Biological_Process_2023	Purine Ribonucleotide Catabolic Process (GO:0009154)	1/25	1.100508e-01	2.163253e-01	0	0	9.004982e+00	1.987231e+01	HPRT1
+GO_Biological_Process_2023	Mitotic Cell Cycle Checkpoint Signaling (GO:0007093)	1/25	1.100508e-01	2.163253e-01	0	0	9.004982e+00	1.987231e+01	ZWINT
+GO_Biological_Process_2023	Positive Regulation Of Epithelial Cell Proliferation (GO:0050679)	2/123	1.119971e-01	2.185770e-01	0	0	3.593861e+00	7.867975e+00	MMP12;HMGB2
+GO_Biological_Process_2023	Regulation Of Cell Motility (GO:2000145)	2/123	1.119971e-01	2.185770e-01	0	0	3.593861e+00	7.867975e+00	SST;ENPP2
+GO_Biological_Process_2023	Regulation Of DNA Metabolic Process (GO:0051052)	2/124	1.135028e-01	2.185770e-01	0	0	3.564223e+00	7.755490e+00	CCNA2;KPNA2
+GO_Biological_Process_2023	cAMP-mediated Signaling (GO:0019933)	1/26	1.141942e-01	2.185770e-01	0	0	8.644348e+00	1.875698e+01	DEFB1
+GO_Biological_Process_2023	Positive Regulation Of Erythrocyte Differentiation (GO:0045648)	1/26	1.141942e-01	2.185770e-01	0	0	8.644348e+00	1.875698e+01	HMGB2
+GO_Biological_Process_2023	Positive Regulation Of Microtubule Polymerization Or Depolymerization (GO:0031112)	1/26	1.141942e-01	2.185770e-01	0	0	8.644348e+00	1.875698e+01	STMN2
+GO_Biological_Process_2023	Positive Regulation Of Nuclear Division (GO:0051785)	1/26	1.141942e-01	2.185770e-01	0	0	8.644348e+00	1.875698e+01	EDN3
+GO_Biological_Process_2023	Protein Export From Nucleus (GO:0006611)	1/26	1.141942e-01	2.185770e-01	0	0	8.644348e+00	1.875698e+01	RAN
+GO_Biological_Process_2023	Meiosis I (GO:0007127)	1/26	1.141942e-01	2.185770e-01	0	0	8.644348e+00	1.875698e+01	PTTG1
+GO_Biological_Process_2023	miRNA-mediated Gene Silencing (GO:0035195)	1/26	1.141942e-01	2.185770e-01	0	0	8.644348e+00	1.875698e+01	RAN
+GO_Biological_Process_2023	Regulation Of Actin Filament Bundle Assembly (GO:0032231)	1/26	1.141942e-01	2.185770e-01	0	0	8.644348e+00	1.875698e+01	PFN2
+GO_Biological_Process_2023	Positive Regulation Of Intracellular Protein Transport (GO:0090316)	2/126	1.165301e-01	2.211923e-01	0	0	3.506381e+00	7.537335e+00	ECT2;RAN
+GO_Biological_Process_2023	Regulation Of Microtubule Polymerization Or Depolymerization (GO:0031110)	1/27	1.183186e-01	2.211923e-01	0	0	8.311455e+00	1.773976e+01	STMN2
+GO_Biological_Process_2023	Regulation Of Peptidase Activity (GO:0052547)	1/27	1.183186e-01	2.211923e-01	0	0	8.311455e+00	1.773976e+01	CTSH
+GO_Biological_Process_2023	Chaperone Cofactor-Dependent Protein Refolding (GO:0051085)	1/27	1.183186e-01	2.211923e-01	0	0	8.311455e+00	1.773976e+01	HSPE1
+GO_Biological_Process_2023	Positive Regulation Of Immune System Process (GO:0002684)	1/27	1.183186e-01	2.211923e-01	0	0	8.311455e+00	1.773976e+01	C7
+GO_Biological_Process_2023	Glycerophospholipid Catabolic Process (GO:0046475)	1/27	1.183186e-01	2.211923e-01	0	0	8.311455e+00	1.773976e+01	ENPP2
+GO_Biological_Process_2023	Positive Regulation Of Nitric Oxide Biosynthetic Process (GO:0045429)	1/27	1.183186e-01	2.211923e-01	0	0	8.311455e+00	1.773976e+01	HBB
+GO_Biological_Process_2023	Positive Regulation Of Ubiquitin-Protein Transferase Activity (GO:0051443)	1/27	1.183186e-01	2.211923e-01	0	0	8.311455e+00	1.773976e+01	CDC20
+GO_Biological_Process_2023	mRNA Modification (GO:0016556)	1/27	1.183186e-01	2.211923e-01	0	0	8.311455e+00	1.773976e+01	PUS7
+GO_Biological_Process_2023	Microtubule Polymerization Or Depolymerization (GO:0031109)	1/27	1.183186e-01	2.211923e-01	0	0	8.311455e+00	1.773976e+01	STMN2
+GO_Biological_Process_2023	Regulation Of Chromosome Segregation (GO:0051983)	1/28	1.224239e-01	2.246773e-01	0	0	8.003221e+00	1.680889e+01	NCAPG2
+GO_Biological_Process_2023	Cell-Substrate Junction Assembly (GO:0007044)	1/28	1.224239e-01	2.246773e-01	0	0	8.003221e+00	1.680889e+01	COL17A1
+GO_Biological_Process_2023	Phospholipid Catabolic Process (GO:0009395)	1/28	1.224239e-01	2.246773e-01	0	0	8.003221e+00	1.680889e+01	ENPP2
+GO_Biological_Process_2023	Diterpenoid Metabolic Process (GO:0016101)	1/28	1.224239e-01	2.246773e-01	0	0	8.003221e+00	1.680889e+01	ADH1B
+GO_Biological_Process_2023	Positive Regulation Of Nitric Oxide Metabolic Process (GO:1904407)	1/28	1.224239e-01	2.246773e-01	0	0	8.003221e+00	1.680889e+01	HBB
+GO_Biological_Process_2023	Protein Depolymerization (GO:0051261)	1/28	1.224239e-01	2.246773e-01	0	0	8.003221e+00	1.680889e+01	STMN2
+GO_Biological_Process_2023	Mucosal Immune Response (GO:0002385)	1/28	1.224239e-01	2.246773e-01	0	0	8.003221e+00	1.680889e+01	DEFB1
+GO_Biological_Process_2023	Negative Regulation Of Cytoskeleton Organization (GO:0051494)	1/28	1.224239e-01	2.246773e-01	0	0	8.003221e+00	1.680889e+01	PFN2
+GO_Biological_Process_2023	Negative Regulation Of Plasma Membrane Bounded Cell Projection Assembly (GO:0120033)	1/29	1.265104e-01	2.280030e-01	0	0	7.717003e+00	1.595437e+01	PFN2
+GO_Biological_Process_2023	Carbohydrate Derivative Biosynthetic Process (GO:1901137)	1/29	1.265104e-01	2.280030e-01	0	0	7.717003e+00	1.595437e+01	RRM2
+GO_Biological_Process_2023	Response To Interferon-Beta (GO:0035456)	1/29	1.265104e-01	2.280030e-01	0	0	7.717003e+00	1.595437e+01	IFITM1
+GO_Biological_Process_2023	Positive Regulation Of Calcium Ion Transport (GO:0051928)	1/29	1.265104e-01	2.280030e-01	0	0	7.717003e+00	1.595437e+01	CXCL12
+GO_Biological_Process_2023	Establishment Of Mitotic Spindle Orientation (GO:0000132)	1/29	1.265104e-01	2.280030e-01	0	0	7.717003e+00	1.595437e+01	MAD2L1
+GO_Biological_Process_2023	Integrated Stress Response Signaling (GO:0140467)	1/29	1.265104e-01	2.280030e-01	0	0	7.717003e+00	1.595437e+01	FOS
+GO_Biological_Process_2023	Positive Regulation Of Viral Genome Replication (GO:0045070)	1/29	1.265104e-01	2.280030e-01	0	0	7.717003e+00	1.595437e+01	TOP2A
+GO_Biological_Process_2023	Modified Amino Acid Transport (GO:0072337)	1/29	1.265104e-01	2.280030e-01	0	0	7.717003e+00	1.595437e+01	SLC25A32
+GO_Biological_Process_2023	DNA Geometric Change (GO:0032392)	1/30	1.305780e-01	2.327190e-01	0	0	7.450525e+00	1.516766e+01	HMGB2
+GO_Biological_Process_2023	Positive Regulation Of Cell Communication (GO:0010647)	1/30	1.305780e-01	2.327190e-01	0	0	7.450525e+00	1.516766e+01	EDN3
+GO_Biological_Process_2023	Homologous Chromosome Pairing At Meiosis (GO:0007129)	1/30	1.305780e-01	2.327190e-01	0	0	7.450525e+00	1.516766e+01	TRIP13
+GO_Biological_Process_2023	Maturation Of SSU-rRNA From Tricistronic rRNA Transcript (SSU-rRNA, 5.8S rRNA, LSU-rRNA) (GO:0000462)	1/30	1.305780e-01	2.327190e-01	0	0	7.450525e+00	1.516766e+01	RPP40
+GO_Biological_Process_2023	Mitotic G2 DNA Damage Checkpoint Signaling (GO:0007095)	1/30	1.305780e-01	2.327190e-01	0	0	7.450525e+00	1.516766e+01	CDK1
+GO_Biological_Process_2023	Negative Regulation Of Microtubule Polymerization Or Depolymerization (GO:0031111)	1/31	1.346269e-01	2.367780e-01	0	0	7.201812e+00	1.444142e+01	STMN2
+GO_Biological_Process_2023	Positive Regulation Of G1/S Transition Of Mitotic Cell Cycle (GO:1900087)	1/31	1.346269e-01	2.367780e-01	0	0	7.201812e+00	1.444142e+01	RRM2
+GO_Biological_Process_2023	Positive Regulation Of Cholesterol Transport (GO:0032376)	1/31	1.346269e-01	2.367780e-01	0	0	7.201812e+00	1.444142e+01	ABCA8
+GO_Biological_Process_2023	Positive Regulation Of Lamellipodium Organization (GO:1902745)	1/31	1.346269e-01	2.367780e-01	0	0	7.201812e+00	1.444142e+01	ENPP2
+GO_Biological_Process_2023	Positive Regulation Of Leukocyte Migration (GO:0002687)	1/31	1.346269e-01	2.367780e-01	0	0	7.201812e+00	1.444142e+01	EDN3
+GO_Biological_Process_2023	Negative Regulation Of Cell-Matrix Adhesion (GO:0001953)	1/31	1.346269e-01	2.367780e-01	0	0	7.201812e+00	1.444142e+01	MMP12
+GO_Biological_Process_2023	Intracellular Calcium Ion Homeostasis (GO:0006874)	2/139	1.366801e-01	2.396616e-01	0	0	3.171573e+00	6.311787e+00	CXCL12;EDN3
+GO_Biological_Process_2023	'De Novo' Post-Translational Protein Folding (GO:0051084)	1/32	1.386571e-01	2.396616e-01	0	0	6.969144e+00	1.376930e+01	HSPE1
+GO_Biological_Process_2023	Regulation Of Cholesterol Efflux (GO:0010874)	1/32	1.386571e-01	2.396616e-01	0	0	6.969144e+00	1.376930e+01	ABCA8
+GO_Biological_Process_2023	Amide Transport (GO:0042886)	1/32	1.386571e-01	2.396616e-01	0	0	6.969144e+00	1.376930e+01	SLC25A32
+GO_Biological_Process_2023	Chromosome Condensation (GO:0030261)	1/32	1.386571e-01	2.396616e-01	0	0	6.969144e+00	1.376930e+01	TOP2A
+GO_Biological_Process_2023	Female Gamete Generation (GO:0007292)	1/32	1.386571e-01	2.396616e-01	0	0	6.969144e+00	1.376930e+01	TRIP13
+GO_Biological_Process_2023	Positive Regulation Of Telomere Maintenance Via Telomerase (GO:0032212)	1/32	1.386571e-01	2.396616e-01	0	0	6.969144e+00	1.376930e+01	CCT6A
+GO_Biological_Process_2023	Purine Ribonucleoside Triphosphate Metabolic Process (GO:0009205)	1/32	1.386571e-01	2.396616e-01	0	0	6.969144e+00	1.376930e+01	RAN
+GO_Biological_Process_2023	Negative Regulation Of Epithelial Cell Migration (GO:0010633)	1/33	1.426688e-01	2.434475e-01	0	0	6.751019e+00	1.314579e+01	PFN2
+GO_Biological_Process_2023	Actin Filament Bundle Assembly (GO:0051017)	1/33	1.426688e-01	2.434475e-01	0	0	6.751019e+00	1.314579e+01	PLS3
+GO_Biological_Process_2023	Actin Filament Bundle Organization (GO:0061572)	1/33	1.426688e-01	2.434475e-01	0	0	6.751019e+00	1.314579e+01	PLS3
+GO_Biological_Process_2023	Regulation Of Protein Polymerization (GO:0032271)	1/33	1.426688e-01	2.434475e-01	0	0	6.751019e+00	1.314579e+01	PFN2
+GO_Biological_Process_2023	Positive Regulation Of DNA Binding (GO:0043388)	1/33	1.426688e-01	2.434475e-01	0	0	6.751019e+00	1.314579e+01	HMGB2
+GO_Biological_Process_2023	Positive Regulation Of Cytokine Production Involved In Immune Response (GO:0002720)	1/33	1.426688e-01	2.434475e-01	0	0	6.751019e+00	1.314579e+01	SLC7A5
+GO_Biological_Process_2023	Ras Protein Signal Transduction (GO:0007265)	2/144	1.446257e-01	2.450476e-01	0	0	3.059124e+00	5.915142e+00	CCNA2;RACGAP1
+GO_Biological_Process_2023	Positive Regulation Of Protein Kinase Activity (GO:0045860)	2/145	1.462265e-01	2.450476e-01	0	0	3.037578e+00	5.840043e+00	CCNA2;ECT2
+GO_Biological_Process_2023	Positive Regulation Of Transcription By RNA Polymerase II (GO:0045944)	7/938	1.463075e-01	2.450476e-01	0	0	1.659031e+00	3.188732e+00	MMP12;CCNA2;CXCL10;HMGB2;FOS;FOXM1;ATF3
+GO_Biological_Process_2023	Regulation Of Interleukin-17 Production (GO:0032660)	1/34	1.466619e-01	2.450476e-01	0	0	6.546113e+00	1.256608e+01	SLC7A5
+GO_Biological_Process_2023	Apoptotic Mitochondrial Changes (GO:0008637)	1/34	1.466619e-01	2.450476e-01	0	0	6.546113e+00	1.256608e+01	GGCT
+GO_Biological_Process_2023	Organophosphate Biosynthetic Process (GO:0090407)	1/34	1.466619e-01	2.450476e-01	0	0	6.546113e+00	1.256608e+01	ITPKA
+GO_Biological_Process_2023	Cellular Response To Hydrogen Peroxide (GO:0070301)	1/34	1.466619e-01	2.450476e-01	0	0	6.546113e+00	1.256608e+01	ECT2
+GO_Biological_Process_2023	Establishment Of Mitotic Spindle Localization (GO:0040001)	1/34	1.466619e-01	2.450476e-01	0	0	6.546113e+00	1.256608e+01	MAD2L1
+GO_Biological_Process_2023	Membrane Protein Proteolysis (GO:0033619)	1/34	1.466619e-01	2.450476e-01	0	0	6.546113e+00	1.256608e+01	CTSH
+GO_Biological_Process_2023	Purine Nucleotide Metabolic Process (GO:0006163)	1/34	1.466619e-01	2.450476e-01	0	0	6.546113e+00	1.256608e+01	HPRT1
+GO_Biological_Process_2023	Negative Regulation Of Protein Metabolic Process (GO:0051248)	2/147	1.494392e-01	2.480711e-01	0	0	2.995377e+00	5.693810e+00	PUS7;MAD2L1
+GO_Biological_Process_2023	Regulation Of Postsynaptic Membrane Potential (GO:0060078)	1/35	1.506367e-01	2.480711e-01	0	0	6.353261e+00	1.202599e+01	FOXM1
+GO_Biological_Process_2023	One-Carbon Compound Transport (GO:0019755)	1/35	1.506367e-01	2.480711e-01	0	0	6.353261e+00	1.202599e+01	HBB
+GO_Biological_Process_2023	Platelet Aggregation (GO:0070527)	1/35	1.506367e-01	2.480711e-01	0	0	6.353261e+00	1.202599e+01	HBB
+GO_Biological_Process_2023	Establishment Of Spindle Orientation (GO:0051294)	1/35	1.506367e-01	2.480711e-01	0	0	6.353261e+00	1.202599e+01	MAD2L1
+GO_Biological_Process_2023	Positive Regulation Of Telomere Maintenance Via Telomere Lengthening (GO:1904358)	1/35	1.506367e-01	2.480711e-01	0	0	6.353261e+00	1.202599e+01	CCT6A
+GO_Biological_Process_2023	Regulation Of Cardiac Muscle Contraction (GO:0055117)	1/35	1.506367e-01	2.480711e-01	0	0	6.353261e+00	1.202599e+01	CHGA
+GO_Biological_Process_2023	DNA Repair (GO:0006281)	3/291	1.537993e-01	2.514883e-01	0	0	2.270718e+00	4.251025e+00	RFC4;CDK1;TRIP13
+GO_Biological_Process_2023	DNA Damage Response, Signal Transduction By P53 Class Mediator (GO:0030330)	1/36	1.545932e-01	2.514883e-01	0	0	6.171429e+00	1.152180e+01	FOXM1
+GO_Biological_Process_2023	Regulation Of Erythrocyte Differentiation (GO:0045646)	1/36	1.545932e-01	2.514883e-01	0	0	6.171429e+00	1.152180e+01	HMGB2
+GO_Biological_Process_2023	Blood Vessel Diameter Maintenance (GO:0097746)	1/36	1.545932e-01	2.514883e-01	0	0	6.171429e+00	1.152180e+01	EDN3
+GO_Biological_Process_2023	Positive Regulation Of Myeloid Cell Differentiation (GO:0045639)	1/36	1.545932e-01	2.514883e-01	0	0	6.171429e+00	1.152180e+01	HMGB2
+GO_Biological_Process_2023	Protein Destabilization (GO:0031648)	1/36	1.545932e-01	2.514883e-01	0	0	6.171429e+00	1.152180e+01	CTSH
+GO_Biological_Process_2023	Negative Regulation Of Stress-Activated MAPK Cascade (GO:0032873)	1/37	1.585314e-01	2.563350e-01	0	0	5.999698e+00	1.105026e+01	FOXM1
+GO_Biological_Process_2023	Type I Interferon-Mediated Signaling Pathway (GO:0060337)	1/37	1.585314e-01	2.563350e-01	0	0	5.999698e+00	1.105026e+01	IFITM1
+GO_Biological_Process_2023	Positive Regulation Of Signaling (GO:0023056)	1/37	1.585314e-01	2.563350e-01	0	0	5.999698e+00	1.105026e+01	EDN3
+GO_Biological_Process_2023	Cellular Response To Type I Interferon (GO:0071357)	1/38	1.624515e-01	2.600520e-01	0	0	5.837250e+00	1.060848e+01	IFITM1
+GO_Biological_Process_2023	Positive Regulation Of Bone Mineralization (GO:0030501)	1/38	1.624515e-01	2.600520e-01	0	0	5.837250e+00	1.060848e+01	CCNA2
+GO_Biological_Process_2023	Response To Peptide (GO:1901652)	1/38	1.624515e-01	2.600520e-01	0	0	5.837250e+00	1.060848e+01	MMP12
+GO_Biological_Process_2023	Fatty Acid Transport (GO:0015908)	1/38	1.624515e-01	2.600520e-01	0	0	5.837250e+00	1.060848e+01	FABP4
+GO_Biological_Process_2023	Positive Regulation Of Production Of Molecular Mediator Of Immune Response (GO:0002702)	1/38	1.624515e-01	2.600520e-01	0	0	5.837250e+00	1.060848e+01	SLC7A5
+GO_Biological_Process_2023	Negative Regulation Of Protein Secretion (GO:0050709)	1/39	1.663535e-01	2.615990e-01	0	0	5.683352e+00	1.019389e+01	CHGA
+GO_Biological_Process_2023	Anterograde Axonal Transport (GO:0008089)	1/39	1.663535e-01	2.615990e-01	0	0	5.683352e+00	1.019389e+01	KIF4A
+GO_Biological_Process_2023	Regulation Of Nitric Oxide Biosynthetic Process (GO:0045428)	1/39	1.663535e-01	2.615990e-01	0	0	5.683352e+00	1.019389e+01	HBB
+GO_Biological_Process_2023	Axonal Transport (GO:0098930)	1/39	1.663535e-01	2.615990e-01	0	0	5.683352e+00	1.019389e+01	KIF4A
+GO_Biological_Process_2023	Carboxylic Acid Transmembrane Transport (GO:1905039)	1/39	1.663535e-01	2.615990e-01	0	0	5.683352e+00	1.019389e+01	SLC7A5
+GO_Biological_Process_2023	Positive Regulation Of ATP-dependent Activity (GO:0032781)	1/39	1.663535e-01	2.615990e-01	0	0	5.683352e+00	1.019389e+01	PFN2
+GO_Biological_Process_2023	Retina Homeostasis (GO:0001895)	1/39	1.663535e-01	2.615990e-01	0	0	5.683352e+00	1.019389e+01	LYZ
+GO_Biological_Process_2023	Digestive Tract Development (GO:0048565)	1/39	1.663535e-01	2.615990e-01	0	0	5.683352e+00	1.019389e+01	PYY
+GO_Biological_Process_2023	Vitamin Transport (GO:0051180)	1/39	1.663535e-01	2.615990e-01	0	0	5.683352e+00	1.019389e+01	SLC25A32
+GO_Biological_Process_2023	L-alpha-amino Acid Transmembrane Transport (GO:1902475)	1/40	1.702375e-01	2.640821e-01	0	0	5.537347e+00	9.804209e+00	SLC7A5
+GO_Biological_Process_2023	Negative Regulation Of Secretion By Cell (GO:1903531)	1/40	1.702375e-01	2.640821e-01	0	0	5.537347e+00	9.804209e+00	CHGA
+GO_Biological_Process_2023	Regulation Of Microtubule Cytoskeleton Organization (GO:0070507)	1/40	1.702375e-01	2.640821e-01	0	0	5.537347e+00	9.804209e+00	STMN2
+GO_Biological_Process_2023	Regulation Of Microtubule Polymerization (GO:0031113)	1/40	1.702375e-01	2.640821e-01	0	0	5.537347e+00	9.804209e+00	STMN2
+GO_Biological_Process_2023	Cyclic-Nucleotide-Mediated Signaling (GO:0019935)	1/40	1.702375e-01	2.640821e-01	0	0	5.537347e+00	9.804209e+00	DEFB1
+GO_Biological_Process_2023	Positive Regulation Of Cell Cycle G1/S Phase Transition (GO:1902808)	1/40	1.702375e-01	2.640821e-01	0	0	5.537347e+00	9.804209e+00	RRM2
+GO_Biological_Process_2023	Retinoid Metabolic Process (GO:0001523)	1/40	1.702375e-01	2.640821e-01	0	0	5.537347e+00	9.804209e+00	ADH1B
+GO_Biological_Process_2023	DNA Duplex Unwinding (GO:0032508)	1/41	1.741036e-01	2.669811e-01	0	0	5.398641e+00	9.437390e+00	MCM2
+GO_Biological_Process_2023	Regulation Of Microtubule-Based Process (GO:0032886)	1/41	1.741036e-01	2.669811e-01	0	0	5.398641e+00	9.437390e+00	MCM2
+GO_Biological_Process_2023	Positive Regulation Of Actin Filament Polymerization (GO:0030838)	1/41	1.741036e-01	2.669811e-01	0	0	5.398641e+00	9.437390e+00	PFN2
+GO_Biological_Process_2023	Double-Strand Break Repair Via Nonhomologous End Joining (GO:0006303)	1/41	1.741036e-01	2.669811e-01	0	0	5.398641e+00	9.437390e+00	HMGB2
+GO_Biological_Process_2023	Positive Regulation Of Ossification (GO:0045778)	1/41	1.741036e-01	2.669811e-01	0	0	5.398641e+00	9.437390e+00	CCNA2
+GO_Biological_Process_2023	Positive Regulation Of Viral Process (GO:0048524)	1/41	1.741036e-01	2.669811e-01	0	0	5.398641e+00	9.437390e+00	KPNA2
+GO_Biological_Process_2023	Adenylate Cyclase-Modulating G Protein-Coupled Receptor Signaling Pathway (GO:0007188)	2/163	1.756143e-01	2.682718e-01	0	0	2.695516e+00	4.688755e+00	CXCL10;CXCL11
+GO_Biological_Process_2023	Negative Regulation Of Cell Migration (GO:0030336)	2/163	1.756143e-01	2.682718e-01	0	0	2.695516e+00	4.688755e+00	IFITM1;PFN2
+GO_Biological_Process_2023	Collagen Fibril Organization (GO:0030199)	1/42	1.779519e-01	2.702982e-01	0	0	5.266702e+00	9.091602e+00	DPT
+GO_Biological_Process_2023	Positive Regulation Of Neuron Differentiation (GO:0045666)	1/42	1.779519e-01	2.702982e-01	0	0	5.266702e+00	9.091602e+00	ECT2
+GO_Biological_Process_2023	Lysosome Localization (GO:0032418)	1/42	1.779519e-01	2.702982e-01	0	0	5.266702e+00	9.091602e+00	CHGA
+GO_Biological_Process_2023	Response To Amyloid-Beta (GO:1904645)	1/43	1.817825e-01	2.740405e-01	0	0	5.141046e+00	8.765197e+00	MMP12
+GO_Biological_Process_2023	Positive Regulation Of Biomineral Tissue Development (GO:0070169)	1/43	1.817825e-01	2.740405e-01	0	0	5.141046e+00	8.765197e+00	CCNA2
+GO_Biological_Process_2023	Positive Regulation Of miRNA Transcription (GO:1902895)	1/43	1.817825e-01	2.740405e-01	0	0	5.141046e+00	8.765197e+00	FOS
+GO_Biological_Process_2023	Positive Regulation Of Stress Fiber Assembly (GO:0051496)	1/43	1.817825e-01	2.740405e-01	0	0	5.141046e+00	8.765197e+00	PFN2
+GO_Biological_Process_2023	Double-Strand Break Repair (GO:0006302)	2/168	1.839414e-01	2.751340e-01	0	0	2.613663e+00	4.425293e+00	HMGB2;TRIP13
+GO_Biological_Process_2023	Bone Development (GO:0060348)	1/44	1.855954e-01	2.751340e-01	0	0	5.021234e+00	8.456693e+00	PLS3
+GO_Biological_Process_2023	Nucleus Organization (GO:0006997)	1/44	1.855954e-01	2.751340e-01	0	0	5.021234e+00	8.456693e+00	CEP55
+GO_Biological_Process_2023	Phosphatidylinositol Phosphate Biosynthetic Process (GO:0046854)	1/44	1.855954e-01	2.751340e-01	0	0	5.021234e+00	8.456693e+00	ITPKA
+GO_Biological_Process_2023	Regulation Of Viral Entry Into Host Cell (GO:0046596)	1/44	1.855954e-01	2.751340e-01	0	0	5.021234e+00	8.456693e+00	IFITM1
+GO_Biological_Process_2023	Response To Unfolded Protein (GO:0006986)	1/44	1.855954e-01	2.751340e-01	0	0	5.021234e+00	8.456693e+00	HSPE1
+GO_Biological_Process_2023	Positive Regulation Of Chemotaxis (GO:0050921)	1/44	1.855954e-01	2.751340e-01	0	0	5.021234e+00	8.456693e+00	EDN3
+GO_Biological_Process_2023	Extracellular Matrix Disassembly (GO:0022617)	1/44	1.855954e-01	2.751340e-01	0	0	5.021234e+00	8.456693e+00	MMP12
+GO_Biological_Process_2023	Regulation Of DNA Recombination (GO:0000018)	1/44	1.855954e-01	2.751340e-01	0	0	5.021234e+00	8.456693e+00	KPNA2
+GO_Biological_Process_2023	Negative Regulation Of Apoptotic Process (GO:0043066)	4/482	1.865921e-01	2.761013e-01	0	0	1.826806e+00	3.066898e+00	CDK1;ASNS;CTSH;MAD2L1
+GO_Biological_Process_2023	Regulation Of Cellular Metabolic Process (GO:0031323)	1/45	1.893907e-01	2.771740e-01	0	0	4.906868e+00	8.164749e+00	FOXM1
+GO_Biological_Process_2023	I-kappaB kinase/NF-kappaB Signaling (GO:0007249)	1/45	1.893907e-01	2.771740e-01	0	0	4.906868e+00	8.164749e+00	PRDX4
+GO_Biological_Process_2023	Regulation Of Stem Cell Differentiation (GO:2000736)	1/45	1.893907e-01	2.771740e-01	0	0	4.906868e+00	8.164749e+00	PUS7
+GO_Biological_Process_2023	Chromosome Organization (GO:0051276)	1/45	1.893907e-01	2.771740e-01	0	0	4.906868e+00	8.164749e+00	TOP2A
+GO_Biological_Process_2023	Zymogen Activation (GO:0031638)	1/45	1.893907e-01	2.771740e-01	0	0	4.906868e+00	8.164749e+00	CTSH
+GO_Biological_Process_2023	Regulation Of Apoptotic Signaling Pathway (GO:2001233)	1/45	1.893907e-01	2.771740e-01	0	0	4.906868e+00	8.164749e+00	CTSH
+GO_Biological_Process_2023	Intracellular Protein Transport (GO:0006886)	3/325	1.926629e-01	2.796411e-01	0	0	2.027433e+00	3.338803e+00	MMP12;KPNA2;RAN
+GO_Biological_Process_2023	Antiviral Innate Immune Response (GO:0140374)	1/46	1.931685e-01	2.796411e-01	0	0	4.797585e+00	7.888151e+00	CXCL10
+GO_Biological_Process_2023	Regulation Of Nervous System Development (GO:0051960)	1/46	1.931685e-01	2.796411e-01	0	0	4.797585e+00	7.888151e+00	HMGB2
+GO_Biological_Process_2023	Cellular Component Disassembly (GO:0022411)	1/46	1.931685e-01	2.796411e-01	0	0	4.797585e+00	7.888151e+00	MMP12
+GO_Biological_Process_2023	Homotypic Cell-Cell Adhesion (GO:0034109)	1/46	1.931685e-01	2.796411e-01	0	0	4.797585e+00	7.888151e+00	HBB
+GO_Biological_Process_2023	Mitotic G2/M Transition Checkpoint (GO:0044818)	1/46	1.931685e-01	2.796411e-01	0	0	4.797585e+00	7.888151e+00	CDK1
+GO_Biological_Process_2023	Bicellular Tight Junction Assembly (GO:0070830)	1/47	1.969289e-01	2.845712e-01	0	0	4.693053e+00	7.625799e+00	ECT2
+GO_Biological_Process_2023	Proteolysis (GO:0006508)	3/330	1.985796e-01	2.864403e-01	0	0	1.995923e+00	3.226539e+00	MMP12;ERAP2;CTSH
+GO_Biological_Process_2023	Cellular Response To Radiation (GO:0071478)	1/48	2.006720e-01	2.879051e-01	0	0	4.592969e+00	7.376692e+00	ECT2
+GO_Biological_Process_2023	Post-Translational Protein Modification (GO:0043687)	1/48	2.006720e-01	2.879051e-01	0	0	4.592969e+00	7.376692e+00	CCNA2
+GO_Biological_Process_2023	Regulation Of DNA Binding (GO:0051101)	1/48	2.006720e-01	2.879051e-01	0	0	4.592969e+00	7.376692e+00	HMGB2
+GO_Biological_Process_2023	Protein Phosphorylation (GO:0006468)	4/500	2.036426e-01	2.891130e-01	0	0	1.758880e+00	2.799062e+00	PRDX4;CDK1;PBK;TTK
+GO_Biological_Process_2023	Antibacterial Humoral Response (GO:0019731)	1/49	2.043978e-01	2.891130e-01	0	0	4.497056e+00	7.139918e+00	DEFB1
+GO_Biological_Process_2023	Nuclear Export (GO:0051168)	1/49	2.043978e-01	2.891130e-01	0	0	4.497056e+00	7.139918e+00	RAN
+GO_Biological_Process_2023	Erythrocyte Differentiation (GO:0030218)	1/49	2.043978e-01	2.891130e-01	0	0	4.497056e+00	7.139918e+00	RACGAP1
+GO_Biological_Process_2023	Positive Regulation Of miRNA Metabolic Process (GO:2000630)	1/49	2.043978e-01	2.891130e-01	0	0	4.497056e+00	7.139918e+00	FOS
+GO_Biological_Process_2023	Positive Regulation Of Pathway-Restricted SMAD Protein Phosphorylation (GO:0010862)	1/49	2.043978e-01	2.891130e-01	0	0	4.497056e+00	7.139918e+00	TTK
+GO_Biological_Process_2023	Interferon-Mediated Signaling Pathway (GO:0140888)	1/49	2.043978e-01	2.891130e-01	0	0	4.497056e+00	7.139918e+00	IFITM1
+GO_Biological_Process_2023	Proton Transmembrane Transport (GO:1902600)	1/49	2.043978e-01	2.891130e-01	0	0	4.497056e+00	7.139918e+00	SLC36A1
+GO_Biological_Process_2023	Positive Regulation Of Cell Death (GO:0010942)	1/50	2.081065e-01	2.928094e-01	0	0	4.405058e+00	6.914643e+00	HBB
+GO_Biological_Process_2023	tRNA Processing (GO:0008033)	1/50	2.081065e-01	2.928094e-01	0	0	4.405058e+00	6.914643e+00	RPP40
+GO_Biological_Process_2023	Negative Regulation Of Cell Projection Organization (GO:0031345)	1/50	2.081065e-01	2.928094e-01	0	0	4.405058e+00	6.914643e+00	STMN2
+GO_Biological_Process_2023	RNA Modification (GO:0009451)	1/51	2.117980e-01	2.943882e-01	0	0	4.316739e+00	6.700107e+00	PUS7
+GO_Biological_Process_2023	SMAD Protein Signal Transduction (GO:0060395)	1/51	2.117980e-01	2.943882e-01	0	0	4.316739e+00	6.700107e+00	FOS
+GO_Biological_Process_2023	Amide Biosynthetic Process (GO:0043604)	1/51	2.117980e-01	2.943882e-01	0	0	4.316739e+00	6.700107e+00	ABCA8
+GO_Biological_Process_2023	Regulation Of Stress-Activated MAPK Cascade (GO:0032872)	1/51	2.117980e-01	2.943882e-01	0	0	4.316739e+00	6.700107e+00	FOXM1
+GO_Biological_Process_2023	Regulation Of Telomere Maintenance Via Telomerase (GO:0032210)	1/51	2.117980e-01	2.943882e-01	0	0	4.316739e+00	6.700107e+00	CCT6A
+GO_Biological_Process_2023	Cholesterol Transport (GO:0030301)	1/51	2.117980e-01	2.943882e-01	0	0	4.316739e+00	6.700107e+00	ABCA8
+GO_Biological_Process_2023	Positive Regulation Of Actin Filament Bundle Assembly (GO:0032233)	1/51	2.117980e-01	2.943882e-01	0	0	4.316739e+00	6.700107e+00	PFN2
+GO_Biological_Process_2023	Rho Protein Signal Transduction (GO:0007266)	1/52	2.154725e-01	2.974336e-01	0	0	4.231884e+00	6.495612e+00	RACGAP1
+GO_Biological_Process_2023	Regulation Of Protein Localization To Nucleus (GO:1900180)	1/52	2.154725e-01	2.974336e-01	0	0	4.231884e+00	6.495612e+00	CDK1
+GO_Biological_Process_2023	Cellular Response To Ionizing Radiation (GO:0071479)	1/52	2.154725e-01	2.974336e-01	0	0	4.231884e+00	6.495612e+00	ECT2
+GO_Biological_Process_2023	Regulation Of Cell Development (GO:0060284)	1/52	2.154725e-01	2.974336e-01	0	0	4.231884e+00	6.495612e+00	HMGB2
+GO_Biological_Process_2023	Negative Regulation Of Viral Genome Replication (GO:0045071)	1/53	2.191300e-01	3.008691e-01	0	0	4.150293e+00	6.300517e+00	IFITM1
+GO_Biological_Process_2023	Tight Junction Assembly (GO:0120192)	1/53	2.191300e-01	3.008691e-01	0	0	4.150293e+00	6.300517e+00	ECT2
+GO_Biological_Process_2023	Protein Homotetramerization (GO:0051289)	1/53	2.191300e-01	3.008691e-01	0	0	4.150293e+00	6.300517e+00	HPRT1
+GO_Biological_Process_2023	Defense Response To Virus (GO:0051607)	2/189	2.194619e-01	3.008691e-01	0	0	2.317682e+00	3.514943e+00	CXCL10;IFITM1
+GO_Biological_Process_2023	Intracellular Monoatomic Cation Homeostasis (GO:0030003)	2/190	2.211701e-01	3.023048e-01	0	0	2.305237e+00	3.478195e+00	CXCL12;EDN3
+GO_Biological_Process_2023	Negative Regulation Of Neuron Projection Development (GO:0010977)	1/54	2.227707e-01	3.023048e-01	0	0	4.071780e+00	6.114234e+00	STMN2
+GO_Biological_Process_2023	Negative Regulation Of Protein Catabolic Process (GO:0042177)	1/54	2.227707e-01	3.023048e-01	0	0	4.071780e+00	6.114234e+00	MAD2L1
+GO_Biological_Process_2023	Apical Junction Assembly (GO:0043297)	1/54	2.227707e-01	3.023048e-01	0	0	4.071780e+00	6.114234e+00	ECT2
+GO_Biological_Process_2023	Nucleosome Assembly (GO:0006334)	1/54	2.227707e-01	3.023048e-01	0	0	4.071780e+00	6.114234e+00	HMGB2
+GO_Biological_Process_2023	Organelle Disassembly (GO:1903008)	1/54	2.227707e-01	3.023048e-01	0	0	4.071780e+00	6.114234e+00	CDK1
+GO_Biological_Process_2023	Phosphatidylcholine Metabolic Process (GO:0046470)	1/55	2.263946e-01	3.061863e-01	0	0	3.996176e+00	5.936221e+00	ENPP2
+GO_Biological_Process_2023	Purine Ribonucleotide Biosynthetic Process (GO:0009152)	1/55	2.263946e-01	3.061863e-01	0	0	3.996176e+00	5.936221e+00	PAICS
+GO_Biological_Process_2023	Regulation Of Programmed Cell Death (GO:0043067)	2/195	2.297278e-01	3.089807e-01	0	0	2.244947e+00	3.302003e+00	CXCL10;MCM2
+GO_Biological_Process_2023	Peptide Metabolic Process (GO:0006518)	1/56	2.300018e-01	3.089807e-01	0	0	3.923320e+00	5.765978e+00	ERAP2
+GO_Biological_Process_2023	Regulation Of Reactive Oxygen Species Metabolic Process (GO:2000377)	1/56	2.300018e-01	3.089807e-01	0	0	3.923320e+00	5.765978e+00	FOXM1
+GO_Biological_Process_2023	Mitotic DNA Damage Checkpoint Signaling (GO:0044773)	1/56	2.300018e-01	3.089807e-01	0	0	3.923320e+00	5.765978e+00	CDK1
+GO_Biological_Process_2023	Monoatomic Anion Transport (GO:0006820)	1/57	2.335923e-01	3.127564e-01	0	0	3.853067e+00	5.603044e+00	SLC17A4
+GO_Biological_Process_2023	Myeloid Cell Differentiation (GO:0030099)	1/57	2.335923e-01	3.127564e-01	0	0	3.853067e+00	5.603044e+00	RACGAP1
+GO_Biological_Process_2023	Regulation Of Neuron Death (GO:1901214)	1/58	2.371663e-01	3.143924e-01	0	0	3.785278e+00	5.446991e+00	CHGA
+GO_Biological_Process_2023	Peptidyl-Threonine Phosphorylation (GO:0018107)	1/58	2.371663e-01	3.143924e-01	0	0	3.785278e+00	5.446991e+00	CDK1
+GO_Biological_Process_2023	Inorganic Anion Transport (GO:0015698)	1/58	2.371663e-01	3.143924e-01	0	0	3.785278e+00	5.446991e+00	RACGAP1
+GO_Biological_Process_2023	Positive Regulation Of Type II Interferon Production (GO:0032729)	1/58	2.371663e-01	3.143924e-01	0	0	3.785278e+00	5.446991e+00	SLC7A5
+GO_Biological_Process_2023	Muscle Organ Development (GO:0007517)	1/58	2.371663e-01	3.143924e-01	0	0	3.785278e+00	5.446991e+00	CXCL10
+GO_Biological_Process_2023	Regulation Of Bone Mineralization (GO:0030500)	1/58	2.371663e-01	3.143924e-01	0	0	3.785278e+00	5.446991e+00	CCNA2
+GO_Biological_Process_2023	Organic Substance Transport (GO:0071702)	2/201	2.400269e-01	3.154583e-01	0	0	2.176597e+00	3.106014e+00	ZG16;ABCA8
+GO_Biological_Process_2023	Negative Regulation Of Cellular Process (GO:0048523)	4/537	2.400379e-01	3.154583e-01	0	0	1.633661e+00	2.331167e+00	IFITM1;SST;CXCL1;CDKN3
+GO_Biological_Process_2023	Regulation Of miRNA Transcription (GO:1902893)	1/59	2.407238e-01	3.154583e-01	0	0	3.719828e+00	5.297425e+00	FOS
+GO_Biological_Process_2023	Positive Regulation Of Protein Binding (GO:0032092)	1/59	2.407238e-01	3.154583e-01	0	0	3.719828e+00	5.297425e+00	RAN
+GO_Biological_Process_2023	Positive Regulation Of Proteolysis (GO:0045862)	1/59	2.407238e-01	3.154583e-01	0	0	3.719828e+00	5.297425e+00	CTSH
+GO_Biological_Process_2023	protein-DNA Complex Assembly (GO:0065004)	1/59	2.407238e-01	3.154583e-01	0	0	3.719828e+00	5.297425e+00	HMGB2
+GO_Biological_Process_2023	Regulation Of Cell Death (GO:0010941)	1/59	2.407238e-01	3.154583e-01	0	0	3.719828e+00	5.297425e+00	HBB
+GO_Biological_Process_2023	Response To Retinoic Acid (GO:0032526)	1/60	2.442649e-01	3.190561e-01	0	0	3.656595e+00	5.153979e+00	CTSH
+GO_Biological_Process_2023	protein-DNA Complex Organization (GO:0071824)	1/60	2.442649e-01	3.190561e-01	0	0	3.656595e+00	5.153979e+00	HMGB2
+GO_Biological_Process_2023	Negative Regulation Of Intrinsic Apoptotic Signaling Pathway (GO:2001243)	1/61	2.477896e-01	3.220864e-01	0	0	3.595471e+00	5.016312e+00	CXCL12
+GO_Biological_Process_2023	Negative Regulation Of Viral Process (GO:0048525)	1/61	2.477896e-01	3.220864e-01	0	0	3.595471e+00	5.016312e+00	IFITM1
+GO_Biological_Process_2023	Regulation Of Pathway-Restricted SMAD Protein Phosphorylation (GO:0060393)	1/61	2.477896e-01	3.220864e-01	0	0	3.595471e+00	5.016312e+00	TTK
+GO_Biological_Process_2023	Positive Regulation Of Apoptotic Signaling Pathway (GO:2001235)	1/62	2.512981e-01	3.261182e-01	0	0	3.536351e+00	4.884108e+00	CTSH
+GO_Biological_Process_2023	Protein Stabilization (GO:0050821)	2/208	2.520716e-01	3.265936e-01	0	0	2.101888e+00	2.896490e+00	CCT6A;PFN2
+GO_Biological_Process_2023	G1/S Transition Of Mitotic Cell Cycle (GO:0000082)	1/63	2.547904e-01	3.295837e-01	0	0	3.479137e+00	4.757074e+00	CDKN3
+GO_Biological_Process_2023	Cellular Response To Virus (GO:0098586)	1/64	2.582666e-01	3.324716e-01	0	0	3.423741e+00	4.634933e+00	CXCL10
+GO_Biological_Process_2023	Response To Metal Ion (GO:0010038)	1/64	2.582666e-01	3.324716e-01	0	0	3.423741e+00	4.634933e+00	ITPKA
+GO_Biological_Process_2023	Negative Regulation Of Cell Death (GO:0060548)	1/64	2.582666e-01	3.324716e-01	0	0	3.423741e+00	4.634933e+00	CHGA
+GO_Biological_Process_2023	RNA Export From Nucleus (GO:0006405)	1/65	2.617267e-01	3.363859e-01	0	0	3.370075e+00	4.517432e+00	RAN
+GO_Biological_Process_2023	DNA Damage Response (GO:0006974)	3/384	2.648100e-01	3.397237e-01	0	0	1.708311e+00	2.269906e+00	TOP2A;RFC4;CDK1
+GO_Biological_Process_2023	Peptidyl-Threonine Modification (GO:0018210)	1/66	2.651708e-01	3.397237e-01	0	0	3.318060e+00	4.404330e+00	CDK1
+GO_Biological_Process_2023	Activation Of Cysteine-Type Endopeptidase Activity Involved In Apoptotic Process (GO:0006919)	1/67	2.685991e-01	3.419309e-01	0	0	3.267622e+00	4.295404e+00	HSPE1
+GO_Biological_Process_2023	Regulation Of Neurogenesis (GO:0050767)	1/67	2.685991e-01	3.419309e-01	0	0	3.267622e+00	4.295404e+00	HMGB2
+GO_Biological_Process_2023	Regulation Of Viral Genome Replication (GO:0045069)	1/67	2.685991e-01	3.419309e-01	0	0	3.267622e+00	4.295404e+00	IFITM1
+GO_Biological_Process_2023	tRNA Modification (GO:0006400)	1/67	2.685991e-01	3.419309e-01	0	0	3.267622e+00	4.295404e+00	PUS7
+GO_Biological_Process_2023	Neuropeptide Signaling Pathway (GO:0007218)	1/68	2.720115e-01	3.457262e-01	0	0	3.218689e+00	4.190446e+00	PYY
+GO_Biological_Process_2023	Regulation Of Endopeptidase Activity (GO:0052548)	1/69	2.754082e-01	3.483871e-01	0	0	3.171196e+00	4.089259e+00	PSMB9
+GO_Biological_Process_2023	Phagocytosis (GO:0006909)	1/69	2.754082e-01	3.483871e-01	0	0	3.171196e+00	4.089259e+00	ANXA3
+GO_Biological_Process_2023	Phospholipid Metabolic Process (GO:0006644)	1/69	2.754082e-01	3.483871e-01	0	0	3.171196e+00	4.089259e+00	ENPP2
+GO_Biological_Process_2023	Positive Regulation Of Protein Polymerization (GO:0032273)	1/70	2.787892e-01	3.515550e-01	0	0	3.125079e+00	3.991661e+00	PFN2
+GO_Biological_Process_2023	Regulation Of Actin Filament Polymerization (GO:0030833)	1/70	2.787892e-01	3.515550e-01	0	0	3.125079e+00	3.991661e+00	PFN2
+GO_Biological_Process_2023	Kidney Development (GO:0001822)	1/71	2.821547e-01	3.552402e-01	0	0	3.080280e+00	3.897478e+00	CTSH
+GO_Biological_Process_2023	Response To Ionizing Radiation (GO:0010212)	1/72	2.855045e-01	3.577729e-01	0	0	3.036742e+00	3.806549e+00	ECT2
+GO_Biological_Process_2023	Transforming Growth Factor Beta Receptor Signaling Pathway (GO:0007179)	1/72	2.855045e-01	3.577729e-01	0	0	3.036742e+00	3.806549e+00	FOS
+GO_Biological_Process_2023	Negative Regulation Of Catabolic Process (GO:0009895)	1/72	2.855045e-01	3.577729e-01	0	0	3.036742e+00	3.806549e+00	MAD2L1
+GO_Biological_Process_2023	Apoptotic Process (GO:0006915)	2/228	2.865385e-01	3.585084e-01	0	0	1.913936e+00	2.392194e+00	EMP1;MCM2
+GO_Biological_Process_2023	Positive Regulation Of Secretion By Cell (GO:1903532)	1/73	2.888389e-01	3.597031e-01	0	0	2.994414e+00	3.718721e+00	EDN3
+GO_Biological_Process_2023	Protein Tetramerization (GO:0051262)	1/73	2.888389e-01	3.597031e-01	0	0	2.994414e+00	3.718721e+00	HPRT1
+GO_Biological_Process_2023	Monocarboxylic Acid Transport (GO:0015718)	1/73	2.888389e-01	3.597031e-01	0	0	2.994414e+00	3.718721e+00	FABP4
+GO_Biological_Process_2023	Nucleosome Organization (GO:0034728)	1/75	2.954616e-01	3.656793e-01	0	0	2.913190e+00	3.551809e+00	HMGB2
+GO_Biological_Process_2023	Regulation Of Stress Fiber Assembly (GO:0051492)	1/75	2.954616e-01	3.656793e-01	0	0	2.913190e+00	3.551809e+00	PFN2
+GO_Biological_Process_2023	Regulation Of BMP Signaling Pathway (GO:0030510)	1/75	2.954616e-01	3.656793e-01	0	0	2.913190e+00	3.551809e+00	CCNA2
+GO_Biological_Process_2023	Regulation Of DNA Replication (GO:0006275)	1/75	2.954616e-01	3.656793e-01	0	0	2.913190e+00	3.551809e+00	CCNA2
+GO_Biological_Process_2023	Regulation Of Ras Protein Signal Transduction (GO:0046578)	1/76	2.987500e-01	3.691796e-01	0	0	2.874203e+00	3.472463e+00	FOXM1
+GO_Biological_Process_2023	Regulation Of Immune Response (GO:0050776)	1/77	3.020233e-01	3.698056e-01	0	0	2.836241e+00	3.395693e+00	C7
+GO_Biological_Process_2023	Positive Regulation Of Endothelial Cell Proliferation (GO:0001938)	1/77	3.020233e-01	3.698056e-01	0	0	2.836241e+00	3.395693e+00	HMGB2
+GO_Biological_Process_2023	Sphingolipid Biosynthetic Process (GO:0030148)	1/77	3.020233e-01	3.698056e-01	0	0	2.836241e+00	3.395693e+00	ABCA8
+GO_Biological_Process_2023	Positive Regulation Of Response To Stimulus (GO:0048584)	1/77	3.020233e-01	3.698056e-01	0	0	2.836241e+00	3.395693e+00	C7
+GO_Biological_Process_2023	Positive Regulation Of Synaptic Transmission (GO:0050806)	1/77	3.020233e-01	3.698056e-01	0	0	2.836241e+00	3.395693e+00	FOXM1
+GO_Biological_Process_2023	Negative Regulation Of Blood Vessel Morphogenesis (GO:2000181)	1/77	3.020233e-01	3.698056e-01	0	0	2.836241e+00	3.395693e+00	CXCL10
+GO_Biological_Process_2023	Proteolysis Involved In Protein Catabolic Process (GO:0051603)	1/78	3.052814e-01	3.732252e-01	0	0	2.799266e+00	3.321389e+00	CTSH
+GO_Biological_Process_2023	Organelle Organization (GO:0006996)	3/418	3.078664e-01	3.754729e-01	0	0	1.565622e+00	1.844443e+00	CHGA;KIF4A;CEP55
+GO_Biological_Process_2023	Regulation Of Neuron Differentiation (GO:0045664)	1/79	3.085245e-01	3.754729e-01	0	0	2.763239e+00	3.249441e+00	ECT2
+GO_Biological_Process_2023	Positive Regulation Of Cytoskeleton Organization (GO:0051495)	1/79	3.085245e-01	3.754729e-01	0	0	2.763239e+00	3.249441e+00	PFN2
+GO_Biological_Process_2023	Response To Type II Interferon (GO:0034341)	1/80	3.117526e-01	3.776822e-01	0	0	2.728123e+00	3.179751e+00	IFITM1
+GO_Biological_Process_2023	Positive Regulation Of Immune Response (GO:0050778)	1/80	3.117526e-01	3.776822e-01	0	0	2.728123e+00	3.179751e+00	C7
+GO_Biological_Process_2023	Wound Healing (GO:0042060)	1/80	3.117526e-01	3.776822e-01	0	0	2.728123e+00	3.179751e+00	MMP12
+GO_Biological_Process_2023	Activation Of Protein Kinase Activity (GO:0032147)	1/81	3.149658e-01	3.809994e-01	0	0	2.693886e+00	3.112223e+00	ECT2
+GO_Biological_Process_2023	Vascular Transport (GO:0010232)	1/83	3.213478e-01	3.875502e-01	0	0	2.627916e+00	2.983293e+00	SLC7A5
+GO_Biological_Process_2023	Positive Regulation Of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032436)	1/83	3.213478e-01	3.875502e-01	0	0	2.627916e+00	2.983293e+00	CDC20
+GO_Biological_Process_2023	Positive Regulation Of Double-Strand Break Repair (GO:2000781)	1/84	3.245166e-01	3.907843e-01	0	0	2.596124e+00	2.921726e+00	FOXM1
+GO_Biological_Process_2023	Regulation Of Kinase Activity (GO:0043549)	1/85	3.276709e-01	3.916424e-01	0	0	2.565088e+00	2.861986e+00	ECT2
+GO_Biological_Process_2023	Positive Regulation Of Endothelial Cell Migration (GO:0010595)	1/85	3.276709e-01	3.916424e-01	0	0	2.565088e+00	2.861986e+00	ANXA3
+GO_Biological_Process_2023	Transport Across Blood-Brain Barrier (GO:0150104)	1/85	3.276709e-01	3.916424e-01	0	0	2.565088e+00	2.861986e+00	SLC7A5
+GO_Biological_Process_2023	Positive Regulation Of Protein Localization (GO:1903829)	1/85	3.276709e-01	3.916424e-01	0	0	2.565088e+00	2.861986e+00	CDK1
+GO_Biological_Process_2023	Negative Regulation Of Cell Cycle (GO:0045786)	1/85	3.276709e-01	3.916424e-01	0	0	2.565088e+00	2.861986e+00	MAD2L1
+GO_Biological_Process_2023	Negative Regulation Of Angiogenesis (GO:0016525)	1/86	3.308105e-01	3.948066e-01	0	0	2.534783e+00	2.804000e+00	CXCL10
+GO_Biological_Process_2023	Regulation Of Insulin Secretion (GO:0050796)	1/87	3.339357e-01	3.973538e-01	0	0	2.505182e+00	2.747701e+00	CHGA
+GO_Biological_Process_2023	Regulation Of Type II Interferon Production (GO:0032649)	1/87	3.339357e-01	3.973538e-01	0	0	2.505182e+00	2.747701e+00	SLC7A5
+GO_Biological_Process_2023	Regulation Of Double-Strand Break Repair (GO:2000779)	1/88	3.370464e-01	3.986891e-01	0	0	2.476262e+00	2.693020e+00	FOXM1
+GO_Biological_Process_2023	Regulation Of Endothelial Cell Migration (GO:0010594)	1/88	3.370464e-01	3.986891e-01	0	0	2.476262e+00	2.693020e+00	ANXA3
+GO_Biological_Process_2023	Negative Regulation Of Neuron Death (GO:1901215)	1/88	3.370464e-01	3.986891e-01	0	0	2.476262e+00	2.693020e+00	CHGA
+GO_Biological_Process_2023	Positive Regulation Of Cell Adhesion (GO:0045785)	1/88	3.370464e-01	3.986891e-01	0	0	2.476262e+00	2.693020e+00	CXCL12
+GO_Biological_Process_2023	Positive Regulation Of DNA Repair (GO:0045739)	1/89	3.401428e-01	4.005793e-01	0	0	2.447999e+00	2.639897e+00	FOXM1
+GO_Biological_Process_2023	Sodium Ion Transport (GO:0006814)	1/89	3.401428e-01	4.005793e-01	0	0	2.447999e+00	2.639897e+00	SLC17A4
+GO_Biological_Process_2023	Positive Regulation Of Peptidyl-Serine Phosphorylation (GO:0033138)	1/89	3.401428e-01	4.005793e-01	0	0	2.447999e+00	2.639897e+00	PFN2
+GO_Biological_Process_2023	Cellular Component Assembly (GO:0022607)	2/260	3.412788e-01	4.013279e-01	0	0	1.673822e+00	1.799452e+00	PLS3;TRIP13
+GO_Biological_Process_2023	Regulation Of Peptidyl-Tyrosine Phosphorylation (GO:0050730)	1/90	3.432248e-01	4.030253e-01	0	0	2.420371e+00	2.588271e+00	ENPP2
+GO_Biological_Process_2023	Positive Regulation Of MAP Kinase Activity (GO:0043406)	1/91	3.462926e-01	4.054404e-01	0	0	2.393357e+00	2.538086e+00	EDN3
+GO_Biological_Process_2023	Regulation Of RNA Metabolic Process (GO:0051252)	1/91	3.462926e-01	4.054404e-01	0	0	2.393357e+00	2.538086e+00	MCM2
+GO_Biological_Process_2023	Positive Regulation Of Neuron Projection Development (GO:0010976)	1/92	3.493463e-01	4.082775e-01	0	0	2.366937e+00	2.489288e+00	STMN2
+GO_Biological_Process_2023	Regulation Of Protein Phosphorylation (GO:0001932)	2/265	3.497340e-01	4.082775e-01	0	0	1.641583e+00	1.724618e+00	CCNA2;ECT2
+GO_Biological_Process_2023	Regulation Of Endothelial Cell Proliferation (GO:0001936)	1/93	3.523858e-01	4.095846e-01	0	0	2.341092e+00	2.441826e+00	HMGB2
+GO_Biological_Process_2023	Regulation Of Peptidyl-Serine Phosphorylation (GO:0033135)	1/93	3.523858e-01	4.095846e-01	0	0	2.341092e+00	2.441826e+00	PFN2
+GO_Biological_Process_2023	Negative Regulation Of Amide Metabolic Process (GO:0034249)	1/93	3.523858e-01	4.095846e-01	0	0	2.341092e+00	2.441826e+00	PUS7
+GO_Biological_Process_2023	Cellular Response To Hormone Stimulus (GO:0032870)	1/94	3.554112e-01	4.119073e-01	0	0	2.315802e+00	2.395650e+00	CTSH
+GO_Biological_Process_2023	Sphingolipid Metabolic Process (GO:0006665)	1/94	3.554112e-01	4.119073e-01	0	0	2.315802e+00	2.395650e+00	ENPP2
+GO_Biological_Process_2023	Positive Regulation Of DNA-templated Transcription (GO:0045893)	7/1243	3.570857e-01	4.132507e-01	0	0	1.229557e+00	1.266173e+00	MMP12;CCNA2;CXCL10;HMGB2;FOS;FOXM1;ATF3
+GO_Biological_Process_2023	Cellular Response To Transforming Growth Factor Beta Stimulus (GO:0071560)	1/96	3.614203e-01	4.176644e-01	0	0	2.266819e+00	2.306973e+00	FOS
+GO_Biological_Process_2023	Negative Regulation Of Macromolecule Biosynthetic Process (GO:0010558)	1/98	3.673739e-01	4.227172e-01	0	0	2.219857e+00	2.222909e+00	PUS7
+GO_Biological_Process_2023	Phosphatidylinositol Biosynthetic Process (GO:0006661)	1/98	3.673739e-01	4.227172e-01	0	0	2.219857e+00	2.222909e+00	ITPKA
+GO_Biological_Process_2023	Positive Regulation Of Cold-Induced Thermogenesis (GO:0120162)	1/98	3.673739e-01	4.227172e-01	0	0	2.219857e+00	2.222909e+00	FABP4
+GO_Biological_Process_2023	Activation Of GTPase Activity (GO:0090630)	1/102	3.791170e-01	4.343597e-01	0	0	2.131511e+00	2.067375e+00	ECT2
+GO_Biological_Process_2023	Protein Catabolic Process (GO:0030163)	1/102	3.791170e-01	4.343597e-01	0	0	2.131511e+00	2.067375e+00	CTSH
+GO_Biological_Process_2023	Regulation Of RNA Splicing (GO:0043484)	1/102	3.791170e-01	4.343597e-01	0	0	2.131511e+00	2.067375e+00	MCM2
+GO_Biological_Process_2023	Positive Regulation Of Inflammatory Response (GO:0050729)	1/104	3.849073e-01	4.397374e-01	0	0	2.089911e+00	1.995348e+00	LGALS2
+GO_Biological_Process_2023	Positive Regulation Of Kinase Activity (GO:0033674)	1/104	3.849073e-01	4.397374e-01	0	0	2.089911e+00	1.995348e+00	CCNA2
+GO_Biological_Process_2023	Negative Regulation Of MAPK Cascade (GO:0043409)	1/105	3.877825e-01	4.423919e-01	0	0	2.069712e+00	1.960660e+00	FOXM1
+GO_Biological_Process_2023	Regulation Of G1/S Transition Of Mitotic Cell Cycle (GO:2000045)	1/106	3.906443e-01	4.450238e-01	0	0	2.049896e+00	1.926816e+00	RRM2
+GO_Biological_Process_2023	Negative Regulation Of Translation (GO:0017148)	1/107	3.934929e-01	4.476330e-01	0	0	2.030455e+00	1.893790e+00	PUS7
+GO_Biological_Process_2023	Positive Regulation Of Metabolic Process (GO:0009893)	1/108	3.963283e-01	4.502200e-01	0	0	2.011377e+00	1.861555e+00	FABP4
+GO_Biological_Process_2023	Cell-Matrix Adhesion (GO:0007160)	1/109	3.991506e-01	4.521452e-01	0	0	1.992653e+00	1.830085e+00	COL17A1
+GO_Biological_Process_2023	Positive Regulation Of Cysteine-Type Endopeptidase Activity Involved In Apoptotic Process (GO:0043280)	1/109	3.991506e-01	4.521452e-01	0	0	1.992653e+00	1.830085e+00	HSPE1
+GO_Biological_Process_2023	Regulation Of Intracellular Signal Transduction (GO:1902531)	2/297	4.028930e-01	4.557407e-01	0	0	1.461129e+00	1.328289e+00	RACGAP1;ECT2
+GO_Biological_Process_2023	Double-Strand Break Repair Via Homologous Recombination (GO:0000724)	1/111	4.047561e-01	4.572034e-01	0	0	1.956225e+00	1.769348e+00	MCM2
+GO_Biological_Process_2023	Small GTPase Mediated Signal Transduction (GO:0007264)	1/112	4.075395e-01	4.590543e-01	0	0	1.938504e+00	1.740035e+00	CCNA2
+GO_Biological_Process_2023	Protein Deubiquitination (GO:0016579)	1/112	4.075395e-01	4.590543e-01	0	0	1.938504e+00	1.740035e+00	CDK1
+GO_Biological_Process_2023	Positive Regulation Of Cellular Component Organization (GO:0051130)	1/113	4.103099e-01	4.615267e-01	0	0	1.921099e+00	1.711396e+00	CDC20
+GO_Biological_Process_2023	Response To Endoplasmic Reticulum Stress (GO:0034976)	1/114	4.130675e-01	4.626818e-01	0	0	1.904002e+00	1.683412e+00	ATF3
+GO_Biological_Process_2023	Protein Modification By Small Protein Removal (GO:0070646)	1/114	4.130675e-01	4.626818e-01	0	0	1.904002e+00	1.683412e+00	CDK1
+GO_Biological_Process_2023	Regulation Of MAP Kinase Activity (GO:0043405)	1/114	4.130675e-01	4.626818e-01	0	0	1.904002e+00	1.683412e+00	EDN3
+GO_Biological_Process_2023	Cellular Response To Oxidative Stress (GO:0034599)	1/117	4.212641e-01	4.698941e-01	0	0	1.854479e+00	1.603188e+00	FOS
+GO_Biological_Process_2023	Positive Regulation Of Protein Serine/Threonine Kinase Activity (GO:0071902)	1/117	4.212641e-01	4.698941e-01	0	0	1.854479e+00	1.603188e+00	EDN3
+GO_Biological_Process_2023	Protein Processing (GO:0016485)	1/117	4.212641e-01	4.698941e-01	0	0	1.854479e+00	1.603188e+00	CTSH
+GO_Biological_Process_2023	Regulation Of Protein Binding (GO:0043393)	1/118	4.239711e-01	4.716017e-01	0	0	1.838536e+00	1.577629e+00	RAN
+GO_Biological_Process_2023	Positive Regulation Of Cell Projection Organization (GO:0031346)	1/118	4.239711e-01	4.716017e-01	0	0	1.838536e+00	1.577629e+00	STMN2
+GO_Biological_Process_2023	Supramolecular Fiber Organization (GO:0097435)	2/316	4.335035e-01	4.815371e-01	0	0	1.371387e+00	1.146281e+00	STMN2;DPT
+GO_Biological_Process_2023	Regulation Of Protein Catabolic Process (GO:0042176)	1/122	4.346742e-01	4.821697e-01	0	0	1.777398e+00	1.480855e+00	MAD2L1
+GO_Biological_Process_2023	Neuron Projection Guidance (GO:0097485)	1/124	4.399518e-01	4.866777e-01	0	0	1.748321e+00	1.435529e+00	CXCL12
+GO_Biological_Process_2023	Positive Regulation Of Defense Response (GO:0031349)	1/124	4.399518e-01	4.866777e-01	0	0	1.748321e+00	1.435529e+00	LGALS2
+GO_Biological_Process_2023	Response To Cytokine (GO:0034097)	1/125	4.425722e-01	4.889021e-01	0	0	1.734134e+00	1.413582e+00	IFITM1
+GO_Biological_Process_2023	Cellular Response To Starvation (GO:0009267)	1/126	4.451806e-01	4.911070e-01	0	0	1.720174e+00	1.392094e+00	ASNS
+GO_Biological_Process_2023	Protein-Containing Complex Assembly (GO:0065003)	2/328	4.524098e-01	4.983965e-01	0	0	1.320097e+00	1.047057e+00	CXCL12;DLGAP5
+GO_Biological_Process_2023	Golgi Organization (GO:0007030)	1/130	4.554937e-01	4.997345e-01	0	0	1.666498e+00	1.310490e+00	CDK1
+GO_Biological_Process_2023	Transmembrane Receptor Protein Serine/Threonine Kinase Signaling Pathway (GO:0007178)	1/130	4.554937e-01	4.997345e-01	0	0	1.666498e+00	1.310490e+00	FOS
+GO_Biological_Process_2023	Positive Regulation Of Peptidyl-Tyrosine Phosphorylation (GO:0050731)	1/130	4.554937e-01	4.997345e-01	0	0	1.666498e+00	1.310490e+00	ENPP2
+GO_Biological_Process_2023	Plasma Membrane Bounded Cell Projection Organization (GO:0120036)	1/132	4.605789e-01	5.039349e-01	0	0	1.640889e+00	1.272134e+00	STMN2
+GO_Biological_Process_2023	Epithelial Cell Differentiation (GO:0030855)	1/132	4.605789e-01	5.039349e-01	0	0	1.640889e+00	1.272134e+00	CDK1
+GO_Biological_Process_2023	Negative Regulation Of Cell Motility (GO:2000146)	1/133	4.631039e-01	5.060073e-01	0	0	1.628376e+00	1.253530e+00	IFITM1
+GO_Biological_Process_2023	Negative Regulation Of Gene Expression (GO:0010629)	2/336	4.648176e-01	5.071887e-01	0	0	1.287952e+00	9.867129e-01	SLC7A5;PUS7
+GO_Biological_Process_2023	Non-Membrane-Bounded Organelle Assembly (GO:0140694)	1/135	4.681188e-01	5.100969e-01	0	0	1.603910e+00	1.217421e+00	DLGAP5
+GO_Biological_Process_2023	Negative Regulation Of Cellular Biosynthetic Process (GO:0031327)	1/137	4.730874e-01	5.148115e-01	0	0	1.580163e+00	1.182713e+00	PUS7
+GO_Biological_Process_2023	Negative Regulation Of Transcription By RNA Polymerase II (GO:0000122)	4/763	4.762163e-01	5.175142e-01	0	0	1.133840e+00	8.411765e-01	HMGB2;FOSB;FOXM1;ATF3
+GO_Biological_Process_2023	Positive Regulation Of Nucleic Acid-Templated Transcription (GO:1903508)	3/557	4.814989e-01	5.225469e-01	0	0	1.164440e+00	8.510328e-01	HMGB2;FOS;FOXM1
+GO_Biological_Process_2023	Positive Regulation Of Transferase Activity (GO:0051347)	1/143	4.877192e-01	5.285822e-01	0	0	1.512936e+00	1.086312e+00	RFC4
+GO_Biological_Process_2023	Actin Filament Organization (GO:0007015)	1/144	4.901185e-01	5.297507e-01	0	0	1.502280e+00	1.071288e+00	PLS3
+GO_Biological_Process_2023	Regulation Of Cell Adhesion (GO:0030155)	1/144	4.901185e-01	5.297507e-01	0	0	1.502280e+00	1.071288e+00	CXCL12
+GO_Biological_Process_2023	Regulation Of Cold-Induced Thermogenesis (GO:0120161)	1/146	4.948837e-01	5.341813e-01	0	0	1.481409e+00	1.042071e+00	FABP4
+GO_Biological_Process_2023	Defense Response To Symbiont (GO:0140546)	1/148	4.996049e-01	5.385525e-01	0	0	1.461106e+00	1.013917e+00	IFITM1
+GO_Biological_Process_2023	Axon Guidance (GO:0007411)	1/149	5.019490e-01	5.396289e-01	0	0	1.451160e+00	1.000222e+00	CXCL12
+GO_Biological_Process_2023	Skeletal System Development (GO:0001501)	1/149	5.019490e-01	5.396289e-01	0	0	1.451160e+00	1.000222e+00	PLS3
+GO_Biological_Process_2023	Neuron Development (GO:0048666)	1/150	5.042824e-01	5.414116e-01	0	0	1.441348e+00	9.867742e-01	STMN2
+GO_Biological_Process_2023	Regulation Of Cellular Component Organization (GO:0051128)	1/153	5.112176e-01	5.481237e-01	0	0	1.412686e+00	9.478557e-01	MCM2
+GO_Biological_Process_2023	Epithelium Development (GO:0060429)	1/154	5.135080e-01	5.498443e-01	0	0	1.403382e+00	9.353395e-01	CDK1
+GO_Biological_Process_2023	Cellular Response To Growth Factor Stimulus (GO:0071363)	1/155	5.157877e-01	5.508146e-01	0	0	1.394198e+00	9.230429e-01	STMN2
+GO_Biological_Process_2023	Positive Regulation Of Response To External Stimulus (GO:0032103)	1/155	5.157877e-01	5.508146e-01	0	0	1.394198e+00	9.230429e-01	LGALS2
+GO_Biological_Process_2023	Regulation Of Macromolecule Metabolic Process (GO:0060255)	1/162	5.314526e-01	5.667886e-01	0	0	1.333108e+00	8.427127e-01	EDN3
+GO_Biological_Process_2023	Membrane Organization (GO:0061024)	1/167	5.423339e-01	5.776252e-01	0	0	1.292627e+00	7.909242e-01	CEP55
+GO_Biological_Process_2023	Metal Ion Transport (GO:0030001)	1/171	5.508586e-01	5.859265e-01	0	0	1.261957e+00	7.524759e-01	SLC17A4
+GO_Biological_Process_2023	Generation Of Neurons (GO:0048699)	1/172	5.529651e-01	5.873881e-01	0	0	1.254513e+00	7.432493e-01	RACGAP1
+GO_Biological_Process_2023	Regulation Of Neuron Projection Development (GO:0010975)	1/174	5.571488e-01	5.902686e-01	0	0	1.239884e+00	7.252367e-01	STMN2
+GO_Biological_Process_2023	Positive Regulation Of Cellular Biosynthetic Process (GO:0031328)	1/174	5.571488e-01	5.902686e-01	0	0	1.239884e+00	7.252367e-01	HBB
+GO_Biological_Process_2023	Positive Regulation Of I-kappaB kinase/NF-kappaB Signaling (GO:0043123)	1/175	5.592262e-01	5.916878e-01	0	0	1.232696e+00	7.164446e-01	ECT2
+GO_Biological_Process_2023	Phosphate-Containing Compound Metabolic Process (GO:0006796)	1/184	5.774936e-01	6.102106e-01	0	0	1.171537e+00	6.432419e-01	SLC17A4
+GO_Biological_Process_2023	Negative Regulation Of Macromolecule Metabolic Process (GO:0010605)	1/186	5.814501e-01	6.135829e-01	0	0	1.158754e+00	6.283115e-01	SLC7A5
+GO_Biological_Process_2023	Axonogenesis (GO:0007409)	1/188	5.853700e-01	6.169077e-01	0	0	1.146245e+00	6.138269e-01	CXCL12
+GO_Biological_Process_2023	Endocytosis (GO:0006897)	1/189	5.873164e-01	6.181466e-01	0	0	1.140090e+00	6.067465e-01	ANXA3
+GO_Biological_Process_2023	Neuron Projection Development (GO:0031175)	1/192	5.931013e-01	6.226011e-01	0	0	1.122012e+00	5.861282e-01	STMN2
+GO_Biological_Process_2023	Transcription By RNA Polymerase II (GO:0006366)	1/192	5.931013e-01	6.226011e-01	0	0	1.122012e+00	5.861282e-01	TRIP13
+GO_Biological_Process_2023	Regulation Of Cell Differentiation (GO:0045595)	1/193	5.950117e-01	6.237900e-01	0	0	1.116112e+00	5.794565e-01	EDN3
+GO_Biological_Process_2023	Nervous System Development (GO:0007399)	2/433	6.012313e-01	6.294876e-01	0	0	9.931414e-01	5.052861e-01	CXCL1;ECT2
+GO_Biological_Process_2023	DNA-templated Transcription (GO:0006351)	1/199	6.062892e-01	6.331302e-01	0	0	1.081961e+00	5.414112e-01	TRIP13
+GO_Biological_Process_2023	Anterograde Trans-Synaptic Signaling (GO:0098916)	1/199	6.062892e-01	6.331302e-01	0	0	1.081961e+00	5.414112e-01	SST
+GO_Biological_Process_2023	Regulation Of Transcription By RNA Polymerase II (GO:0006357)	9/2028	6.095427e-01	6.356999e-01	0	0	9.492677e-01	4.699314e-01	MMP12;CCNA2;CXCL10;HMGB2;FOSB;FOS;FOXM1;ATF3;MCM2
+GO_Biological_Process_2023	Regulation Of Translation (GO:0006417)	1/202	6.118109e-01	6.372368e-01	0	0	1.065650e+00	5.235879e-01	PUS7
+GO_Biological_Process_2023	Regulation Of MAPK Cascade (GO:0043408)	1/204	6.154494e-01	6.401951e-01	0	0	1.055044e+00	5.121209e-01	CCNA2
+GO_Biological_Process_2023	Negative Regulation Of Nucleic Acid-Templated Transcription (GO:1903507)	2/456	6.295459e-01	6.540101e-01	0	0	9.417147e-01	4.357846e-01	HMGB2;FOXM1
+GO_Biological_Process_2023	Regulation Of GTPase Activity (GO:0043087)	1/214	6.331420e-01	6.568951e-01	0	0	1.005001e+00	4.593463e-01	ECT2
+GO_Biological_Process_2023	Positive Regulation Of Protein Modification Process (GO:0031401)	1/225	6.516747e-01	6.752495e-01	0	0	9.551145e-01	4.089893e-01	CCNA2
+GO_Biological_Process_2023	Negative Regulation Of Multicellular Organismal Process (GO:0051241)	1/231	6.613899e-01	6.835499e-01	0	0	9.299149e-01	3.844377e-01	PFN2
+GO_Biological_Process_2023	Positive Regulation Of Phosphorylation (GO:0042327)	1/231	6.613899e-01	6.835499e-01	0	0	9.299149e-01	3.844377e-01	CCNA2
+GO_Biological_Process_2023	Regulation Of I-kappaB kinase/NF-kappaB Signaling (GO:0043122)	1/232	6.629828e-01	6.843143e-01	0	0	9.258423e-01	3.805269e-01	ECT2
+GO_Biological_Process_2023	Positive Regulation Of GTPase Activity (GO:0043547)	1/234	6.661465e-01	6.858145e-01	0	0	9.178018e-01	3.728530e-01	ECT2
+GO_Biological_Process_2023	Translation (GO:0006412)	1/234	6.661465e-01	6.858145e-01	0	0	9.178018e-01	3.728530e-01	ABCE1
+GO_Biological_Process_2023	Regulation Of Inflammatory Response (GO:0050727)	1/240	6.754622e-01	6.945137e-01	0	0	8.944879e-01	3.509595e-01	LGALS2
+GO_Biological_Process_2023	Regulation Of ERK1 And ERK2 Cascade (GO:0070372)	1/244	6.815294e-01	6.998548e-01	0	0	8.795849e-01	3.372468e-01	CCNA2
+GO_Biological_Process_2023	Positive Regulation Of DNA-binding Transcription Factor Activity (GO:0051091)	1/246	6.845207e-01	7.020277e-01	0	0	8.723159e-01	3.306394e-01	ANXA3
+GO_Biological_Process_2023	Negative Regulation Of DNA-templated Transcription (GO:0045892)	4/1025	7.083769e-01	7.255662e-01	0	0	8.313506e-01	2.866322e-01	HMGB2;FOSB;FOXM1;ATF3
+GO_Biological_Process_2023	Positive Regulation Of Signal Transduction (GO:0009967)	1/266	7.129469e-01	7.293155e-01	0	0	8.056604e-01	2.725939e-01	CTSH
+GO_Biological_Process_2023	Chromatin Organization (GO:0006325)	1/268	7.156461e-01	7.311442e-01	0	0	7.995440e-01	2.675030e-01	HMGB2
+GO_Biological_Process_2023	Chemical Synaptic Transmission (GO:0007268)	1/273	7.222849e-01	7.369879e-01	0	0	7.846467e-01	2.552735e-01	SST
+GO_Biological_Process_2023	Plasma Membrane Bounded Cell Projection Assembly (GO:0120031)	1/275	7.248973e-01	7.387136e-01	0	0	7.788401e-01	2.505726e-01	EMP1
+GO_Biological_Process_2023	Monoatomic Cation Transmembrane Transport (GO:0098655)	1/281	7.325894e-01	7.456050e-01	0	0	7.619177e-01	2.370858e-01	SLC36A1
+GO_Biological_Process_2023	Inorganic Cation Transmembrane Transport (GO:0098662)	1/284	7.363553e-01	7.484879e-01	0	0	7.537256e-01	2.306721e-01	SLC36A1
+GO_Biological_Process_2023	Cellular Response To Cytokine Stimulus (GO:0071345)	1/308	7.646530e-01	7.762679e-01	0	0	6.939527e-01	1.862105e-01	CXCL12
+GO_Biological_Process_2023	Positive Regulation Of MAPK Cascade (GO:0043410)	1/310	7.668707e-01	7.775352e-01	0	0	6.893907e-01	1.829899e-01	EDN3
+GO_Biological_Process_2023	Protein Transport (GO:0015031)	1/313	7.701586e-01	7.798829e-01	0	0	6.826575e-01	1.782820e-01	ZG16
+GO_Biological_Process_2023	Regulation Of Gene Expression (GO:0010468)	4/1127	7.760080e-01	7.844221e-01	0	0	7.517584e-01	1.906403e-01	SLC7A5;EDN3;CTSH;MCM2
+GO_Biological_Process_2023	Proteasome-Mediated Ubiquitin-Dependent Protein Catabolic Process (GO:0043161)	1/319	7.765975e-01	7.844221e-01	0	0	6.695721e-01	1.692900e-01	CDC20
+GO_Biological_Process_2023	Positive Regulation Of Cytokine Production (GO:0001819)	1/320	7.776531e-01	7.845004e-01	0	0	6.674390e-01	1.678440e-01	SLC7A5
+GO_Biological_Process_2023	Positive Regulation Of Macromolecule Metabolic Process (GO:0010604)	1/364	8.195250e-01	8.257024e-01	0	0	5.852198e-01	1.164765e-01	CTSH
+GO_Biological_Process_2023	Positive Regulation Of Multicellular Organismal Process (GO:0051240)	1/387	8.382033e-01	8.434618e-01	0	0	5.497015e-01	9.701933e-02	FABP4
+GO_Biological_Process_2023	Protein Modification Process (GO:0036211)	2/711	8.478048e-01	8.520545e-01	0	0	5.951115e-01	9.825578e-02	CCNA2;CDK1
+GO_Biological_Process_2023	Phosphorylation (GO:0016310)	1/429	8.675102e-01	8.707674e-01	0	0	4.946922e-01	7.030965e-02	CDK1
+GO_Biological_Process_2023	Regulation Of DNA-templated Transcription (GO:0006355)	6/1922	8.930996e-01	8.953323e-01	0	0	6.475776e-01	7.321332e-02	HMGB2;FOSB;FOS;FOXM1;ATF3;MCM2
+GO_Biological_Process_2023	Positive Regulation Of Gene Expression (GO:0010628)	1/480	8.961163e-01	8.972350e-01	0	0	4.408641e-01	4.835622e-02	CTSH
+GO_Biological_Process_2023	Positive Regulation Of Intracellular Signal Transduction (GO:1902533)	1/525	9.162258e-01	9.162258e-01	0	0	4.020702e-01	3.517812e-02	ECT2
